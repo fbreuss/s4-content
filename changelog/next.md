@@ -1,48 +1,37 @@
 # Fixed
-- Fixes an error with the editor, where you could not place buildings for other tribes than roman (specifically, everything after the fishers hut in the xml file).
-- Fixes an FE regarding explorer radius, happening mostly when settlers die at the dark tribes fortress.
-- Fixes a bug, where workers of **small viking temples** would not start to work at all.
-- Fixes a few values in the statistics.
-- The pause cursor comes back again after moving the screen around.
-- Makes the lobby more responsive.
-- Invite overlay shows and let you invite 'offline' players too, as the Ubisoft backend does not always show the correct state.
-- Fixes a zip-corruption at creation of log files.
-- Fixes a bug where **construction sites lost their priority state** when un-/paused.
-- Fixes a Desync caused by good distribution.
-- Fixes lobbynames (no '(Troja) (Troja)' anymore, proper text-length handling) that caused issues when trying to join lobbies.
-- Fixes borderscroll issues due to the Debug Overlay.
-- Fixes the script settings button to endlessly wandering to the right on smaller screens.
+- Fixes a few FEs when clicking too fast through menus and lobbies.
+- Fixes a few **Desyncs** (player leaves and becomes an AI, proper reload of internal s4-settings, **too many user-commands at once**, pausing a multiplayer game for more than 20 seconds).
+- Performance improvements in the lobby.
+- Fixes a s4-bug when loading: thieves, pioneers, geologists, gardeners and soldiers now properly continue their job where they were (thieves no longer lose their stolen goods). This also **fixes stuck pioneers on paths**.
+- Fixes a loading error of toolsmith orders per eco-sector.
+- Fixes the hunter message to behave as an original s4 message (timing, click at chat, reappear).
+- Fixes sound spams in a few menus (e.g. big temples, trade ships, harbors).
+- Fixes scrolling issues at the screen edge (especially top right corner).
+- The advanced chat command "!kill" no longer breaks the map script.
+- PT-Script: fixes issues with entities like geologists and pioneers working close to the wall.
+- Old saves with different lobby-settings are properly loaded with the settings they were started with.
+- Fixed **Antivirus issues** blocking s4u.exe for Bkav Pro and SecureAge. CrowdStrike Falcon, DeepInstinct and **McAfee** will hopefully be fixed my the manufacturers in the following days. If you still have problems, **add s4u.exe as exclusion** for the time being (or deactivate it - but don't forget to activate it again afterwards!).
 
 
 # Added
-- **Construction sites**
-	- They now have good priority over all other requestors, including gold and barracks. Sites with priority get all 3 goods first.
-	- They now **request resources every single tick** instead of every 15th.
-- **Thieves GUI and modes**:
-	- In the new GUI you can set a thief to always hold the stolen goods by default and let them drop the goods instantly.
-	- At a distance < 4 they automatically keep stolen goods in their hands.
-- **Marketplaces**:
-	- They have now **priority over production buildings**, **except** if set to **infinity-mode**.
-	- They have a **request donkeys back** button for quicker transport.
-	- **Reserved number of piles** now **depend** on the total **amount of different goods you've set**. E.g. if you only set **one good** to be transported, **all 8** instead of 3 **piles request it simultaneously**, improving throughput a lot - especially in combination with auto-returning donkeys. If you send 4 goods, each one gets 2 piles and so on.
-- Piles: you can now steal from piles even **while the working animation is played**. The goods that are going to be consumed by the worker remains reserved though. This also fixes a related bug for piles of crushed buildings.
-- **Fog of war updates way quicker** (12 instead of 40 ticks).
-- **Leveling bug fixed**: fixes a bug s.t. buildings will now always give a perfect plane area where it can be built again without the need of levelers (who until now were requested but then didn't work there at all).
-- Priests now have waypoints just like soldiers already had.
-- Advanced GUI interaction: ctrl+c/v to copy/paste the random map key.
-- Modding:
-	- *minRange*, *range*, *searchRange* for every single unit in the XML files.
-	- multiple piles of the same good per building supported now (e.g. 2 gold pile at barracks). Not used right now though.
+- **Construction sites** are never paused and prioritized at the same time: pausing removes the priority, giving priority resumes the site. That's why there are some new hotkeys now (see below).
+- **Building selection by footprint** (optional, default on): buildings are selected by their actual footprint, not their hotspot, making it much easier to select them based o their visual properties (e.g. storage areas). The overall *selection behavior or priority* was **not** changed, though.
+- **Marketplaces and harbors** general improvements:
+	- Fixes stuck trading piles. You can now always use all 8 piles for sending!
+	- Goods without an active order are put down next to the marketplace. Valuable if you change something from infinite to zero and there were still goods at the marketplace.
+	- Both buildings can have a **waiting-time** for donkeys/ships to wait until nothing changes anymore (there is no new good incoming/available that the current donkey/ship could pick up), shown as a **bar**. It will still go immediately if it's full or a request satisfied. Useful if you trade a limited resource as 'infinite' over a larger distance with few donkeys or just want the donkey/ship to wait for all tools of a toolsmith instead of it leaving with just a single item. **You can also send donkeys/ships immediately**. The timer can be adjusted in the marketplace/harbor UI.
+- Adds a few new **Hotkeys** (check them out in the GUI):
+	- Pause / priority: select the next building **of any type**, with the **same pause state** or the **same priority state**. Pause / resume **all** buildings, only construction sites or only finished ones.
+	- Range displays: on / off per display, all ranges at once, unit range for whom / per team, open the settings window (see below).
+- Debug Overlay: can be closed completely (x) and opened again in the in-game settings (game settings, third menu) or HD-Patch-settings ("Other").
 
 
 # Changed
-- **PT-Script**: instead of killing, the new script **now blocks all entities instead**. Specified entities (e.g. geologists, pioneers, soldiers, vehicles, etc.) will automatically stop walking/working and even do not attack over the axis anymore. A few fixes regarding towering were also implemented. **This is still WIP, let me know of any problems**.
-- Pings are now always on top of everything (FOW, Buildings, Settlers, etc).
-- The new hunter-message now behaves like the other messages as well (one message per building, won't spam anymore).
-- **Toolmaker hut**:
-	- You can now order a specific amount of tools **in addition to infinity**, giving you the option to **prioritize a few tools over others**.
-	- You can now **adjust the amount** of selected tools in the **priority-list** too (and remove a specific index completely).
-- Statistics are now saved in the save-file, allowing you to see all of it even after reload.
-- Instant building points: improved performance (spikes a lot) by distributing the load over multiple frames and dynamic refresh on map changes like territory, resource drops, etc.
-- Range visualization: all range warriors now.
-- Pause in multiplayer games: you can now click on the minimap too.
+- **Range displays overhaul** (priests, spell area, tower land, shot range of towers, ranged units, war machines and war ships):
+	- **Highly customizable**: drawn as **S4 markers** or as **areas** with colours per display: player colour, relation or a fixed one.
+	- **Settings window** (HD-Patch-settings "Other" or hotkey *onRangeSettingsKey*): per display on / off, always on, for whom and the look.
+	- Set the corresponding hold- and toggle-keys in the Hotkeys GUI (**Shift** by default).
+	- Quicker updates, performance improvements and no more delay when showing the range of idle units.
+- **Instant building points** appear right away, update much quicker, need less performance and stay there persistent if repeated placement was used (no flashing anymore).
+- Multiplayer pause: chat-message is shown at once.
+- Better Chat Symbols: added trojan ballista.
