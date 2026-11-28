@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "version": 15,
+  "created": "2026-11-28T17:22:40.032Z",
+  "branch": "Preview",
+  "commit": "5dd726aa1f1e67df66d27ad2d671139ab3e92f2e",
+  "message": "update preview",
+  "contentHash": "53e5a26ddc993545c5296b39859b0849b89dc3cba3a48ead69d7c014ad45d325",
+  "criticalHash": "f06c37b6456dc9de6eafab7981886b04b377a00d62c0368611c4ffd15d9ea300",
+  "preserve": [],
+  "notes": {
+    "default": "# Added\n- Adds a few more new **Hotkeys** (check them out in the GUI) for setting priority of construction sites (e.g. onBuildingSetPriorityONForAllNotPausedBuildingsKey)."
+  },
+  "files": [
+    {
+      "path": "packages.json",
+      "sha256": "7078cff590e4800f7f5e751d575fa22c10acf352dff73fa6e2ab4b74683be092",
+      "size": 784,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v11/7078cff590e4800f7f5e751d575fa22c10acf352dff73fa6e2ab4b74683be092"
+    },
+    {
+      "path": "s4.dll",
+      "sha256": "7be286e8b945e3ae6dc043c093a26f6dc3b6402cc9c40e30fce5fc05451502c3",
+      "size": 1018880,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v13/7be286e8b945e3ae6dc043c093a26f6dc3b6402cc9c40e30fce5fc05451502c3"
+    },
+    {
+      "path": "s4_artifacts/BalanceConfigs.zip",
+      "sha256": "8c1f749c789abf3f9f71a09997f6bbfc0521cacb65318d11eb245e9f2d5df950",
+      "size": 1444852,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/8c1f749c789abf3f9f71a09997f6bbfc0521cacb65318d11eb245e9f2d5df950"
+    },
+    {
+      "path": "s4_artifacts/Edition_HE.zip",
+      "sha256": "81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c",
+      "size": 31315606,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v13/81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c"
+    },
+    {
+      "path": "s4_artifacts/Editor_Plus.zip",
+      "sha256": "ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689",
+      "size": 181340,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689"
+    },
+    {
+      "path": "s4_artifacts/Editor_withFix.zip",
+      "sha256": "ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c",
+      "size": 593639,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c"
+    },
+    {
+      "path": "s4_artifacts/Editor_withoutFix.zip",
+      "sha256": "83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3",
+      "size": 607809,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3"
+    },
+    {
+      "path": "s4_artifacts/Maps_MissionOverhaul.zip",
+      "sha256": "54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58",
+      "size": 1520144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58"
+    },
+    {
+      "path": "s4_artifacts/Maps_Originals.zip",
+      "sha256": "493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1",
+      "size": 1529179,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1"
+    },
+    {
+      "path": "s4_artifacts/Music_NoBing.zip",
+      "sha256": "0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc",
+      "size": 9034378,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_false.zip",
+      "sha256": "9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8",
+      "size": 1082,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_true.zip",
+      "sha256": "f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff",
+      "size": 1234,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff"
+    },
+    {
+      "path": "s4_artifacts/Plugin_HDPatch_Remove.zip",
+      "sha256": "5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6",
+      "size": 187,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6"
+    },
+    {
+      "path": "s4_artifacts/Plugin_SU.zip",
+      "sha256": "85b09dde0b7051beb384792153ca0f57c2d4476a350e3488a016319b6f003ac8",
+      "size": 2918955,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/85b09dde0b7051beb384792153ca0f57c2d4476a350e3488a016319b6f003ac8"
+    },
+    {
+      "path": "s4_artifacts/Plugin_Zoom.zip",
+      "sha256": "7c6bf5d4a605d10f8c212998c51fbbfd75e4c299bfec5a266a4b98f7de158933",
+      "size": 115205,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/7c6bf5d4a605d10f8c212998c51fbbfd75e4c299bfec5a266a4b98f7de158933"
+    },
+    {
+      "path": "s4_artifacts/Textures_NewWorld.zip",
+      "sha256": "2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849",
+      "size": 17144954,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849"
+    },
+    {
+      "path": "s4_artifacts/Textures_OldWorld.zip",
+      "sha256": "2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997",
+      "size": 14954065,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997"
+    },
+    {
+      "path": "s4_hotkeys/Newtonsoft.Json.dll",
+      "sha256": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07",
+      "size": 712464,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.deps.json",
+      "sha256": "a7f128ab7abb7a15eca948c21f7bc7acbc20b4d9916659e3ac893ba8de6be1f2",
+      "size": 1123,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/a7f128ab7abb7a15eca948c21f7bc7acbc20b4d9916659e3ac893ba8de6be1f2"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.dll",
+      "sha256": "7d49bbf15d95c77722d8dfdd6f692a1bbb8d314175f0f645917c2ebc410d3eaf",
+      "size": 417280,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/7d49bbf15d95c77722d8dfdd6f692a1bbb8d314175f0f645917c2ebc410d3eaf"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.exe",
+      "sha256": "a5ecd4fba13682c4fe0b4303f5e88c76ebc3797e6d1c7d4d395d8c2578d91c06",
+      "size": 121344,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/a5ecd4fba13682c4fe0b4303f5e88c76ebc3797e6d1c7d4d395d8c2578d91c06"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.pdb",
+      "sha256": "5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68",
+      "size": 43728,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.runtimeconfig.json",
+      "sha256": "89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd",
+      "size": 515,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd"
+    },
+    {
+      "path": "s4u.exe",
+      "sha256": "aef5ae9ceab63b8adfe25496f9b668cb53fd9ec3102acc99716466f3a21b70ce",
+      "size": 252928,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v13/aef5ae9ceab63b8adfe25496f9b668cb53fd9ec3102acc99716466f3a21b70ce"
+    },
+    {
+      "path": "settlers-united.dll",
+      "sha256": "76456d9bd8b7c1f75b635be359ad9139fc89172bc48be2935edcca90eb8fb4eb",
+      "size": 7222784,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v14/76456d9bd8b7c1f75b635be359ad9139fc89172bc48be2935edcca90eb8fb4eb"
+    }
+  ]
+}
