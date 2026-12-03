@@ -1,6 +1,6 @@
 {
-  "latestVersion": 15,
-  "seq": 18,
+  "latestVersion": 16,
+  "seq": 19,
   "objects": {
     "ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a",
@@ -221,6 +221,22 @@
     "5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v15/5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68",
       "size": 43728
+    },
+    "92edb1b8026a9251493fb348fb6c68eb18e03e2f47ebe16843e90bc6cf5dd710": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/92edb1b8026a9251493fb348fb6c68eb18e03e2f47ebe16843e90bc6cf5dd710",
+      "size": 1021952
+    },
+    "b859d938be5e34673da3fb5463c76628014d7f7ff75ba51e96019b1de10ceee6": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/b859d938be5e34673da3fb5463c76628014d7f7ff75ba51e96019b1de10ceee6",
+      "size": 3020986
+    },
+    "ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10",
+      "size": 446976
+    },
+    "d930447611562a3bf21d04feae2709650100e8dcb26bc015099b335b07bb2322": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/d930447611562a3bf21d04feae2709650100e8dcb26bc015099b335b07bb2322",
+      "size": 7222784
     }
   },
   "contentVersions": {
@@ -238,7 +254,8 @@
     "080c284886e62f9afd0e822d8ee028c53bfa7baee721b7936f7358a5b0739281": 12,
     "23dadbcf2007b59b6a49a4a9ddb729d532c24fc9e59f669886dc49aeabc49230": 13,
     "3f77bf8ce0b66dde78bd97d7eb30574cc78b03802ae342d5b71a46f6dc6756ab": 14,
-    "53e5a26ddc993545c5296b39859b0849b89dc3cba3a48ead69d7c014ad45d325": 15
+    "53e5a26ddc993545c5296b39859b0849b89dc3cba3a48ead69d7c014ad45d325": 15,
+    "ee1072e6315798bade9b70c329e48fe469bfb6090b6641e003f434f3592491d1": 16
   },
   "releaseHistory": {
     "main": [
@@ -309,9 +326,13 @@
       {
         "version": 15,
         "at": "2026-11-28T17:22:40.034Z"
+      },
+      {
+        "version": 16,
+        "at": "2026-12-03T16:35:40.212Z"
       }
     ]
   },
-  "changelogSeq": 22,
-  "changelogHash": "8b76e36bb061bf7e3df6b8b44df28cc4dfda4b5366e30a72fc3cd76687ff639f"
+  "changelogSeq": 23,
+  "changelogHash": "73898196d27e1b401a8f5133ca093857f4ba7e29713c6451ee56379462a56e7f"
 }

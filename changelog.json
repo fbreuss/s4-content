@@ -132,6 +132,15 @@
       "text": {
         "default": "# Added\n- Adds a few more new **Hotkeys** (check them out in the GUI) for setting priority of construction sites (e.g. onBuildingSetPriorityONForAllNotPausedBuildingsKey)."
       }
+    },
+    "16": {
+      "created": "2026-12-03T16:35:40.210Z",
+      "branch": "Preview",
+      "commit": "a82e074",
+      "message": "update preview",
+      "text": {
+        "default": "# Fixed\n- **Fixes a lot of FEs** based on the latest reports.\n- Fixes Desyncs due to different CPU architectures (e.g. VM/Parallel on ARM/Mac).\n- **Huge performance improvements** mostly SU but original S4 parts too:\n\t- **Quicker saves\".\n\t- Up to **x14 times speedup for path computation** of blocked units, e.g. when sending lots of units through tight passages, improving game performance a lot while **preserving original behavior**!\n\t- Settlers moving around vehicles.\n\t- Building points, especially when zoomed out.\n\t- General performance improvements of background tasks.\n- Fixes Fog of War artifacts.\n- Minimap pings are independent of FPS now.\n- **Fixed Antivirus issues** blocking s4u.exe for the remaining vendors CrowdStrike Falcon, DeepInstinct and McAfee. If you still have problems, please **report it on discord**, and add s4u.exe as exclusion for the time being.\n- Fixes a few SULib commands and Lua overflows.\n\n\n# Changed\n- **Toolsmith order list** is now **off by default** (original behavior). A **custom preset** can be switched on in the HD-Patch-settings (\"UI Patches\"), a launcher-setting will follow."
+      }
     }
   },
   "releases": {
@@ -157,8 +166,12 @@
       ]
     },
     "Preview": {
-      "current": 15,
+      "current": 16,
       "versions": [
+        {
+          "version": 16,
+          "at": "2026-12-03T16:35:40.212Z"
+        },
         {
           "version": 15,
           "at": "2026-11-28T17:22:40.034Z"
@@ -206,6 +219,6 @@
       ]
     }
   },
-  "seq": 22,
-  "updated": "2026-11-28T17:22:40.044Z"
+  "seq": 23,
+  "updated": "2026-12-03T16:35:40.220Z"
 }
