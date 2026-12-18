@@ -1,0 +1,1778 @@
+{
+  "format": 1,
+  "version": 19,
+  "created": "2026-12-18T21:29:23.983Z",
+  "branch": "Testing",
+  "commit": "9266368375798bb140f242befbbf730e4d0a380b",
+  "message": "update Testing",
+  "contentHash": "d587e25cf486b0fb3fc472630c093cbe828688ef2afd09050407db95578158e3",
+  "criticalHash": "66ae2e55452d75869998640835221b753137299a43929b6af99b60d9f403615d",
+  "preserve": [],
+  "notes": {
+    "default": "**This Release-mode is meant for feature-testing and -development only, do not expect stable games yet, features might even break in multiplayer!**\nThe features listed here are still under development and are subject to change.\nSome are still very much in the early stages of development, just to determine whether such a feature is even wanted in the first place, and if so, how it would be received in real-world use cases or how it could be made easier to use.\nPlease provide **feedback on Discord**.\n\n\n# Fixed\n- Fixes **freezes when zooming out**.\n- Games no longer split after a second player drops out.\n- **Leaving via the menu** works now instantly without \"waiting for player\" anymore, and you can also **leave the game while the game waits for another player** (they used to wait up to 20 s each time).\n- Fixes **Desyncs** connected to animations and effects on screen, e.g. teardown of a harbor.\n- Fixes skipped AutoSaves at 1 minute interval.\n- A leaving host properly gives all host-rights to the new one.\n- Same random races per team never gives the dark tribe anymore (a map with a fixed dark tribe player gave the other teams a dark tribe too).\n- Repeat placement (Ctrl): buildingpoints disappear in the moment the building is placed, not on the network event, making it easier to use.\n- Carriers won't drop the pre-requested goods of buildings anymore once the worker enters the building.\n\n\n# Added\n- **Bug report**: **Ctrl+F1 everywhere** (menus, lobby, game) or the **bug button** at the top left in a game to report a bug that is not automatically uploaded (FEs and Desyncs are).\n\n- **Settings-Menu**: adds one *central* settings menu with all previous popups so far with the same look, filter and search for settings. Works *without* HD-Patch so everyone can use it. Open it with **F8** (menus, lobby and game, with the new hotkeys), in the HD-Patch settings (\"Settings Menus\" > \"All Settings (**F8**)\") or in a game in S4's options (Options > Game Settings, check box \"Settlers United\").\n\n- **New look for all SU windows** in the style of S4 (Classic or Stone, following the GUI style of the HD-Patch).\n\n- **Status icons on buildings**:\n\t- Adds overlays for priority, paused, missing tool / carrier / soldier / raw material / settlers and priests remaining in a building.\n\t- Tap Alt = on / off, hold Alt = all own buildings, Shift+F6 = settings (see Hotkeys below).\n\n- Pings are now shown in the player-color.\n\n- **Drawing**: you can now draw directly on the map for your **allies** to see: hold the **middle mouse button** (a short click stays the ping). Lines are sent once you let go and drawn in the player-color. Ctrl + middle click removes all drawings, Ctrl+Shift + middle click blocks the drawings of your allies for this game. Change the keys in the new Hotkey-GUI ('drawOnMap') and the appearance in the new settings-menu.\n\n- **UI panels**:\n\t- Create your very own panels, freely arranged (free and idle settlers, builders, diggers, goods, weapons, food, fighting strength, mana, buildings, game time, peacetime, ...).\n\t- Rightclick on a value jumps to it.\n\t- Leftclick an icon to build or request that entity, works for everything (buildings, tools, settlers, vehicles).\n\t- Parts of S4's GUI can be hidden (**Escape always brings them back**).\n\n- **Chat recipients at the game start**: all / allies / enemies. Every new or loaded game starts with it, while typing an icon shows who gets the message, **Tab / Shift+Tab** switches the recipients while typing.\n\n- **New hotkey system**:\n\t- It's a complete overhaul of the old system, but you can just use it as before, no action needed. **Your old/current hotkeys are copied over**.\n\t- **One key, different actions** depending on the **context**: what is selected, what is under / next to the mouse (own / allied / enemy, water, tree, stone, grain, ...), the open menu, lobby or menus. Modifiers count exactly (Ctrl+Shift+X is not Shift+X); press, release, tap, double tap or hold.\n\t- It adds a lot of new functionality and keys, e.g. destroy and rebuild a building at once. For more details checkout the new Hotkeys GUI.\n\t- A few examples of possible configurations now:\n\t\t- **Hotkeys on hover** too, no need to select buildings anymore.\n\t\t- **Box, lasso, rotated box and brush** (Alt+N / L / K / B, ^ held = lasso): keys pressed while dragging work on **all own buildings in the area** (tear down, paste, pause, priority, templates).\n\t\t- **Filter the selection**: Shift+1..9 keeps only swordsmen / bowmen / special units / level 1..3 / without order / wounded / on patrol, Ctrl+Shift+1..9 removes them. Spells with 1..8 while priests are selected.\n\t\t- **Find what is missing**: Alt+F tool, Alt+U worker, Alt+J soldier, Alt+H raw material, Alt+M any of them.\n\t\t- **Templates**: storage areas (1..4), barracks, tool and weapon smiths, marketplaces and harbors (set them up in the editor). Pressing again takes them off.\n\t\t- **Pipette**:  Q as pipette over an own building or **by what is under the mouse** (water -> fisher, tree -> woodcutter, stone -> stonecutter, signs -> mine, grain -> farm, ...). Del tears down without asking (Ctrl+Z builds it again), Ctrl+Shift+W tears down and rebuilds it on the same spot.\n\t\t- **Undo / redo** (Ctrl+Z / Ctrl+Shift+Z): settings, placing, tearing down (the building comes back as construction site with its settings) and selection. The camera jumps there.\n\t\t- **Copy / paste building settings** like Factorio: Shift+right click copies, Shift+left click pastes (hold and drag over several buildings). Ctrl+C / Ctrl+V places a copy **with all settings**, Ctrl+wheel goes through older copies. Ctrl+C / Ctrl+V with **units copies their orders (waypoints, patrol, pioneer path)**.\n\t\t- **GUI broadcasting**: Ctrl + click applies to all buildings of the type in the same state, Ctrl+Shift + click to all of the type (tearing down too; towers and castles only if S4 allows it). Right click on the working area button resets it.\n\t\t- **Help**: hold Alt, Shift or Ctrl for 1 s to see what can be pressed now, Ctrl+# lists all active keys. Messages next to the mouse, sounds and markers show what a key did.\n\t\t- Keys in **menus and the lobby**: 1..8 slot, Space ready, Enter start (host), arrow left / right = back / forward. S4's own keys (F1..F7, Print, Alt+Enter) can be moved or removed.\n\t\t- Settings window **Shift+F5**, editor **Ctrl+F5**: saving in the editor reloads the keys in the game at once.\n\t\t- **Amounts in production menus**: Shift+right click on an entry copies its amount, Shift+left click pastes it (e.g. \"infinite\" from swordsmen 3 to bowmen 3). Barracks, smiths, vehicle hall and shipyard.\n\n- **Hidden random map and anonymous lobby**:\n\t- Random map menu \"show map\" off: the lobby shows S4's \"?\" picture instead of the map, the key is masked.\n\t- Shuffle button of the host (above the race column): start positions (per team or teams drawn), colours, races, star names instead of the real ones, AIs included or not.\n\t- The end statistics show the real names with \"Reveal names\".\n- Pioneer menu options: enable \"Pioneers take land of allies\" (per *player*) and assign pioneers to already existing paths.\n- **Ubisoft Connect** goes back into the tray after S4 ends instead of popping up.\n- **Zoom for SU windows**: one size for all SU windows in the lobby and the end statistics (magnifiers and percent in the title bar). The \"Change Settings\" window can be moved.\n- **Replays** (still a debugging feature) as standalone files. Adds **screens of players as frames on the map and minimap**.\n- Translations: adds german texts for everything that was english only so far, menus, notifications, errors, etc. It's an automatic AI-translation though, so if you find any errors or room for improvement, please report them. This allows other languages too, which will come at a later point.\n\n\n# Changed\n- Frame limit to the refresh rate of the monitor (HD-Patch) is *off* by default now, as some features are tied to the frame rate and slowed down that way, even if you monitor can not show more frames.\n- **Tooltips** updated to use the current values of UBO and UBO-Test."
+  },
+  "files": [
+    {
+      "path": "packages.json",
+      "sha256": "b7bfd17216cf1bf38df622ad633af0352912f2612a7abb4638c1023e4f5a60b5",
+      "size": 946,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b7bfd17216cf1bf38df622ad633af0352912f2612a7abb4638c1023e4f5a60b5"
+    },
+    {
+      "path": "s4.dll",
+      "sha256": "adfe66bec4a8c59259ff015218b4e9a8ed8fda43abba64adde901f46419de735",
+      "size": 1019904,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/adfe66bec4a8c59259ff015218b4e9a8ed8fda43abba64adde901f46419de735"
+    },
+    {
+      "path": "s4_artifacts/BalanceConfigs.zip",
+      "sha256": "54f0fd083052a70bf0059629f4605782c6cb691cf9460beb135e550109189d5a",
+      "size": 1485415,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/54f0fd083052a70bf0059629f4605782c6cb691cf9460beb135e550109189d5a"
+    },
+    {
+      "path": "s4_artifacts/Edition_HE.zip",
+      "sha256": "81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c",
+      "size": 31315606,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v13/81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c"
+    },
+    {
+      "path": "s4_artifacts/Editor_Plus.zip",
+      "sha256": "ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689",
+      "size": 181340,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689"
+    },
+    {
+      "path": "s4_artifacts/Editor_withFix.zip",
+      "sha256": "ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c",
+      "size": 593639,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c"
+    },
+    {
+      "path": "s4_artifacts/Editor_withoutFix.zip",
+      "sha256": "83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3",
+      "size": 607809,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3"
+    },
+    {
+      "path": "s4_artifacts/Maps_MissionOverhaul.zip",
+      "sha256": "54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58",
+      "size": 1520144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58"
+    },
+    {
+      "path": "s4_artifacts/Maps_Originals.zip",
+      "sha256": "493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1",
+      "size": 1529179,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1"
+    },
+    {
+      "path": "s4_artifacts/Music_NoBing.zip",
+      "sha256": "0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc",
+      "size": 9034378,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_false.zip",
+      "sha256": "9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8",
+      "size": 1082,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_true.zip",
+      "sha256": "f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff",
+      "size": 1234,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff"
+    },
+    {
+      "path": "s4_artifacts/Plugin_HDPatch_Remove.zip",
+      "sha256": "5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6",
+      "size": 187,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6"
+    },
+    {
+      "path": "s4_artifacts/Plugin_SU.zip",
+      "sha256": "4722590e382a7fbd05ac8cf9d0b424e53420990cb3069e1cb750cfe53449de13",
+      "size": 5275021,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4722590e382a7fbd05ac8cf9d0b424e53420990cb3069e1cb750cfe53449de13"
+    },
+    {
+      "path": "s4_artifacts/Plugin_Zoom.zip",
+      "sha256": "83f4b5a25a179d1b18cd8508d20415f8c9b8b07a4e990f4485521081a3bc2716",
+      "size": 150,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v18/83f4b5a25a179d1b18cd8508d20415f8c9b8b07a4e990f4485521081a3bc2716"
+    },
+    {
+      "path": "s4_artifacts/Textures_NewWorld.zip",
+      "sha256": "2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849",
+      "size": 17144954,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849"
+    },
+    {
+      "path": "s4_artifacts/Textures_OldWorld.zip",
+      "sha256": "2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997",
+      "size": 14954065,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997"
+    },
+    {
+      "path": "s4_hotkeys/Accessibility.dll",
+      "sha256": "a2fd8347753854810dc386194bd6703c5a3c7a59d954d96cef945c539f523878",
+      "size": 20776,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a2fd8347753854810dc386194bd6703c5a3c7a59d954d96cef945c539f523878"
+    },
+    {
+      "path": "s4_hotkeys/D3DCompiler_47_cor3.dll",
+      "sha256": "a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb",
+      "size": 4741488,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb"
+    },
+    {
+      "path": "s4_hotkeys/DirectWriteForwarder.dll",
+      "sha256": "0512fdc6fcee2deae9ffa1b808fd7e045b7fe7b2a0ec5c5805ab59e24ccefd16",
+      "size": 509736,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0512fdc6fcee2deae9ffa1b808fd7e045b7fe7b2a0ec5c5805ab59e24ccefd16"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.CSharp.dll",
+      "sha256": "e209baeb95a055d6cb63348e1b27c86b7a7dd8fb064bc81cec25aff477b1d5c6",
+      "size": 980816,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e209baeb95a055d6cb63348e1b27c86b7a7dd8fb064bc81cec25aff477b1d5c6"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.DiaSymReader.Native.amd64.dll",
+      "sha256": "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b",
+      "size": 2387256,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.VisualBasic.Core.dll",
+      "sha256": "f7421442e4f1a8278d85840a8dd52bfe4e731496ab08cff6122a784cdbdb4430",
+      "size": 1193808,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f7421442e4f1a8278d85840a8dd52bfe4e731496ab08cff6122a784cdbdb4430"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.VisualBasic.dll",
+      "sha256": "5c30e371c2ec2713280f3219e4e2e2bc1ecc5cfe3fd2bb18228dea651d18b0a2",
+      "size": 17192,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5c30e371c2ec2713280f3219e4e2e2bc1ecc5cfe3fd2bb18228dea651d18b0a2"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.Win32.Primitives.dll",
+      "sha256": "83cc64c6dfcc07bf7e4ce36b7da361ccd8dfe9829f7a880a63681dcfadd3ba19",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/83cc64c6dfcc07bf7e4ce36b7da361ccd8dfe9829f7a880a63681dcfadd3ba19"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.Win32.Registry.AccessControl.dll",
+      "sha256": "17bef9d6babefbc42df6a77482a8593a3b6884a45e4223495633668d910b1e4b",
+      "size": 34600,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/17bef9d6babefbc42df6a77482a8593a3b6884a45e4223495633668d910b1e4b"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.Win32.Registry.dll",
+      "sha256": "8ce4ac292dd21402d7c1e577dbb74ccecf8f3354a72d14df20be57f80cee37cf",
+      "size": 116520,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8ce4ac292dd21402d7c1e577dbb74ccecf8f3354a72d14df20be57f80cee37cf"
+    },
+    {
+      "path": "s4_hotkeys/Microsoft.Win32.SystemEvents.dll",
+      "sha256": "6827400f84fc1119eb43a53478f13074e74ff6f1b5eb4930eb8469f2fc6c1500",
+      "size": 116520,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6827400f84fc1119eb43a53478f13074e74ff6f1b5eb4930eb8469f2fc6c1500"
+    },
+    {
+      "path": "s4_hotkeys/Newtonsoft.Json.dll",
+      "sha256": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07",
+      "size": 712464,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07"
+    },
+    {
+      "path": "s4_hotkeys/PenImc_cor3.dll",
+      "sha256": "9c04983e0a31ccffb3a331e21b99b02067c88ae0e7adee8d814d48804e1059c7",
+      "size": 157992,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9c04983e0a31ccffb3a331e21b99b02067c88ae0e7adee8d814d48804e1059c7"
+    },
+    {
+      "path": "s4_hotkeys/PresentationCore.dll",
+      "sha256": "37e3397e3e1ad97db6bd89b47b28e9cff97a4b2315667814caa0f484f8653eef",
+      "size": 8324944,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/37e3397e3e1ad97db6bd89b47b28e9cff97a4b2315667814caa0f484f8653eef"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework-SystemCore.dll",
+      "sha256": "d3c293eefd2f707d832fe23e3c2329e50e5d37125a513330bea5d49cd9d5bf10",
+      "size": 38736,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d3c293eefd2f707d832fe23e3c2329e50e5d37125a513330bea5d49cd9d5bf10"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework-SystemData.dll",
+      "sha256": "dcf6bae6cac71e00b5514fff68326fc28f7fb5387e51bb207000e3841f342c57",
+      "size": 34640,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/dcf6bae6cac71e00b5514fff68326fc28f7fb5387e51bb207000e3841f342c57"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework-SystemDrawing.dll",
+      "sha256": "907e30b2e63d48b03319c9d4fa194fc512ed45a312b14fdbf27903723e8a4378",
+      "size": 34640,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/907e30b2e63d48b03319c9d4fa194fc512ed45a312b14fdbf27903723e8a4378"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework-SystemXml.dll",
+      "sha256": "85e56d386c9e48a746e9836ffdc50c5edae543b29ca351afbd943325948dd68c",
+      "size": 34600,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/85e56d386c9e48a746e9836ffdc50c5edae543b29ca351afbd943325948dd68c"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework-SystemXmlLinq.dll",
+      "sha256": "40dd1a7565a2dd2cd223f927b3a725a5ac1ac5287a9cf1482746256ce7ec2299",
+      "size": 30504,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/40dd1a7565a2dd2cd223f927b3a725a5ac1ac5287a9cf1482746256ce7ec2299"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Aero.dll",
+      "sha256": "1324d52c1d7c7c6f8a5578ea4a0e0480ce94e19bbbcbdeeabe4266aa8c0dd33a",
+      "size": 440104,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1324d52c1d7c7c6f8a5578ea4a0e0480ce94e19bbbcbdeeabe4266aa8c0dd33a"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Aero2.dll",
+      "sha256": "9738cee1f6e7aa3eacde55698962d74d6ec51d6adaa909878c8677cf5a5971d7",
+      "size": 444240,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9738cee1f6e7aa3eacde55698962d74d6ec51d6adaa909878c8677cf5a5971d7"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.AeroLite.dll",
+      "sha256": "4e7478ad0a1f2c92f7a4f6e3297416fd0b32dbb446f7c9f01300067b95488bd3",
+      "size": 239400,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4e7478ad0a1f2c92f7a4f6e3297416fd0b32dbb446f7c9f01300067b95488bd3"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Classic.dll",
+      "sha256": "32ecbd9b1613ce9f1ceb1631334fdb963f29e7f35f26cf446b5e3c11791dbf34",
+      "size": 272208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/32ecbd9b1613ce9f1ceb1631334fdb963f29e7f35f26cf446b5e3c11791dbf34"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Fluent.dll",
+      "sha256": "e849721aea5c700c40512b94010a48da519d72e09563277a44a15b7eacae2145",
+      "size": 980776,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e849721aea5c700c40512b94010a48da519d72e09563277a44a15b7eacae2145"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Luna.dll",
+      "sha256": "041a1f2808e7211742ece0639968193e9a6dc8772e730c21398f88bc32d8105d",
+      "size": 669480,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/041a1f2808e7211742ece0639968193e9a6dc8772e730c21398f88bc32d8105d"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.Royale.dll",
+      "sha256": "ca86a25f6d0c01ca001c5cd8e1a80cf2721f2f23260154001b2493b0e98e70f5",
+      "size": 333608,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ca86a25f6d0c01ca001c5cd8e1a80cf2721f2f23260154001b2493b0e98e70f5"
+    },
+    {
+      "path": "s4_hotkeys/PresentationFramework.dll",
+      "sha256": "f7ddd324246ed6340c54956aa70992de9c9f0845a208ec3974f75bac80d28532",
+      "size": 15824680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f7ddd324246ed6340c54956aa70992de9c9f0845a208ec3974f75bac80d28532"
+    },
+    {
+      "path": "s4_hotkeys/PresentationNative_cor3.dll",
+      "sha256": "0ee58932efbe967aa303f344295242ac0df86ac160ff7511e236ff7bca3af75a",
+      "size": 1235240,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0ee58932efbe967aa303f344295242ac0df86ac160ff7511e236ff7bca3af75a"
+    },
+    {
+      "path": "s4_hotkeys/PresentationUI.dll",
+      "sha256": "f1a2929abbff9b6ef0118c0d2fd9543d89b3a23d651c5e67597e939c28ffc949",
+      "size": 1259304,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f1a2929abbff9b6ef0118c0d2fd9543d89b3a23d651c5e67597e939c28ffc949"
+    },
+    {
+      "path": "s4_hotkeys/ReachFramework.dll",
+      "sha256": "dab10b72c80e740cf41556acf04082b959aaab3b9badc220047fd52bbf87b954",
+      "size": 1578792,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/dab10b72c80e740cf41556acf04082b959aaab3b9badc220047fd52bbf87b954"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.deps.json",
+      "sha256": "cffbcb02178d923e3ce4ee27df8f79ef102f566247f610ff93816ec9ea1b010a",
+      "size": 36736,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/cffbcb02178d923e3ce4ee27df8f79ef102f566247f610ff93816ec9ea1b010a"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.dll",
+      "sha256": "da9867aabd3f2e7612fb28eef2f9fbcb69962f53d95380c7b77021f3614ae293",
+      "size": 1250816,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/da9867aabd3f2e7612fb28eef2f9fbcb69962f53d95380c7b77021f3614ae293"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.exe",
+      "sha256": "96b77b4012bc54bd5ea135803a8816fb1967dbb93a65695a82b04ed88e71cf57",
+      "size": 162816,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/96b77b4012bc54bd5ea135803a8816fb1967dbb93a65695a82b04ed88e71cf57"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.pdb",
+      "sha256": "8ef92f8679d57282f716b683ef8fc6dbb3307ea1943cd367dd3c2234a768edd8",
+      "size": 222056,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8ef92f8679d57282f716b683ef8fc6dbb3307ea1943cd367dd3c2234a768edd8"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.runtimeconfig.json",
+      "sha256": "60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815",
+      "size": 529,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815"
+    },
+    {
+      "path": "s4_hotkeys/System.AppContext.dll",
+      "sha256": "fa23d5bf0d32953e2a2e9a55198b3868fbfa3aa30b459e56705d6e99e511abed",
+      "size": 15184,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fa23d5bf0d32953e2a2e9a55198b3868fbfa3aa30b459e56705d6e99e511abed"
+    },
+    {
+      "path": "s4_hotkeys/System.Buffers.dll",
+      "sha256": "1e81a9ae5ebb45fb4e3df6cd6f519a82340585d5a124b30df5aedbc6f4837856",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1e81a9ae5ebb45fb4e3df6cd6f519a82340585d5a124b30df5aedbc6f4837856"
+    },
+    {
+      "path": "s4_hotkeys/System.CodeDom.dll",
+      "sha256": "fcdb5e254ef74e7e66ed4c044cdab4e6cebd3976d49d9ec0c1412dadb8dde1dc",
+      "size": 477008,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fcdb5e254ef74e7e66ed4c044cdab4e6cebd3976d49d9ec0c1412dadb8dde1dc"
+    },
+    {
+      "path": "s4_hotkeys/System.Collections.Concurrent.dll",
+      "sha256": "5528882dc3090618d071156bef03439fc44a9c48c2843466295be5b392d5c6e0",
+      "size": 231208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5528882dc3090618d071156bef03439fc44a9c48c2843466295be5b392d5c6e0"
+    },
+    {
+      "path": "s4_hotkeys/System.Collections.Immutable.dll",
+      "sha256": "b31dcba78ba0237365a41e8177eaa5c8c87f5b6cfe1fa7affafe0fdc64203794",
+      "size": 976720,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b31dcba78ba0237365a41e8177eaa5c8c87f5b6cfe1fa7affafe0fdc64203794"
+    },
+    {
+      "path": "s4_hotkeys/System.Collections.NonGeneric.dll",
+      "sha256": "2cb7f80108e8bbbe44e3c7fd319f6c63735b662d4f2dbe078d115988bf3ab122",
+      "size": 104232,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2cb7f80108e8bbbe44e3c7fd319f6c63735b662d4f2dbe078d115988bf3ab122"
+    },
+    {
+      "path": "s4_hotkeys/System.Collections.Specialized.dll",
+      "sha256": "f96241cf3a366a04abf89c841770fdc138c19040d6ebaa1365e1d56819a097bf",
+      "size": 104232,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f96241cf3a366a04abf89c841770fdc138c19040d6ebaa1365e1d56819a097bf"
+    },
+    {
+      "path": "s4_hotkeys/System.Collections.dll",
+      "sha256": "03ca65abea677dd8140433d2a442975ea211718cec4bb55aaf11259866a31f4b",
+      "size": 296744,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/03ca65abea677dd8140433d2a442975ea211718cec4bb55aaf11259866a31f4b"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.Annotations.dll",
+      "sha256": "497e259a2ca694f2f53699dabc7239ba4ffb1eab0f45b8813e398d91bbf321e7",
+      "size": 198480,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/497e259a2ca694f2f53699dabc7239ba4ffb1eab0f45b8813e398d91bbf321e7"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.DataAnnotations.dll",
+      "sha256": "dd51606572ed81f73fcffc7534e31c72410e8e4447b10f66151ce456134f4425",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/dd51606572ed81f73fcffc7534e31c72410e8e4447b10f66151ce456134f4425"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.EventBasedAsync.dll",
+      "sha256": "130dbc5feb16b2a0c538cc9eafead9c393e08b7dc708b9d8ecd103944fb9b58b",
+      "size": 46888,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/130dbc5feb16b2a0c538cc9eafead9c393e08b7dc708b9d8ecd103944fb9b58b"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.Primitives.dll",
+      "sha256": "ef7025629e6ed49b6c2938f87e518e3088de6fd9eadb9f3516ce0892a098ad5f",
+      "size": 79656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ef7025629e6ed49b6c2938f87e518e3088de6fd9eadb9f3516ce0892a098ad5f"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.TypeConverter.dll",
+      "sha256": "25d9cc8cbfa61ab89ad3422cd074539cef2277ee7ef11a69bf2d279436b7afca",
+      "size": 767784,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/25d9cc8cbfa61ab89ad3422cd074539cef2277ee7ef11a69bf2d279436b7afca"
+    },
+    {
+      "path": "s4_hotkeys/System.ComponentModel.dll",
+      "sha256": "f8ff570fcccc9265e29edd8037f6d13c3f9c249a3e96e8229ff36afa8db83079",
+      "size": 30504,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f8ff570fcccc9265e29edd8037f6d13c3f9c249a3e96e8229ff36afa8db83079"
+    },
+    {
+      "path": "s4_hotkeys/System.Configuration.ConfigurationManager.dll",
+      "sha256": "924a15e1e0413a1b55afd0fc4557e6a239c85ad4bd5d84635f1d9c601c6b4ddc",
+      "size": 1046352,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/924a15e1e0413a1b55afd0fc4557e6a239c85ad4bd5d84635f1d9c601c6b4ddc"
+    },
+    {
+      "path": "s4_hotkeys/System.Configuration.dll",
+      "sha256": "44a087e04382959d23d5c899f33b060abd172eb98aa70821168666aa4e95ba4e",
+      "size": 19280,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/44a087e04382959d23d5c899f33b060abd172eb98aa70821168666aa4e95ba4e"
+    },
+    {
+      "path": "s4_hotkeys/System.Console.dll",
+      "sha256": "46531dcef43c38a8366337624c76850521f24a57284bd55bea928c92b2f1d172",
+      "size": 169768,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/46531dcef43c38a8366337624c76850521f24a57284bd55bea928c92b2f1d172"
+    },
+    {
+      "path": "s4_hotkeys/System.Core.dll",
+      "sha256": "aeeec25b38cb0197d81008b9b1c4fe7738e364743694ab5d3450f47be8fbfbc6",
+      "size": 23376,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/aeeec25b38cb0197d81008b9b1c4fe7738e364743694ab5d3450f47be8fbfbc6"
+    },
+    {
+      "path": "s4_hotkeys/System.Data.Common.dll",
+      "sha256": "d430c1594902c278a1583666b57da768913cccbeb3f2f2db5499aefb2df39848",
+      "size": 2770768,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d430c1594902c278a1583666b57da768913cccbeb3f2f2db5499aefb2df39848"
+    },
+    {
+      "path": "s4_hotkeys/System.Data.DataSetExtensions.dll",
+      "sha256": "2956a83be929b5fcfe10cf0cde2f79d09f83a988994d3e1cbbd6ef7bd759f7ea",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2956a83be929b5fcfe10cf0cde2f79d09f83a988994d3e1cbbd6ef7bd759f7ea"
+    },
+    {
+      "path": "s4_hotkeys/System.Data.dll",
+      "sha256": "2745d5413bb07a16fc51d2a4442e1d48798592f5373d390d0d2167248767f884",
+      "size": 25384,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2745d5413bb07a16fc51d2a4442e1d48798592f5373d390d0d2167248767f884"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.Contracts.dll",
+      "sha256": "b0048f39834ca39a1bf75d8a368b97d52a0f0af51f92ea5077f8bf40a14e39bb",
+      "size": 16208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b0048f39834ca39a1bf75d8a368b97d52a0f0af51f92ea5077f8bf40a14e39bb"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.Debug.dll",
+      "sha256": "f265f0031ceb65ff9e536676fec7fdab4ef25cce74ac96736a291e45490186ad",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f265f0031ceb65ff9e536676fec7fdab4ef25cce74ac96736a291e45490186ad"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.DiagnosticSource.dll",
+      "sha256": "f850af792eb64e6ca88eca83d0cabafbe50d22469e00cf1613a42c5f474e793d",
+      "size": 501584,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f850af792eb64e6ca88eca83d0cabafbe50d22469e00cf1613a42c5f474e793d"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.EventLog.Messages.dll",
+      "sha256": "7b07c457393ef085e7e5a8572203527be133953a681f45e733e2c7480cd38c75",
+      "size": 800552,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7b07c457393ef085e7e5a8572203527be133953a681f45e733e2c7480cd38c75"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.EventLog.dll",
+      "sha256": "2cc7db8fcdb38b3f43fde8289e408fab9f8bf21d8997592cd7c5711e9782d7cd",
+      "size": 366376,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2cc7db8fcdb38b3f43fde8289e408fab9f8bf21d8997592cd7c5711e9782d7cd"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.FileVersionInfo.dll",
+      "sha256": "83ecc1fcbd27a97e1ca00368114b3d0704a98ddd3e326390dc36023321d57bac",
+      "size": 46888,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/83ecc1fcbd27a97e1ca00368114b3d0704a98ddd3e326390dc36023321d57bac"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.PerformanceCounter.dll",
+      "sha256": "fe879948aae29fecf043171c5cf1d54da54e542ab489ef029e25ac40b6d59420",
+      "size": 300840,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fe879948aae29fecf043171c5cf1d54da54e542ab489ef029e25ac40b6d59420"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.Process.dll",
+      "sha256": "e808948fabbb164ee7f0640a42c3c758a4ca9995f4527c68fe6d4becb34f1d75",
+      "size": 329512,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e808948fabbb164ee7f0640a42c3c758a4ca9995f4527c68fe6d4becb34f1d75"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.StackTrace.dll",
+      "sha256": "4749b8b59ff8a684e2a1844b0489ffc11fcce8c730f8ca994d0a136ad6a0b138",
+      "size": 46888,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4749b8b59ff8a684e2a1844b0489ffc11fcce8c730f8ca994d0a136ad6a0b138"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.TextWriterTraceListener.dll",
+      "sha256": "a2dbdb3d7b07efa08fd2c5bad0d52c6d60764f996b1609fc89092c92796cee57",
+      "size": 67368,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a2dbdb3d7b07efa08fd2c5bad0d52c6d60764f996b1609fc89092c92796cee57"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.Tools.dll",
+      "sha256": "07447d74e9bb6c659fa8f7c1cb20f2dffba518edfb4317f50cb2ae12a5ab75e9",
+      "size": 15184,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/07447d74e9bb6c659fa8f7c1cb20f2dffba518edfb4317f50cb2ae12a5ab75e9"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.TraceSource.dll",
+      "sha256": "f58440007686dfdfb7ba0088a827a08d300b90ebb7668dd25522d61729e9880c",
+      "size": 141096,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f58440007686dfdfb7ba0088a827a08d300b90ebb7668dd25522d61729e9880c"
+    },
+    {
+      "path": "s4_hotkeys/System.Diagnostics.Tracing.dll",
+      "sha256": "26dd758071c50639de2872e1ec76abb09f8deba0f5e58a463656e131dbe27fa7",
+      "size": 16208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/26dd758071c50639de2872e1ec76abb09f8deba0f5e58a463656e131dbe27fa7"
+    },
+    {
+      "path": "s4_hotkeys/System.DirectoryServices.dll",
+      "sha256": "017ce424cd53346af6e624fe205a95d594c4038002428e7d00da14601d04bac3",
+      "size": 1021736,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/017ce424cd53346af6e624fe205a95d594c4038002428e7d00da14601d04bac3"
+    },
+    {
+      "path": "s4_hotkeys/System.Drawing.Common.dll",
+      "sha256": "dc3ad6e1c37ddd69b3388361295936ffd06fde8f7891ee31d5547453da0c5c94",
+      "size": 923432,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/dc3ad6e1c37ddd69b3388361295936ffd06fde8f7891ee31d5547453da0c5c94"
+    },
+    {
+      "path": "s4_hotkeys/System.Drawing.Primitives.dll",
+      "sha256": "2a16e96a70c91d82cb83a0c626eb9adcef776c3d2f32fddd0751e4f5afaab0b7",
+      "size": 132904,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2a16e96a70c91d82cb83a0c626eb9adcef776c3d2f32fddd0751e4f5afaab0b7"
+    },
+    {
+      "path": "s4_hotkeys/System.Drawing.dll",
+      "sha256": "4a1c2d08af3ade04a2f5003621ead05d223fcb0608e699e8764c2dfd8597b527",
+      "size": 20304,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4a1c2d08af3ade04a2f5003621ead05d223fcb0608e699e8764c2dfd8597b527"
+    },
+    {
+      "path": "s4_hotkeys/System.Dynamic.Runtime.dll",
+      "sha256": "d59142eb7874ff61edbd925cf0b3cb232db66b9e2eeb440375fe0477219cd3cb",
+      "size": 16168,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d59142eb7874ff61edbd925cf0b3cb232db66b9e2eeb440375fe0477219cd3cb"
+    },
+    {
+      "path": "s4_hotkeys/System.Formats.Asn1.dll",
+      "sha256": "75afb94d53d64ed078ae37ed3dd5ebdbc5afe8b3a1c9df42237dbba7ca8d3a8e",
+      "size": 239400,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/75afb94d53d64ed078ae37ed3dd5ebdbc5afe8b3a1c9df42237dbba7ca8d3a8e"
+    },
+    {
+      "path": "s4_hotkeys/System.Formats.Nrbf.dll",
+      "sha256": "f55ffef7dc20bd42798eed619b52d53ce6a1eafbd9e8a621121691eaf961cf7b",
+      "size": 137000,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f55ffef7dc20bd42798eed619b52d53ce6a1eafbd9e8a621121691eaf961cf7b"
+    },
+    {
+      "path": "s4_hotkeys/System.Formats.Tar.dll",
+      "sha256": "5d26e8a4e5e3a2845d89e387ed20a0589efe8daa9e3485727339522da2c8442e",
+      "size": 288592,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5d26e8a4e5e3a2845d89e387ed20a0589efe8daa9e3485727339522da2c8442e"
+    },
+    {
+      "path": "s4_hotkeys/System.Globalization.Calendars.dll",
+      "sha256": "2ec13077b0d8f12ba62928008f766ee9c6eba8fd079803a0ec82df3adb7715d7",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2ec13077b0d8f12ba62928008f766ee9c6eba8fd079803a0ec82df3adb7715d7"
+    },
+    {
+      "path": "s4_hotkeys/System.Globalization.Extensions.dll",
+      "sha256": "fe0d21644443eb4ca3afa2cd63bfec2ff52c1c9f7cc320c9d11a54e06fd68fe9",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fe0d21644443eb4ca3afa2cd63bfec2ff52c1c9f7cc320c9d11a54e06fd68fe9"
+    },
+    {
+      "path": "s4_hotkeys/System.Globalization.dll",
+      "sha256": "c932079634fa0b639f68a175867340d5e4bfacb4ebc1120d45fe975692a95ddb",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c932079634fa0b639f68a175867340d5e4bfacb4ebc1120d45fe975692a95ddb"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Compression.Brotli.dll",
+      "sha256": "1fbc4ec143927a1c1ba6bf3239b6e5bb020a58d5e7f680b2a2ec56fd40e174c5",
+      "size": 83752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1fbc4ec143927a1c1ba6bf3239b6e5bb020a58d5e7f680b2a2ec56fd40e174c5"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Compression.FileSystem.dll",
+      "sha256": "ea5f4bd2c8f8d36205ff3f6fdc306d663ff615e9b0c2f5fd522ad444b46bb6ed",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ea5f4bd2c8f8d36205ff3f6fdc306d663ff615e9b0c2f5fd522ad444b46bb6ed"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Compression.Native.dll",
+      "sha256": "3c17f42613bd621ea4b32987154296d86924c275ee2bc2a762c4d465f34aafa9",
+      "size": 937256,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/3c17f42613bd621ea4b32987154296d86924c275ee2bc2a762c4d465f34aafa9"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Compression.ZipFile.dll",
+      "sha256": "7b8ab722f2f680492bec59a1fbe0f111eb2bf79c0a61b8196714e71f09682f12",
+      "size": 100136,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7b8ab722f2f680492bec59a1fbe0f111eb2bf79c0a61b8196714e71f09682f12"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Compression.dll",
+      "sha256": "e13b6be96376a948a3fd05318353c242169b51763c8cc5069361097a9614c721",
+      "size": 419624,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e13b6be96376a948a3fd05318353c242169b51763c8cc5069361097a9614c721"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.FileSystem.AccessControl.dll",
+      "sha256": "1a31770c73108746e92d1c65e714db52b669c7b3addeb1632df0deefa302d7e7",
+      "size": 104232,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1a31770c73108746e92d1c65e714db52b669c7b3addeb1632df0deefa302d7e7"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.FileSystem.DriveInfo.dll",
+      "sha256": "da1a22122a69b46b3cc403934825f438ff2bd2961436e02b16b4f15be9fd97b3",
+      "size": 55080,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/da1a22122a69b46b3cc403934825f438ff2bd2961436e02b16b4f15be9fd97b3"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.FileSystem.Primitives.dll",
+      "sha256": "5ebd12617531acec382d9380e62cab5cd2044fea13bec0642ef2b87113baf60e",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5ebd12617531acec382d9380e62cab5cd2044fea13bec0642ef2b87113baf60e"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.FileSystem.Watcher.dll",
+      "sha256": "0ef594489e78fb209d8369c28d3ce809128b69fcf856ee60f7c465169cb45d9f",
+      "size": 87848,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0ef594489e78fb209d8369c28d3ce809128b69fcf856ee60f7c465169cb45d9f"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.FileSystem.dll",
+      "sha256": "d084eae5b64ff348338380f8ffa5d65a896cc403ad66f77119b6f85c68db5cd7",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d084eae5b64ff348338380f8ffa5d65a896cc403ad66f77119b6f85c68db5cd7"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.IsolatedStorage.dll",
+      "sha256": "d432160e04222e4eeff15a1c5203ff90c5664f33d3ae9d1d72417aa227829c2a",
+      "size": 87848,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d432160e04222e4eeff15a1c5203ff90c5664f33d3ae9d1d72417aa227829c2a"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.MemoryMappedFiles.dll",
+      "sha256": "f54442b701582413449ae71ef54352242df12090260c971b34e847020c0de493",
+      "size": 83752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f54442b701582413449ae71ef54352242df12090260c971b34e847020c0de493"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Packaging.dll",
+      "sha256": "65aca23002f726e7cc86c96187209f1b285c07f9bc0fc9290bd0c78870b541e8",
+      "size": 321320,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/65aca23002f726e7cc86c96187209f1b285c07f9bc0fc9290bd0c78870b541e8"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Pipelines.dll",
+      "sha256": "a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70",
+      "size": 190248,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Pipes.AccessControl.dll",
+      "sha256": "a5682151c3a757572fa76d844b8692f88ede5c41f96342ef845536527c66f40d",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a5682151c3a757572fa76d844b8692f88ede5c41f96342ef845536527c66f40d"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.Pipes.dll",
+      "sha256": "e111e64f951ff9ba2145f881cf8894c9ff818d32e0c7676eed4de4dc48ef7d3a",
+      "size": 165672,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e111e64f951ff9ba2145f881cf8894c9ff818d32e0c7676eed4de4dc48ef7d3a"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.UnmanagedMemoryStream.dll",
+      "sha256": "06690654c707a72d49fec11020f68584dafe775091880256b52f479d627f275b",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/06690654c707a72d49fec11020f68584dafe775091880256b52f479d627f275b"
+    },
+    {
+      "path": "s4_hotkeys/System.IO.dll",
+      "sha256": "13c850a16961ceb9441c44b7737aacc5913c7c3c2b36e634dbad701455d12e21",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/13c850a16961ceb9441c44b7737aacc5913c7c3c2b36e634dbad701455d12e21"
+    },
+    {
+      "path": "s4_hotkeys/System.Linq.AsyncEnumerable.dll",
+      "sha256": "fe30f7b284e4134485345056b49e01844221fdf41b106082bb2f478077ec7058",
+      "size": 1292072,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fe30f7b284e4134485345056b49e01844221fdf41b106082bb2f478077ec7058"
+    },
+    {
+      "path": "s4_hotkeys/System.Linq.Expressions.dll",
+      "sha256": "890debe4c48fedd0bed2d0aaa5b49abd306a2e66fbabadd0337a0775bb18134e",
+      "size": 3639080,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/890debe4c48fedd0bed2d0aaa5b49abd306a2e66fbabadd0337a0775bb18134e"
+    },
+    {
+      "path": "s4_hotkeys/System.Linq.Parallel.dll",
+      "sha256": "b7e370c551e535272c010674aa5778e72c8243f24612407b4c42ec2709a500b1",
+      "size": 776016,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b7e370c551e535272c010674aa5778e72c8243f24612407b4c42ec2709a500b1"
+    },
+    {
+      "path": "s4_hotkeys/System.Linq.Queryable.dll",
+      "sha256": "1e860d06cb56f21520e6485443807d89ca13726ce092fecbde9ac08e5026ccdf",
+      "size": 182056,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1e860d06cb56f21520e6485443807d89ca13726ce092fecbde9ac08e5026ccdf"
+    },
+    {
+      "path": "s4_hotkeys/System.Linq.dll",
+      "sha256": "ca7fb3dbcde733396ae6883b07bbd832710945e27e04e3f4245152686e5c3266",
+      "size": 698152,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ca7fb3dbcde733396ae6883b07bbd832710945e27e04e3f4245152686e5c3266"
+    },
+    {
+      "path": "s4_hotkeys/System.Memory.dll",
+      "sha256": "a1b4d2d9f208c01d99c725f6f4b0ce6b81e60824d45915290e80e69bbd57e0c8",
+      "size": 161576,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a1b4d2d9f208c01d99c725f6f4b0ce6b81e60824d45915290e80e69bbd57e0c8"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Http.Json.dll",
+      "sha256": "94d44207d00ea6e867c5aedcdb599530145a01f09a4a191e2dd5b6698f83cb70",
+      "size": 128808,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/94d44207d00ea6e867c5aedcdb599530145a01f09a4a191e2dd5b6698f83cb70"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Http.dll",
+      "sha256": "4f69c7ade1f2cb25f4058d303f45113fd43a5c3ccecae272ac82b7c05b390f6a",
+      "size": 1746728,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4f69c7ade1f2cb25f4058d303f45113fd43a5c3ccecae272ac82b7c05b390f6a"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.HttpListener.dll",
+      "sha256": "400c2e9e9de8515bb1ae59e082a24b3dc7b827faf55d5753d2142c01f857a25c",
+      "size": 534312,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/400c2e9e9de8515bb1ae59e082a24b3dc7b827faf55d5753d2142c01f857a25c"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Mail.dll",
+      "sha256": "69180f8c7975c12694c87c05e5a568d1f06b14ebe0c4dc0a3a03e6ccfc2c416c",
+      "size": 481104,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/69180f8c7975c12694c87c05e5a568d1f06b14ebe0c4dc0a3a03e6ccfc2c416c"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.NameResolution.dll",
+      "sha256": "d7491f025b30dcda83b9ca55d0ad602aad7d9daf3eb82fea96373a16a3a10f32",
+      "size": 124712,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d7491f025b30dcda83b9ca55d0ad602aad7d9daf3eb82fea96373a16a3a10f32"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.NetworkInformation.dll",
+      "sha256": "5a60e9b537bd80e6b49f236af30414f39ce4e7d46338edd7d21cf9bae9acf4fc",
+      "size": 157480,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5a60e9b537bd80e6b49f236af30414f39ce4e7d46338edd7d21cf9bae9acf4fc"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Ping.dll",
+      "sha256": "6787e2be51db840a02defa646a89aae45eaff4c03dac1eb0909823516016c133",
+      "size": 91984,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6787e2be51db840a02defa646a89aae45eaff4c03dac1eb0909823516016c133"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Primitives.dll",
+      "sha256": "d3a75ffad3bb8289710e4c5701430d59fc13c05c98792b8f267fe0a23feb07a0",
+      "size": 210728,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d3a75ffad3bb8289710e4c5701430d59fc13c05c98792b8f267fe0a23feb07a0"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Quic.dll",
+      "sha256": "af1318d32b4a3445eaf973f0d02b9b9bfb6bdabdef57c40a06772b3c8c2166a2",
+      "size": 358184,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/af1318d32b4a3445eaf973f0d02b9b9bfb6bdabdef57c40a06772b3c8c2166a2"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Requests.dll",
+      "sha256": "4ca9b2cd6f913aaa8ecdae51108b33953a66900c4685e067abb3908826c26302",
+      "size": 374568,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4ca9b2cd6f913aaa8ecdae51108b33953a66900c4685e067abb3908826c26302"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Security.dll",
+      "sha256": "fbb33c7c20432b4403d5a39e47d9d9dc37a6b126f1e4baab9d2b4964df1e91b9",
+      "size": 665384,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fbb33c7c20432b4403d5a39e47d9d9dc37a6b126f1e4baab9d2b4964df1e91b9"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.ServerSentEvents.dll",
+      "sha256": "b969a28ad77b0569e2c9c3284a87c598d200564f003ca4c5664dd3d47b10d012",
+      "size": 83752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b969a28ad77b0569e2c9c3284a87c598d200564f003ca4c5664dd3d47b10d012"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.ServicePoint.dll",
+      "sha256": "84776fbd0ab6c7c1c03268cf70dd64698f2b9b8c296a07b5dfb6f166b6303e9e",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/84776fbd0ab6c7c1c03268cf70dd64698f2b9b8c296a07b5dfb6f166b6303e9e"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.Sockets.dll",
+      "sha256": "ce59743de55623982980e724937a26a63056ecde915339c2d0f664cd03f0726f",
+      "size": 530216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ce59743de55623982980e724937a26a63056ecde915339c2d0f664cd03f0726f"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.WebClient.dll",
+      "sha256": "48eb56700d180dce37e845ab3203194fc85bb7c168166aaf90bc6b790336065b",
+      "size": 165672,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/48eb56700d180dce37e845ab3203194fc85bb7c168166aaf90bc6b790336065b"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.WebHeaderCollection.dll",
+      "sha256": "444d4f3c425cfe25a6be30dc76a0908547c948036badd30662b5406916b4a626",
+      "size": 63272,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/444d4f3c425cfe25a6be30dc76a0908547c948036badd30662b5406916b4a626"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.WebProxy.dll",
+      "sha256": "0ccf497a165ea1383df6a9f2694ca89cc93794cd0b58f90a654b4b81758c5568",
+      "size": 42792,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0ccf497a165ea1383df6a9f2694ca89cc93794cd0b58f90a654b4b81758c5568"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.WebSockets.Client.dll",
+      "sha256": "a80a058a8ceb036ac0e9ca648f111beaabe0eb486e8ed3fc74fbc2a112884026",
+      "size": 104272,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a80a058a8ceb036ac0e9ca648f111beaabe0eb486e8ed3fc74fbc2a112884026"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.WebSockets.dll",
+      "sha256": "7adbc630bcbd6d3407a746fadb6f10c2a785e900cd8d2b00a929ecf94a6a8e2a",
+      "size": 243496,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7adbc630bcbd6d3407a746fadb6f10c2a785e900cd8d2b00a929ecf94a6a8e2a"
+    },
+    {
+      "path": "s4_hotkeys/System.Net.dll",
+      "sha256": "b537561599489bc5616dea5ad35e2f54be1219a1804be8893d411c80dc689b2f",
+      "size": 17192,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b537561599489bc5616dea5ad35e2f54be1219a1804be8893d411c80dc689b2f"
+    },
+    {
+      "path": "s4_hotkeys/System.Numerics.Vectors.dll",
+      "sha256": "0fc235b05f37954dde9bc9e9e402c75e315c53f884e65dfb68da1f29c51be255",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0fc235b05f37954dde9bc9e9e402c75e315c53f884e65dfb68da1f29c51be255"
+    },
+    {
+      "path": "s4_hotkeys/System.Numerics.dll",
+      "sha256": "737e6d0a72684cd584547baa20720c65144754897036dcacca42218e96ce2259",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/737e6d0a72684cd584547baa20720c65144754897036dcacca42218e96ce2259"
+    },
+    {
+      "path": "s4_hotkeys/System.ObjectModel.dll",
+      "sha256": "227e7d57538bdbed8ca4e2371bb3cf784fa46cdd4cc66eefd567c53e1e42af51",
+      "size": 79656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/227e7d57538bdbed8ca4e2371bb3cf784fa46cdd4cc66eefd567c53e1e42af51"
+    },
+    {
+      "path": "s4_hotkeys/System.Printing.dll",
+      "sha256": "31f156e74b5618c7d766fe1c42b3ad484d43270d0e5b8b466b9e3e66eaafc247",
+      "size": 968488,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/31f156e74b5618c7d766fe1c42b3ad484d43270d0e5b8b466b9e3e66eaafc247"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.CoreLib.dll",
+      "sha256": "d13612758547cc809930abb1c3ed60e147576b9d6805d4484c9778952b778a23",
+      "size": 16033616,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d13612758547cc809930abb1c3ed60e147576b9d6805d4484c9778952b778a23"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.DataContractSerialization.dll",
+      "sha256": "8995b42560d31bfd47eaaec8339c17a48350333a0ca7d4ab31687725f32d452b",
+      "size": 2062120,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8995b42560d31bfd47eaaec8339c17a48350333a0ca7d4ab31687725f32d452b"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.Uri.dll",
+      "sha256": "b6056936bd866ad12f654052bfbce23cdeba365981dfc3521cd2792ee1a04f07",
+      "size": 255784,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b6056936bd866ad12f654052bfbce23cdeba365981dfc3521cd2792ee1a04f07"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.Windows.Core.dll",
+      "sha256": "012451b8a521ecc3b4d598264363f19206649a8847176cc0f75f85162bf0ecf3",
+      "size": 1910608,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/012451b8a521ecc3b4d598264363f19206649a8847176cc0f75f85162bf0ecf3"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.Windows.GdiPlus.dll",
+      "sha256": "441d2dd9624eb7eec8488821c5d6e95403ee7125240895d69e320e517388299a",
+      "size": 427816,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/441d2dd9624eb7eec8488821c5d6e95403ee7125240895d69e320e517388299a"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.Xml.Linq.dll",
+      "sha256": "b130b4a477b018a465e0384d3c2c75bc3b6d17a8b0fd364aabd7719b6a9bc38d",
+      "size": 390992,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b130b4a477b018a465e0384d3c2c75bc3b6d17a8b0fd364aabd7719b6a9bc38d"
+    },
+    {
+      "path": "s4_hotkeys/System.Private.Xml.dll",
+      "sha256": "45aea19a4123fae54be714592abe98bf3189b7c0697ae37908cd7ae44e6c3e62",
+      "size": 7788328,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/45aea19a4123fae54be714592abe98bf3189b7c0697ae37908cd7ae44e6c3e62"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.DispatchProxy.dll",
+      "sha256": "892bcca05a870406e3a4f42a979dffb0a72a53e36dcdb8717266d687dd1a292f",
+      "size": 75560,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/892bcca05a870406e3a4f42a979dffb0a72a53e36dcdb8717266d687dd1a292f"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Emit.ILGeneration.dll",
+      "sha256": "641fa6c825a620b8c661e95aab3f75f4baaaf3d58d1456f5f1579e19da4e49cb",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/641fa6c825a620b8c661e95aab3f75f4baaaf3d58d1456f5f1579e19da4e49cb"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Emit.Lightweight.dll",
+      "sha256": "c730d78f21f2d2ea97dcc910bf3c4d7afa6ca1db99de90d764cd8b99a5240b3e",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c730d78f21f2d2ea97dcc910bf3c4d7afa6ca1db99de90d764cd8b99a5240b3e"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Emit.dll",
+      "sha256": "3bf8bd522ea50b91e299d606917d26b351fb293c417fe8a5328e7449539e3227",
+      "size": 309072,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/3bf8bd522ea50b91e299d606917d26b351fb293c417fe8a5328e7449539e3227"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Extensions.dll",
+      "sha256": "e3f6515efa85293687f29e6eacf903d777fda2fa1528e13c8753603a164155d7",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e3f6515efa85293687f29e6eacf903d777fda2fa1528e13c8753603a164155d7"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Metadata.dll",
+      "sha256": "2400c28cf077bfcc028922caf26d2b4c2ecf72bba5a153f39c1cc3fe406c63d2",
+      "size": 1156904,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2400c28cf077bfcc028922caf26d2b4c2ecf72bba5a153f39c1cc3fe406c63d2"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.Primitives.dll",
+      "sha256": "4d5110183f9b41b8c888f12a79176af444502a93a0c26ba286a9380d7a2a487e",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4d5110183f9b41b8c888f12a79176af444502a93a0c26ba286a9380d7a2a487e"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.TypeExtensions.dll",
+      "sha256": "87c87a9e9f992caef39b6f4d54ef1515191048c8e085d90b5e824ee6146969e2",
+      "size": 42792,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/87c87a9e9f992caef39b6f4d54ef1515191048c8e085d90b5e824ee6146969e2"
+    },
+    {
+      "path": "s4_hotkeys/System.Reflection.dll",
+      "sha256": "6fd3ec40a7b895f358b188bed4988f54471006bbd7a99bc2b51ca1d1687e27dd",
+      "size": 16168,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6fd3ec40a7b895f358b188bed4988f54471006bbd7a99bc2b51ca1d1687e27dd"
+    },
+    {
+      "path": "s4_hotkeys/System.Resources.Extensions.dll",
+      "sha256": "c61f8472092b6944fbb03b609441101f6554a8ab5ae2477b7a0d80e4aa27a79d",
+      "size": 194384,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c61f8472092b6944fbb03b609441101f6554a8ab5ae2477b7a0d80e4aa27a79d"
+    },
+    {
+      "path": "s4_hotkeys/System.Resources.Reader.dll",
+      "sha256": "61a1299a0ae9c12488b9744a86ebf80b61bebf132dc5c9693653444203be60cd",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/61a1299a0ae9c12488b9744a86ebf80b61bebf132dc5c9693653444203be60cd"
+    },
+    {
+      "path": "s4_hotkeys/System.Resources.ResourceManager.dll",
+      "sha256": "deba2f51a1b457b337456c096d227b2e8c4ab3b212f4d0b7a90750841b6a1e81",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/deba2f51a1b457b337456c096d227b2e8c4ab3b212f4d0b7a90750841b6a1e81"
+    },
+    {
+      "path": "s4_hotkeys/System.Resources.Writer.dll",
+      "sha256": "f5ecc3f737f0406d6965d476de93d1525caa563b36398b25f0d8dadfc8a3a84e",
+      "size": 50984,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f5ecc3f737f0406d6965d476de93d1525caa563b36398b25f0d8dadfc8a3a84e"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "6daf01aa1b6f12d382575830e70c87fc8ae6faeb6953aa9b74ac1acc2eb9cde3",
+      "size": 15184,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6daf01aa1b6f12d382575830e70c87fc8ae6faeb6953aa9b74ac1acc2eb9cde3"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.CompilerServices.VisualC.dll",
+      "sha256": "ba00704170003ae7525e6f08aeac2d1e8ba0735e5dc6a82fc537c1f5990821f7",
+      "size": 30544,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ba00704170003ae7525e6f08aeac2d1e8ba0735e5dc6a82fc537c1f5990821f7"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Extensions.dll",
+      "sha256": "65c09f5fde0c7bd89c4a9fcbb3ad779700739f48f904a291fe1f451df6980ddc",
+      "size": 17704,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/65c09f5fde0c7bd89c4a9fcbb3ad779700739f48f904a291fe1f451df6980ddc"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Handles.dll",
+      "sha256": "e8c3b94d55d91f1d8b89eee46331075649fefb3ae2a549982808ffb3b914c9b0",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e8c3b94d55d91f1d8b89eee46331075649fefb3ae2a549982808ffb3b914c9b0"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.InteropServices.JavaScript.dll",
+      "sha256": "be45d4d7dfaee1cef31069d7a5873b6f669ad35915c896f5cf0452bb71721bce",
+      "size": 51024,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/be45d4d7dfaee1cef31069d7a5873b6f669ad35915c896f5cf0452bb71721bce"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.InteropServices.RuntimeInformation.dll",
+      "sha256": "70eeeb3daa02752d515037540e2c9f88dfdafcbff340a97282cc56f77a98e92e",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/70eeeb3daa02752d515037540e2c9f88dfdafcbff340a97282cc56f77a98e92e"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.InteropServices.dll",
+      "sha256": "11a685279b8f4874d48ec19d343122d68e125a6eefec02f15677d3a9d63ea9e6",
+      "size": 112424,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/11a685279b8f4874d48ec19d343122d68e125a6eefec02f15677d3a9d63ea9e6"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Intrinsics.dll",
+      "sha256": "3f5567d0ce8fbd0751796c22ee448e6027d2a6bb42e93acfd17bab9c5f9ea4ed",
+      "size": 17192,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/3f5567d0ce8fbd0751796c22ee448e6027d2a6bb42e93acfd17bab9c5f9ea4ed"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Loader.dll",
+      "sha256": "12184de17740ff18087b29610fb85225ed31cab189e6b7d6222cbc54dc4b9935",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/12184de17740ff18087b29610fb85225ed31cab189e6b7d6222cbc54dc4b9935"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Numerics.dll",
+      "sha256": "7aab128409370a428a809695dd52e69b9f4268d1d5f97c489970b9bdab6dff10",
+      "size": 354088,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7aab128409370a428a809695dd52e69b9f4268d1d5f97c489970b9bdab6dff10"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Serialization.Formatters.dll",
+      "sha256": "5077cd73216ff66a4d2e075b181f1e70f7522dcdefe3f52cd563591d7361f1f2",
+      "size": 124712,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5077cd73216ff66a4d2e075b181f1e70f7522dcdefe3f52cd563591d7361f1f2"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Serialization.Json.dll",
+      "sha256": "2905c4012cd95350e29e483e17ddff908e76c240830e2536ac43f6df860fa954",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2905c4012cd95350e29e483e17ddff908e76c240830e2536ac43f6df860fa954"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Serialization.Primitives.dll",
+      "sha256": "472132b8080ccf8b1a7f64f53013848798a47c9bfa0f484db94b57a2d884f4f5",
+      "size": 38696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/472132b8080ccf8b1a7f64f53013848798a47c9bfa0f484db94b57a2d884f4f5"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Serialization.Xml.dll",
+      "sha256": "5c74b859eef71850f12450fcbe88a987bf35efd14b879cdbe25ad0e5fbea7f7d",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5c74b859eef71850f12450fcbe88a987bf35efd14b879cdbe25ad0e5fbea7f7d"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.Serialization.dll",
+      "sha256": "2d0a67738d526a979a7343044d93fa3e1ab89261d318e2d9482acc1e0653f4c6",
+      "size": 17192,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2d0a67738d526a979a7343044d93fa3e1ab89261d318e2d9482acc1e0653f4c6"
+    },
+    {
+      "path": "s4_hotkeys/System.Runtime.dll",
+      "sha256": "6a8ea7e045b0483fa390b62142151b6c7801071dd9c4dfe245c52d648de48dae",
+      "size": 44840,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6a8ea7e045b0483fa390b62142151b6c7801071dd9c4dfe245c52d648de48dae"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.AccessControl.dll",
+      "sha256": "da78692b41395f866319fdaca103cd3420bba7749dbeb90ba1ca6c32faefe296",
+      "size": 227112,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/da78692b41395f866319fdaca103cd3420bba7749dbeb90ba1ca6c32faefe296"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Claims.dll",
+      "sha256": "011c82473141147a3807b17a4cf815a473c3b7e6541e6b7bb226ea280f862da7",
+      "size": 100136,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/011c82473141147a3807b17a4cf815a473c3b7e6541e6b7bb226ea280f862da7"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Algorithms.dll",
+      "sha256": "07278a68b8ecd55e19dbf8ceb3a78bc1ea09256ef5d4135c227429634d92c727",
+      "size": 17192,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/07278a68b8ecd55e19dbf8ceb3a78bc1ea09256ef5d4135c227429634d92c727"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Cng.dll",
+      "sha256": "c5ba0e82fd11c8bcc96257890629f9e2deefefebe69e4a14dc75b31af6b84a25",
+      "size": 16168,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c5ba0e82fd11c8bcc96257890629f9e2deefefebe69e4a14dc75b31af6b84a25"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Csp.dll",
+      "sha256": "8b66ae9f78addf1dee4fd520b113e2ed510e923d9f4128d4f4dd6b24b0a05f79",
+      "size": 16168,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8b66ae9f78addf1dee4fd520b113e2ed510e923d9f4128d4f4dd6b24b0a05f79"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Encoding.dll",
+      "sha256": "5788c2d633a07379bcf6e48cca41af2b027a98b644ce5fa2587d1f81e4155654",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5788c2d633a07379bcf6e48cca41af2b027a98b644ce5fa2587d1f81e4155654"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.OpenSsl.dll",
+      "sha256": "7e973cfe1b976fece324d6c6742a1c632444cfeb5d51986a46574cc6c7b4683d",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7e973cfe1b976fece324d6c6742a1c632444cfeb5d51986a46574cc6c7b4683d"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Pkcs.dll",
+      "sha256": "f98ee09e18f1ecac891da26bb82f01c18ebddf0dc1ab161755181882c59633d5",
+      "size": 767824,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f98ee09e18f1ecac891da26bb82f01c18ebddf0dc1ab161755181882c59633d5"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Primitives.dll",
+      "sha256": "32204a28e63b22ea5d914dfb5738e6d06ef223b5ad9b6aec16d2f15d800b731c",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/32204a28e63b22ea5d914dfb5738e6d06ef223b5ad9b6aec16d2f15d800b731c"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.ProtectedData.dll",
+      "sha256": "de8ce91b9a4bc7559e2d631554b167796ac2f47525c2fd39689929712b8d1562",
+      "size": 59216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/de8ce91b9a4bc7559e2d631554b167796ac2f47525c2fd39689929712b8d1562"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.X509Certificates.dll",
+      "sha256": "b5f2227f81681bb106e60e49561a3d0b3e670987264789f82ccbf49b2c9b7725",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b5f2227f81681bb106e60e49561a3d0b3e670987264789f82ccbf49b2c9b7725"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.Xml.dll",
+      "sha256": "91642787f76f31d27b666f5c860967f3693a71c5d6d7e62a736cc025fb201ed8",
+      "size": 472872,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/91642787f76f31d27b666f5c860967f3693a71c5d6d7e62a736cc025fb201ed8"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Cryptography.dll",
+      "sha256": "bcde2eeddffb4b7fccc219c0291bf1d1c24bde9825bec2c30d46a2d03a46f6df",
+      "size": 2549544,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/bcde2eeddffb4b7fccc219c0291bf1d1c24bde9825bec2c30d46a2d03a46f6df"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Permissions.dll",
+      "sha256": "09acc4ffb41238fe1a3e22eab57e3fab458c4b61c5d9e662befa9148141f5415",
+      "size": 190248,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/09acc4ffb41238fe1a3e22eab57e3fab458c4b61c5d9e662befa9148141f5415"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Principal.Windows.dll",
+      "sha256": "2302a4a409591ce59a57e33eeabd9f82a0ca7b3887ec11f579c93b6bf5d75224",
+      "size": 178000,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2302a4a409591ce59a57e33eeabd9f82a0ca7b3887ec11f579c93b6bf5d75224"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.Principal.dll",
+      "sha256": "29f971eaf1e220782c26d9462ba04a03610af162cbbca909652dd6df61aaf6eb",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/29f971eaf1e220782c26d9462ba04a03610af162cbbca909652dd6df61aaf6eb"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.SecureString.dll",
+      "sha256": "dc767626a3ab7387feb8c9b35cf5c52d45e598ac5abe446e258f7430cf6f9093",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/dc767626a3ab7387feb8c9b35cf5c52d45e598ac5abe446e258f7430cf6f9093"
+    },
+    {
+      "path": "s4_hotkeys/System.Security.dll",
+      "sha256": "1b7d57ace9b2b1bae68af0c2fe48a754fbd5884e4f2d69181bc8d1b6c8aba569",
+      "size": 18216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1b7d57ace9b2b1bae68af0c2fe48a754fbd5884e4f2d69181bc8d1b6c8aba569"
+    },
+    {
+      "path": "s4_hotkeys/System.ServiceModel.Web.dll",
+      "sha256": "eb9acaa46f870a7c7583a6db4afd7e866fdbc7e996a048198f47923b4b5c8733",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/eb9acaa46f870a7c7583a6db4afd7e866fdbc7e996a048198f47923b4b5c8733"
+    },
+    {
+      "path": "s4_hotkeys/System.ServiceProcess.dll",
+      "sha256": "99002c37ede03fe628a665c5f14e2216faa98d6639a28bf4390f959d5e341e97",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/99002c37ede03fe628a665c5f14e2216faa98d6639a28bf4390f959d5e341e97"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.Encoding.CodePages.dll",
+      "sha256": "ca2787f6a96ffff9d343d4414c65884b3de777c3b0be8aaaede9b7f3906e8ea2",
+      "size": 861992,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ca2787f6a96ffff9d343d4414c65884b3de777c3b0be8aaaede9b7f3906e8ea2"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.Encoding.Extensions.dll",
+      "sha256": "d6c96a1205ff82729d99f0239714f5569950bb8e674b8de447977664f544a483",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d6c96a1205ff82729d99f0239714f5569950bb8e674b8de447977664f544a483"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.Encoding.dll",
+      "sha256": "6e2e78ab945480208ac75eae3119e39cc287b4e073ce43c95fbdab02a7e3e13f",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6e2e78ab945480208ac75eae3119e39cc287b4e073ce43c95fbdab02a7e3e13f"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.Encodings.Web.dll",
+      "sha256": "8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55",
+      "size": 124712,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.Json.dll",
+      "sha256": "e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675",
+      "size": 1890088,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675"
+    },
+    {
+      "path": "s4_hotkeys/System.Text.RegularExpressions.dll",
+      "sha256": "0f8447948f54dc4caac361b0936779b01a73bbe74e91e70f84f416f3954b14c6",
+      "size": 1034024,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0f8447948f54dc4caac361b0936779b01a73bbe74e91e70f84f416f3954b14c6"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.AccessControl.dll",
+      "sha256": "4ff7ac4a24cdc27c33d663ca998069f498b4bf36c6753a3d367a3714c503b039",
+      "size": 75560,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/4ff7ac4a24cdc27c33d663ca998069f498b4bf36c6753a3d367a3714c503b039"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Channels.dll",
+      "sha256": "e1c1bc4f6e47cca2809f9b61f0e7ddcb236f6edaa139f22ed6651e5ce2a661df",
+      "size": 157480,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e1c1bc4f6e47cca2809f9b61f0e7ddcb236f6edaa139f22ed6651e5ce2a661df"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Overlapped.dll",
+      "sha256": "3454482822ef85809b6ac82d893f91c59d00c5f9bac80b974d48c9557bc710ae",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/3454482822ef85809b6ac82d893f91c59d00c5f9bac80b974d48c9557bc710ae"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Tasks.Dataflow.dll",
+      "sha256": "ed85291e1d9462b92ac78e3bad7e3862029c5ddf30baeb2856632171ed93fe10",
+      "size": 472912,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ed85291e1d9462b92ac78e3bad7e3862029c5ddf30baeb2856632171ed93fe10"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Tasks.Extensions.dll",
+      "sha256": "32aa45817dcbdb225877caa70d8b6df59c1d5f27e19b789ac70ec18956af6252",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/32aa45817dcbdb225877caa70d8b6df59c1d5f27e19b789ac70ec18956af6252"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Tasks.Parallel.dll",
+      "sha256": "b2d1b8c21d61327bf66c55e8e599edd94077c5ba555a3ab770ce5b61dfe84c4c",
+      "size": 132904,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b2d1b8c21d61327bf66c55e8e599edd94077c5ba555a3ab770ce5b61dfe84c4c"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Tasks.dll",
+      "sha256": "2cc8da80b1317cc395117e757ed96d1ebbe0c1e1a01b983720d857b1be8c4005",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2cc8da80b1317cc395117e757ed96d1ebbe0c1e1a01b983720d857b1be8c4005"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Thread.dll",
+      "sha256": "2763336d50081c7a93f6c49f32b14eb9e839b7c966fb67988ff0a3d80c60a8f9",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2763336d50081c7a93f6c49f32b14eb9e839b7c966fb67988ff0a3d80c60a8f9"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.ThreadPool.dll",
+      "sha256": "465facac74d098c60b4078112f92c2f62248651369dceb8f779ded2b900ce518",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/465facac74d098c60b4078112f92c2f62248651369dceb8f779ded2b900ce518"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.Timer.dll",
+      "sha256": "ca708761d1be2dca704b93fe12e8770e3acc0ca7e12d89d50e2b81d8372f1333",
+      "size": 15184,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ca708761d1be2dca704b93fe12e8770e3acc0ca7e12d89d50e2b81d8372f1333"
+    },
+    {
+      "path": "s4_hotkeys/System.Threading.dll",
+      "sha256": "34e3b89181fce042b7378381ccfe18f1856033c510e31f919420d5b043f49e65",
+      "size": 83752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/34e3b89181fce042b7378381ccfe18f1856033c510e31f919420d5b043f49e65"
+    },
+    {
+      "path": "s4_hotkeys/System.Transactions.Local.dll",
+      "sha256": "adff949f6ab278c77be95d5964fe7c7ed121a0e01346e4066774bd8fb60cfa09",
+      "size": 640808,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/adff949f6ab278c77be95d5964fe7c7ed121a0e01346e4066774bd8fb60cfa09"
+    },
+    {
+      "path": "s4_hotkeys/System.Transactions.dll",
+      "sha256": "952fc7710c3b4a372116d847541a4a336090906687589c8b7e26cbde77f461b9",
+      "size": 16680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/952fc7710c3b4a372116d847541a4a336090906687589c8b7e26cbde77f461b9"
+    },
+    {
+      "path": "s4_hotkeys/System.ValueTuple.dll",
+      "sha256": "465b003561e5f59269bdef84f4b6e928044c3023ca63aeb6107c33f0c4865e44",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/465b003561e5f59269bdef84f4b6e928044c3023ca63aeb6107c33f0c4865e44"
+    },
+    {
+      "path": "s4_hotkeys/System.Web.HttpUtility.dll",
+      "sha256": "d9cf20df717d21b0442f4caa49ff313e1ccb7b28e89754b5f109daa7c155e470",
+      "size": 63312,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d9cf20df717d21b0442f4caa49ff313e1ccb7b28e89754b5f109daa7c155e470"
+    },
+    {
+      "path": "s4_hotkeys/System.Web.dll",
+      "sha256": "31a309e4ca13d66b78b852fb00787476de8124957d0a88f2017c84914cbaf460",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/31a309e4ca13d66b78b852fb00787476de8124957d0a88f2017c84914cbaf460"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.Controls.Ribbon.dll",
+      "sha256": "50432e5c5e8b4466bc528b6fa33bbf383a4a1314e5c3fe11152632eace4db3b6",
+      "size": 1439528,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/50432e5c5e8b4466bc528b6fa33bbf383a4a1314e5c3fe11152632eace4db3b6"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.Extensions.dll",
+      "sha256": "d01d097d49cb0f1e6f44bcb45d0ff5eb94e1b31a1a36ea0ef5b2d88498685fb0",
+      "size": 120656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d01d097d49cb0f1e6f44bcb45d0ff5eb94e1b31a1a36ea0ef5b2d88498685fb0"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.Input.Manipulations.dll",
+      "sha256": "7cccbd3444e96f603ea875e1950a9ac0f5e96a302d1bf99a5383303219dd5384",
+      "size": 141096,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7cccbd3444e96f603ea875e1950a9ac0f5e96a302d1bf99a5383303219dd5384"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.Presentation.dll",
+      "sha256": "50f9ebca5c1a199df0e1bfc51b18111c46fe2d0f143837cc0412b36e64d7ca37",
+      "size": 30504,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/50f9ebca5c1a199df0e1bfc51b18111c46fe2d0f143837cc0412b36e64d7ca37"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.Primitives.dll",
+      "sha256": "c3459972428b89b9f167f5f8e9d296ecc4a90ac8ce8cd596c734b819bd1e2094",
+      "size": 386856,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c3459972428b89b9f167f5f8e9d296ecc4a90ac8ce8cd596c734b819bd1e2094"
+    },
+    {
+      "path": "s4_hotkeys/System.Windows.dll",
+      "sha256": "f3c95cfdddeed35fd01da9978048f2acf0329bc20ce680a8108196c77d24a6dc",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f3c95cfdddeed35fd01da9978048f2acf0329bc20ce680a8108196c77d24a6dc"
+    },
+    {
+      "path": "s4_hotkeys/System.Xaml.dll",
+      "sha256": "fbfa29a9c7f001732bb432c92e3ffe1bb0f80ba6df3223b8b007a6ccf4146043",
+      "size": 1394472,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fbfa29a9c7f001732bb432c92e3ffe1bb0f80ba6df3223b8b007a6ccf4146043"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.Linq.dll",
+      "sha256": "48ceba6c761ab5a4684e220fde6dad494dd33659b926ae7170175116c6f3819b",
+      "size": 15656,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/48ceba6c761ab5a4684e220fde6dad494dd33659b926ae7170175116c6f3819b"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.ReaderWriter.dll",
+      "sha256": "90decfa7f4dde3dd0e2df3a5392c6aea2ae2a9d166588191b58864d919513c37",
+      "size": 21800,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/90decfa7f4dde3dd0e2df3a5392c6aea2ae2a9d166588191b58864d919513c37"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.Serialization.dll",
+      "sha256": "0ccd0f424152e315ab80a0d048b5a7191a8193de82e53efb30bc493afc64787e",
+      "size": 16168,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0ccd0f424152e315ab80a0d048b5a7191a8193de82e53efb30bc493afc64787e"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.XDocument.dll",
+      "sha256": "b021eb4b1085c41d144d1b55eb759cdc22e7100e8aae3e86dbb5726b4757dfb4",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b021eb4b1085c41d144d1b55eb759cdc22e7100e8aae3e86dbb5726b4757dfb4"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.XPath.XDocument.dll",
+      "sha256": "fab3eb434db75d166c60e73453d826b8a801d928b2354d212254adcad6a90f67",
+      "size": 30544,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/fab3eb434db75d166c60e73453d826b8a801d928b2354d212254adcad6a90f67"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.XPath.dll",
+      "sha256": "c6476845e3bb404c65fc8cd5cee76f93c9813b7909ec88d19e2740ed70869d5c",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c6476845e3bb404c65fc8cd5cee76f93c9813b7909ec88d19e2740ed70869d5c"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.XmlDocument.dll",
+      "sha256": "d5b910cdba6069edb10f764456840a4beb4f1440d185675ab684293da857df98",
+      "size": 15696,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d5b910cdba6069edb10f764456840a4beb4f1440d185675ab684293da857df98"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.XmlSerializer.dll",
+      "sha256": "407bc365ce3c741fd363b8a3b7f4f06fff8b56d93f92ea4ec0b5310747ea6c07",
+      "size": 17744,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/407bc365ce3c741fd363b8a3b7f4f06fff8b56d93f92ea4ec0b5310747ea6c07"
+    },
+    {
+      "path": "s4_hotkeys/System.Xml.dll",
+      "sha256": "ded6dab801b162b06af433dc41761debeb26946d748440d8a90b1b22e64a5a37",
+      "size": 23336,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/ded6dab801b162b06af433dc41761debeb26946d748440d8a90b1b22e64a5a37"
+    },
+    {
+      "path": "s4_hotkeys/System.dll",
+      "sha256": "afb880bb17cfa3d6bbdf0221f1f5dfafd829f20074bb1d2381297a5dfc688aaa",
+      "size": 50472,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/afb880bb17cfa3d6bbdf0221f1f5dfafd829f20074bb1d2381297a5dfc688aaa"
+    },
+    {
+      "path": "s4_hotkeys/UIAutomationClient.dll",
+      "sha256": "2642e9e39162204b988be4fc14d523395c0757d79cef81ae5c62175a944257d0",
+      "size": 407376,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2642e9e39162204b988be4fc14d523395c0757d79cef81ae5c62175a944257d0"
+    },
+    {
+      "path": "s4_hotkeys/UIAutomationClientSideProviders.dll",
+      "sha256": "7c5237d05b4eefac8a806d59982f00aafd3a5b68f8b30a09da9dc8be004d167a",
+      "size": 857896,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/7c5237d05b4eefac8a806d59982f00aafd3a5b68f8b30a09da9dc8be004d167a"
+    },
+    {
+      "path": "s4_hotkeys/UIAutomationProvider.dll",
+      "sha256": "1e30c354a2733a9b9140d4ae953e9ef3450f228e486daa21816dbd31d09490e6",
+      "size": 63272,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1e30c354a2733a9b9140d4ae953e9ef3450f228e486daa21816dbd31d09490e6"
+    },
+    {
+      "path": "s4_hotkeys/UIAutomationTypes.dll",
+      "sha256": "64d2af6c69b4fd787f8599afb4ce3e3414d4ad69b5a7765c53bf2759dfdf8cfb",
+      "size": 296744,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/64d2af6c69b4fd787f8599afb4ce3e3414d4ad69b5a7765c53bf2759dfdf8cfb"
+    },
+    {
+      "path": "s4_hotkeys/WindowsBase.dll",
+      "sha256": "60e816bc4b3a6a5075bf4de08c931b04644eecf51ea7a9664b2392bd72a1a53e",
+      "size": 2176848,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/60e816bc4b3a6a5075bf4de08c931b04644eecf51ea7a9664b2392bd72a1a53e"
+    },
+    {
+      "path": "s4_hotkeys/clretwrc.dll",
+      "sha256": "d55e23d2fb938a6884bb35fdab1bac08d1022c152b8fd6cc6b3221f746188386",
+      "size": 317736,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d55e23d2fb938a6884bb35fdab1bac08d1022c152b8fd6cc6b3221f746188386"
+    },
+    {
+      "path": "s4_hotkeys/clrgc.dll",
+      "sha256": "0bcfa6346379d470738bd8bbe84be02c65d39b2513238bf26cbf16b3f0fe6174",
+      "size": 674600,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0bcfa6346379d470738bd8bbe84be02c65d39b2513238bf26cbf16b3f0fe6174"
+    },
+    {
+      "path": "s4_hotkeys/clrgcexp.dll",
+      "sha256": "48486f2d657dadce32d85b7c00646848b9a0e4f492f44f3af752f9fd0f7ffc53",
+      "size": 712488,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/48486f2d657dadce32d85b7c00646848b9a0e4f492f44f3af752f9fd0f7ffc53"
+    },
+    {
+      "path": "s4_hotkeys/clrjit.dll",
+      "sha256": "6cf6baa059419173a82f5b22b683251779e4547ec27bc22f145373f3346255a4",
+      "size": 2096424,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6cf6baa059419173a82f5b22b683251779e4547ec27bc22f145373f3346255a4"
+    },
+    {
+      "path": "s4_hotkeys/coreclr.dll",
+      "sha256": "14e0754bf3a6ac6643d16b1813ac716eb20193ec741e2614c73f1b6e3b4495b2",
+      "size": 4614440,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/14e0754bf3a6ac6643d16b1813ac716eb20193ec741e2614c73f1b6e3b4495b2"
+    },
+    {
+      "path": "s4_hotkeys/createdump.exe",
+      "sha256": "0e953b660d7785b61bb344f45ff9a43a52d795c90295cb04a4fae6f7c13ff2aa",
+      "size": 71552,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0e953b660d7785b61bb344f45ff9a43a52d795c90295cb04a4fae6f7c13ff2aa"
+    },
+    {
+      "path": "s4_hotkeys/de/PresentationCore.resources.dll",
+      "sha256": "733c51752c6702a57457e7906acea64a9ec7f6f7fd3089f6b2b260ccbddfe89d",
+      "size": 112936,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/733c51752c6702a57457e7906acea64a9ec7f6f7fd3089f6b2b260ccbddfe89d"
+    },
+    {
+      "path": "s4_hotkeys/de/PresentationFramework.resources.dll",
+      "sha256": "1c7790b76dded63d4c9782a9d3a02b21db2b7ace35107cf9d5d74683e086a1ee",
+      "size": 212776,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/1c7790b76dded63d4c9782a9d3a02b21db2b7ace35107cf9d5d74683e086a1ee"
+    },
+    {
+      "path": "s4_hotkeys/de/PresentationUI.resources.dll",
+      "sha256": "e6059c78c4b0f474a3e50ababccc871d3fa976183a1733c6e8b0456a9f2bb379",
+      "size": 46888,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/e6059c78c4b0f474a3e50ababccc871d3fa976183a1733c6e8b0456a9f2bb379"
+    },
+    {
+      "path": "s4_hotkeys/de/ReachFramework.resources.dll",
+      "sha256": "f711d44ba078865cc89b29dce929d717476c6b77ae58486f01b582d6035acda5",
+      "size": 39248,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f711d44ba078865cc89b29dce929d717476c6b77ae58486f01b582d6035acda5"
+    },
+    {
+      "path": "s4_hotkeys/de/System.Windows.Controls.Ribbon.resources.dll",
+      "sha256": "68dda1866a857aa8ea5a6f9db8d427a30302002cc53fc582ce69a45db05cd0cc",
+      "size": 18216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/68dda1866a857aa8ea5a6f9db8d427a30302002cc53fc582ce69a45db05cd0cc"
+    },
+    {
+      "path": "s4_hotkeys/de/System.Windows.Input.Manipulations.resources.dll",
+      "sha256": "51e2052b20a60b5d81042cdebe89e5ec3e4791549a39a4476f25831782991127",
+      "size": 16208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/51e2052b20a60b5d81042cdebe89e5ec3e4791549a39a4476f25831782991127"
+    },
+    {
+      "path": "s4_hotkeys/de/System.Xaml.resources.dll",
+      "sha256": "898a7d6ab1baa7a73c07c234a76e2b95a8762b3b59518aca13b251b1ed51d7d2",
+      "size": 67368,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/898a7d6ab1baa7a73c07c234a76e2b95a8762b3b59518aca13b251b1ed51d7d2"
+    },
+    {
+      "path": "s4_hotkeys/de/UIAutomationClient.resources.dll",
+      "sha256": "f12fda270a5b8e3ab971eef9d57988fb3ff09c01e511d43cca9c16f42d432623",
+      "size": 19752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f12fda270a5b8e3ab971eef9d57988fb3ff09c01e511d43cca9c16f42d432623"
+    },
+    {
+      "path": "s4_hotkeys/de/UIAutomationClientSideProviders.resources.dll",
+      "sha256": "c67dad201b727daf2177f934ca64a00efea2d828c53de41b0020722d8454d16b",
+      "size": 20776,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/c67dad201b727daf2177f934ca64a00efea2d828c53de41b0020722d8454d16b"
+    },
+    {
+      "path": "s4_hotkeys/de/UIAutomationProvider.resources.dll",
+      "sha256": "2a2487bc7939630e818b60d5e69104c78f24090be58733baa9258750d78c492b",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2a2487bc7939630e818b60d5e69104c78f24090be58733baa9258750d78c492b"
+    },
+    {
+      "path": "s4_hotkeys/de/UIAutomationTypes.resources.dll",
+      "sha256": "491259cb0975c8cc1b9585b19c081255c2eda2189f8d1f23147543ff2ff4ad6a",
+      "size": 18216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/491259cb0975c8cc1b9585b19c081255c2eda2189f8d1f23147543ff2ff4ad6a"
+    },
+    {
+      "path": "s4_hotkeys/de/WindowsBase.resources.dll",
+      "sha256": "9e14893effdbc594da4e61b1fa1255d2ae8bc3c8bcac955ff0fbb82c933a00a1",
+      "size": 89896,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9e14893effdbc594da4e61b1fa1255d2ae8bc3c8bcac955ff0fbb82c933a00a1"
+    },
+    {
+      "path": "s4_hotkeys/hostfxr.dll",
+      "sha256": "a9079f418d751ceb5242da26c18eebc902cf7d6a5f736cccaad0da050fd9ab12",
+      "size": 379688,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/a9079f418d751ceb5242da26c18eebc902cf7d6a5f736cccaad0da050fd9ab12"
+    },
+    {
+      "path": "s4_hotkeys/hostpolicy.dll",
+      "sha256": "b73a6a481080d43c40aa2dcb23fa77af724c1061c8174fed8ab84f87519da703",
+      "size": 378704,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b73a6a481080d43c40aa2dcb23fa77af724c1061c8174fed8ab84f87519da703"
+    },
+    {
+      "path": "s4_hotkeys/mscordaccore.dll",
+      "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
+      "size": 1356120,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398"
+    },
+    {
+      "path": "s4_hotkeys/mscordaccore_amd64_amd64_10.0.1626.57010.dll",
+      "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
+      "size": 1356120,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398"
+    },
+    {
+      "path": "s4_hotkeys/mscordbi.dll",
+      "sha256": "276484373714cea887e57bd314811858d93defda68aa9a1ca8321894b331142e",
+      "size": 1237336,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/276484373714cea887e57bd314811858d93defda68aa9a1ca8321894b331142e"
+    },
+    {
+      "path": "s4_hotkeys/mscorlib.dll",
+      "sha256": "9ec7e7e093be24e33a61d9c2632200c6cb8790c5401e357c7d090bffe83223e4",
+      "size": 59728,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9ec7e7e093be24e33a61d9c2632200c6cb8790c5401e357c7d090bffe83223e4"
+    },
+    {
+      "path": "s4_hotkeys/mscorrc.dll",
+      "sha256": "f2a55cf25144049cdf78d55e02803ffc2d4fc6071b3cc316dabb27dcbd10422b",
+      "size": 133968,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/f2a55cf25144049cdf78d55e02803ffc2d4fc6071b3cc316dabb27dcbd10422b"
+    },
+    {
+      "path": "s4_hotkeys/msquic.dll",
+      "sha256": "5048afe18f0269735b89913785eee8bc4b33f43dc6341e5a639f30fdae18fcee",
+      "size": 540456,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5048afe18f0269735b89913785eee8bc4b33f43dc6341e5a639f30fdae18fcee"
+    },
+    {
+      "path": "s4_hotkeys/netstandard.dll",
+      "sha256": "8ca03b8bb720759bf85c4ff454409b5d78677dbdfff54b21896c0b12f074ee01",
+      "size": 100648,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8ca03b8bb720759bf85c4ff454409b5d78677dbdfff54b21896c0b12f074ee01"
+    },
+    {
+      "path": "s4_hotkeys/pl/PresentationCore.resources.dll",
+      "sha256": "3eaa15b6583818807022726df2b312399db76d5d1c49078cb2fde606df34309b",
+      "size": 111952,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/3eaa15b6583818807022726df2b312399db76d5d1c49078cb2fde606df34309b"
+    },
+    {
+      "path": "s4_hotkeys/pl/PresentationFramework.resources.dll",
+      "sha256": "34e932168108ae8fc04617023516764e1f4ae0e07fe28bcfadc40eb9d86b3b91",
+      "size": 208680,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/34e932168108ae8fc04617023516764e1f4ae0e07fe28bcfadc40eb9d86b3b91"
+    },
+    {
+      "path": "s4_hotkeys/pl/PresentationUI.resources.dll",
+      "sha256": "bd865860f5f3604ce0896e2c8e409b428a37586e1e238c15357626d79f9f0c43",
+      "size": 45864,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/bd865860f5f3604ce0896e2c8e409b428a37586e1e238c15357626d79f9f0c43"
+    },
+    {
+      "path": "s4_hotkeys/pl/ReachFramework.resources.dll",
+      "sha256": "9917eb230cb1abc2c61925f82c8b9565509d6c53941d62756d15c26d1539a7df",
+      "size": 39720,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9917eb230cb1abc2c61925f82c8b9565509d6c53941d62756d15c26d1539a7df"
+    },
+    {
+      "path": "s4_hotkeys/pl/System.Windows.Controls.Ribbon.resources.dll",
+      "sha256": "918e3c6dac43f06318f5fbac78adfc9a842f51eb6de0e4eeac5b04ec204c019f",
+      "size": 18216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/918e3c6dac43f06318f5fbac78adfc9a842f51eb6de0e4eeac5b04ec204c019f"
+    },
+    {
+      "path": "s4_hotkeys/pl/System.Windows.Input.Manipulations.resources.dll",
+      "sha256": "0c4f03dfe6c8d7262f725f65615a86b9d7225bbcd79dcf7ebf85c5d42db6106f",
+      "size": 16208,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0c4f03dfe6c8d7262f725f65615a86b9d7225bbcd79dcf7ebf85c5d42db6106f"
+    },
+    {
+      "path": "s4_hotkeys/pl/System.Xaml.resources.dll",
+      "sha256": "d86b542f64363b20cb584ad40edccb2fdbac08feb661641e1c47771e32d00249",
+      "size": 68392,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d86b542f64363b20cb584ad40edccb2fdbac08feb661641e1c47771e32d00249"
+    },
+    {
+      "path": "s4_hotkeys/pl/UIAutomationClient.resources.dll",
+      "sha256": "07ec9ffb616f84645109649b73d1167b480f1200d53dce26f5f389de74e52f45",
+      "size": 19752,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/07ec9ffb616f84645109649b73d1167b480f1200d53dce26f5f389de74e52f45"
+    },
+    {
+      "path": "s4_hotkeys/pl/UIAutomationClientSideProviders.resources.dll",
+      "sha256": "408b71a1e7a88c2145029c1964226d60bd17044890289c6bd63f8fed958818ff",
+      "size": 20776,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/408b71a1e7a88c2145029c1964226d60bd17044890289c6bd63f8fed958818ff"
+    },
+    {
+      "path": "s4_hotkeys/pl/UIAutomationProvider.resources.dll",
+      "sha256": "0b4888c8c22bfa268927941a880a0872dd6ca104471f4b36d160296dac1cf3de",
+      "size": 15144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/0b4888c8c22bfa268927941a880a0872dd6ca104471f4b36d160296dac1cf3de"
+    },
+    {
+      "path": "s4_hotkeys/pl/UIAutomationTypes.resources.dll",
+      "sha256": "8c3d3bb2241cb47ef900c145f434cbdbc5cfb58ea51656c93e270fd758443240",
+      "size": 18216,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/8c3d3bb2241cb47ef900c145f434cbdbc5cfb58ea51656c93e270fd758443240"
+    },
+    {
+      "path": "s4_hotkeys/pl/WindowsBase.resources.dll",
+      "sha256": "5898836d6a25366ddc4614d12ab8a43753f7d474e92f41c32e0dd9e64517f5e9",
+      "size": 89384,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/5898836d6a25366ddc4614d12ab8a43753f7d474e92f41c32e0dd9e64517f5e9"
+    },
+    {
+      "path": "s4_hotkeys/vcruntime140_cor3.dll",
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+      "size": 124544,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    {
+      "path": "s4_hotkeys/wpfgfx_cor3.dll",
+      "sha256": "2df695da6dbc67e4c1edcd61755401289821f8c53814f3c0b9beb381229af12c",
+      "size": 1956648,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/2df695da6dbc67e4c1edcd61755401289821f8c53814f3c0b9beb381229af12c"
+    },
+    {
+      "path": "s4_settings/de-DE/s4settings.resources.dll",
+      "sha256": "918a5b022ec999d99d51d7b7598e1ee977cf1bf434187f9a5446d94fac185e10",
+      "size": 13312,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/918a5b022ec999d99d51d7b7598e1ee977cf1bf434187f9a5446d94fac185e10"
+    },
+    {
+      "path": "s4_settings/s4settings.deps.json",
+      "sha256": "b1f9d2d0f4f65029b81806a872fb7ee1362aa932df8dc522be3dd44d79b851d4",
+      "size": 38029,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/b1f9d2d0f4f65029b81806a872fb7ee1362aa932df8dc522be3dd44d79b851d4"
+    },
+    {
+      "path": "s4_settings/s4settings.dll",
+      "sha256": "6b3aba169932aa4a158291c227b0cff8d590242b2778aca68e2e7f276f393736",
+      "size": 7712768,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/6b3aba169932aa4a158291c227b0cff8d590242b2778aca68e2e7f276f393736"
+    },
+    {
+      "path": "s4_settings/s4settings.exe",
+      "sha256": "d59d173db6729c371629ba1caca5be9bc812c1c806d82133f6544cb6fb708aef",
+      "size": 293376,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/d59d173db6729c371629ba1caca5be9bc812c1c806d82133f6544cb6fb708aef"
+    },
+    {
+      "path": "s4u.exe",
+      "sha256": "ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10",
+      "size": 446976,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10"
+    },
+    {
+      "path": "settlers-united.dll",
+      "sha256": "9319d2cf1cb1d28f050b870d4889ee79f25c12c45a734b87ea26bab7c5d83ab0",
+      "size": 6464512,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9319d2cf1cb1d28f050b870d4889ee79f25c12c45a734b87ea26bab7c5d83ab0"
+    }
+  ]
+}
