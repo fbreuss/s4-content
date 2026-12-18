@@ -2,8 +2,10 @@
   Replaces files inside bin/s4_artifacts/Plugin_SU.zip (s4-content) and keeps a safe entry order.
 
   Usage (from anywhere, Windows PowerShell 5.1 or PowerShell 7):
-    .\tools\update-plugin-su.ps1 -Asi "<path>\SettlersUnited.asi" -Uploader "<path>\LogUploader.exe"
-  Both parameters are optional: only the given files are replaced, everything else stays as it is.
+    .\tools\update-plugin-su.ps1 -Asi "<path>\SettlersUnited.asi" -Uploader "<path>\LogUploader.exe" -UbisoftTray "<path>\SettlersUnitedUbisoftTray.exe"
+  All parameters are optional: only the given files are replaced / added, everything else stays as it is.
+  -UbisoftTray: the helper the plugin starts when S4 restarts itself through Ubisoft Connect (option "close Ubisoft Connect
+  after the game"); without it in Plugins\UbisoftTray the Ubisoft Connect window stays open after the game.
 
   Order: LogUploader.exe is written LAST. s4settings extracts the zip in entry order and aborts at the first file it
   can't overwrite; an old uploader still running from Plugins\LogUploader would otherwise block SettlersUnited.asi.
@@ -11,7 +13,8 @@
 #>
 param(
     [string]$Asi,
-    [string]$Uploader
+    [string]$Uploader,
+    [string]$UbisoftTray
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
@@ -22,7 +25,8 @@ $zipPath = (Resolve-Path (Join-Path $PSScriptRoot '..\bin\s4_artifacts\Plugin_SU
 $replacements = @{}
 if ($Asi)      { $replacements['Plugins/SettlersUnited.asi'] = (Resolve-Path $Asi).Path }
 if ($Uploader) { $replacements['Plugins/LogUploader/LogUploader.exe'] = (Resolve-Path $Uploader).Path }
-if ($replacements.Count -eq 0) { throw 'Nothing to do: pass -Asi and/or -Uploader.' }
+if ($UbisoftTray) { $replacements['Plugins/UbisoftTray/SettlersUnitedUbisoftTray.exe'] = (Resolve-Path $UbisoftTray).Path }
+if ($replacements.Count -eq 0) { throw 'Nothing to do: pass -Asi, -Uploader and/or -UbisoftTray.' }
 
 # read the current zip completely
 $entries = New-Object System.Collections.ArrayList
