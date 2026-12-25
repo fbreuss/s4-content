@@ -1,0 +1,983 @@
+{
+  "format": 1,
+  "version": 1798198650,
+  "original": [
+    {
+      "path": "Snd/Campaign/AO_picture1.mp3",
+      "sha256": "adc95f15d64ff76837cf799fe97fdc4e5f21659b49b6e32f1bf73aecbfd8810b",
+      "size": 536679,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/adc95f15d64ff76837cf799fe97fdc4e5f21659b49b6e32f1bf73aecbfd8810b"
+    },
+    {
+      "path": "Snd/Campaign/AO_picture2.mp3",
+      "sha256": "b32271afccc5bbef272dc158e94bac848d9380930b4b0323bce3f2c985673849",
+      "size": 720159,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b32271afccc5bbef272dc158e94bac848d9380930b4b0323bce3f2c985673849"
+    },
+    {
+      "path": "Snd/Campaign/AO_picture3.mp3",
+      "sha256": "12157ec786c04f96a781caa4b7e14c4190d6d1d769c7b3f00e40e1209840a195",
+      "size": 1034160,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/12157ec786c04f96a781caa4b7e14c4190d6d1d769c7b3f00e40e1209840a195"
+    },
+    {
+      "path": "Snd/Campaign/AO_picture4.mp3",
+      "sha256": "baa3659b895b3172d01849736b3c83b08c6dd3e0d39790e9656538d3a9142f13",
+      "size": 507870,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/baa3659b895b3172d01849736b3c83b08c6dd3e0d39790e9656538d3a9142f13"
+    },
+    {
+      "path": "Snd/Campaign/AO_picture4V.mp3",
+      "sha256": "dc1814549f07fecb1476d4d1abd68ac234162129a456f6fee519eb5299a390b0",
+      "size": 432212,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/dc1814549f07fecb1476d4d1abd68ac234162129a456f6fee519eb5299a390b0"
+    },
+    {
+      "path": "Snd/Campaign/AO_picture5.mp3",
+      "sha256": "f900ac595f8287e1977787e6ad8741e08461315ef36984455b84aff698ed9961",
+      "size": 376968,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/f900ac595f8287e1977787e6ad8741e08461315ef36984455b84aff698ed9961"
+    },
+    {
+      "path": "Snd/CampaignEN/dark01.MP3",
+      "sha256": "369375323360f5e881c0764fc7b9805b2cac0e85582922cfa30f80faac2922df",
+      "size": 913748,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/369375323360f5e881c0764fc7b9805b2cac0e85582922cfa30f80faac2922df"
+    },
+    {
+      "path": "Snd/CampaignEN/dark02.MP3",
+      "sha256": "2a4cab828e9f77defcbac3c88e4c4a41c1ef30fe57c8f67a0cd1f7f025a7beb4",
+      "size": 848122,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/2a4cab828e9f77defcbac3c88e4c4a41c1ef30fe57c8f67a0cd1f7f025a7beb4"
+    },
+    {
+      "path": "Snd/CampaignEN/dark03.MP3",
+      "sha256": "9086d8252096f44d82981f5b486387d58ac3a678498a5d1d795164641cd86c8e",
+      "size": 649154,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/9086d8252096f44d82981f5b486387d58ac3a678498a5d1d795164641cd86c8e"
+    },
+    {
+      "path": "Snd/CampaignEN/dark04.MP3",
+      "sha256": "899026bfbf1afef0c75213dfc09412e55fdc3e27028a5b0b88238a202eef7d7c",
+      "size": 912494,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/899026bfbf1afef0c75213dfc09412e55fdc3e27028a5b0b88238a202eef7d7c"
+    },
+    {
+      "path": "Snd/CampaignEN/dark05.MP3",
+      "sha256": "c0a231cb2b18a7caef40b3ad540c25bd8458988da70ca1a3a0903b9dcc236d7f",
+      "size": 858572,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c0a231cb2b18a7caef40b3ad540c25bd8458988da70ca1a3a0903b9dcc236d7f"
+    },
+    {
+      "path": "Snd/CampaignEN/dark06.MP3",
+      "sha256": "573f41360f07cb946592974c095caf8cd7b0420163c2195d4e1f1d2716e4b33f",
+      "size": 656678,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/573f41360f07cb946592974c095caf8cd7b0420163c2195d4e1f1d2716e4b33f"
+    },
+    {
+      "path": "Snd/CampaignEN/dark07.MP3",
+      "sha256": "31101779c95b2d02e9585a5b67c9f233f87efe8fb1f2a203befc951318bd4b49",
+      "size": 1082202,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/31101779c95b2d02e9585a5b67c9f233f87efe8fb1f2a203befc951318bd4b49"
+    },
+    {
+      "path": "Snd/CampaignEN/dark08.MP3",
+      "sha256": "c4e8c8b0a9018bf6ec2a577ae4227db817d0fca78b3f7dcccd65c9d9bffb6c18",
+      "size": 1267794,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c4e8c8b0a9018bf6ec2a577ae4227db817d0fca78b3f7dcccd65c9d9bffb6c18"
+    },
+    {
+      "path": "Snd/CampaignEN/dark09.MP3",
+      "sha256": "ca0609d561e7a2b1a34a984c6fb1d1cb1e8abbe5235f2abbf2d4b7b92eb78171",
+      "size": 1166638,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/ca0609d561e7a2b1a34a984c6fb1d1cb1e8abbe5235f2abbf2d4b7b92eb78171"
+    },
+    {
+      "path": "Snd/CampaignEN/dark10.MP3",
+      "sha256": "ee41666c55f1f2bb0d7e1eccfc9d613e92b6f335e6b907e2a979a34b7f2a6380",
+      "size": 1177088,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/ee41666c55f1f2bb0d7e1eccfc9d613e92b6f335e6b907e2a979a34b7f2a6380"
+    },
+    {
+      "path": "Snd/CampaignEN/dark11.MP3",
+      "sha256": "f67c4f51c1cf0eb86e49979ea34c3db07f7e33920202c69d04ffd8871311a604",
+      "size": 705166,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/f67c4f51c1cf0eb86e49979ea34c3db07f7e33920202c69d04ffd8871311a604"
+    },
+    {
+      "path": "Snd/CampaignEN/dark12.MP3",
+      "sha256": "d5b3772dd3eb5469e713aac033926b8622344c7a016780ba7761dd516fcebf1a",
+      "size": 1326314,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d5b3772dd3eb5469e713aac033926b8622344c7a016780ba7761dd516fcebf1a"
+    },
+    {
+      "path": "Snd/CampaignEN/maya01.MP3",
+      "sha256": "c5126a48e2f67ad6e222009d726265807dbc886d3d9df8148fb76428296830f3",
+      "size": 1039566,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c5126a48e2f67ad6e222009d726265807dbc886d3d9df8148fb76428296830f3"
+    },
+    {
+      "path": "Snd/CampaignEN/maya02.MP3",
+      "sha256": "7777924ac884c180a87ae61dd8605f271099d2c7871a6d462ec0926581bdecec",
+      "size": 1030370,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7777924ac884c180a87ae61dd8605f271099d2c7871a6d462ec0926581bdecec"
+    },
+    {
+      "path": "Snd/CampaignEN/maya03.MP3",
+      "sha256": "0c66057704cc7d72c3826c427658db3b37b150b5133482ff7a38a870cb4fd3db",
+      "size": 858990,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0c66057704cc7d72c3826c427658db3b37b150b5133482ff7a38a870cb4fd3db"
+    },
+    {
+      "path": "Snd/CampaignEN/roman01.MP3",
+      "sha256": "0c36e216eda32edfc46f513efae834a1079f83bc8bff63567ac17457654c4a1b",
+      "size": 1018666,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0c36e216eda32edfc46f513efae834a1079f83bc8bff63567ac17457654c4a1b"
+    },
+    {
+      "path": "Snd/CampaignEN/roman02.MP3",
+      "sha256": "ea1f3aca8ed5fdb73b9560c9140c31a879ba9afce64559e1e2c709a9ef32deb3",
+      "size": 802560,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/ea1f3aca8ed5fdb73b9560c9140c31a879ba9afce64559e1e2c709a9ef32deb3"
+    },
+    {
+      "path": "Snd/CampaignEN/roman03.MP3",
+      "sha256": "fe183a0c4847ec326ec26ea47ae9160795027226f387388455e8aa2444df82c3",
+      "size": 779570,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/fe183a0c4847ec326ec26ea47ae9160795027226f387388455e8aa2444df82c3"
+    },
+    {
+      "path": "Snd/CampaignEN/viking01.MP3",
+      "sha256": "0da89466af714b55220e77182d1674818f558869cdc09aaa6c50ec9ff3f9c90c",
+      "size": 886578,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0da89466af714b55220e77182d1674818f558869cdc09aaa6c50ec9ff3f9c90c"
+    },
+    {
+      "path": "Snd/CampaignEN/viking02.MP3",
+      "sha256": "45af32b56f8939e0f729e63b8935d1f1bd616c4ae55c7e11d4d400dd10fe9c18",
+      "size": 945516,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/45af32b56f8939e0f729e63b8935d1f1bd616c4ae55c7e11d4d400dd10fe9c18"
+    },
+    {
+      "path": "Snd/CampaignEN/viking03.MP3",
+      "sha256": "c6df87fdf0469b1b5f053cfb72fb7937c738c102015a688454701c7f65e3bc89",
+      "size": 861498,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c6df87fdf0469b1b5f053cfb72fb7937c738c102015a688454701c7f65e3bc89"
+    },
+    {
+      "path": "VideoEN/Cut03.bik",
+      "sha256": "a08741fbf14449d8ebdac3095a9be3f9040e04b1c84645ab487548f1a4bb692b",
+      "size": 12507596,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a08741fbf14449d8ebdac3095a9be3f9040e04b1c84645ab487548f1a4bb692b"
+    },
+    {
+      "path": "VideoEN/extro_US.bik",
+      "sha256": "052e5a53c56d6b5512e22c267d64d7ee34f048ba727f6cdcd59fe2357b3df9d6",
+      "size": 11585388,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/052e5a53c56d6b5512e22c267d64d7ee34f048ba727f6cdcd59fe2357b3df9d6"
+    },
+    {
+      "path": "VideoEN/Intro_US.bik",
+      "sha256": "231d4ade5d341dc506835657e162a29fe8f4c9b4926fc6f83125abe25aeece19",
+      "size": 15949288,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/231d4ade5d341dc506835657e162a29fe8f4c9b4926fc6f83125abe25aeece19"
+    },
+    {
+      "path": "VideoEN/TroExtro.bik",
+      "sha256": "768ca720fb2c6ff96c75fc0de4c61ab028b4ff051ff87aeb6d57d27322dd1de6",
+      "size": 21734604,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/768ca720fb2c6ff96c75fc0de4c61ab028b4ff051ff87aeb6d57d27322dd1de6"
+    },
+    {
+      "path": "VideoEN/TroIntro.bik",
+      "sha256": "b56146877319f384350d4fc64223b4b14bbc55c82e3fde8da8041b6a03da6f65",
+      "size": 14264200,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b56146877319f384350d4fc64223b4b14bbc55c82e3fde8da8041b6a03da6f65"
+    },
+    {
+      "path": "VideoEN/TroScen5.bik",
+      "sha256": "fb04e8b72b0ac2dd923c6b513e9aa6132ba8b55f666b9d939527950393de4598",
+      "size": 6751820,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/fb04e8b72b0ac2dd923c6b513e9aa6132ba8b55f666b9d939527950393de4598"
+    },
+    {
+      "path": "VideoEN/Vorintro_US.bik",
+      "sha256": "b9895cc7837eeb0267276ef21852935a6f9fc8a3838da6d9cea02d70dfd341eb",
+      "size": 15766248,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b9895cc7837eeb0267276ef21852935a6f9fc8a3838da6d9cea02d70dfd341eb"
+    }
+  ],
+  "languages": {
+    "fr": {
+      "name": "Français",
+      "gameLanguage": 2,
+      "parts": {}
+    },
+    "es": {
+      "name": "Español",
+      "gameLanguage": 3,
+      "parts": {}
+    },
+    "it": {
+      "name": "Italiano",
+      "gameLanguage": 4,
+      "parts": {}
+    },
+    "pl": {
+      "name": "Polski",
+      "gameLanguage": 5,
+      "parts": {
+        "voice": [
+          {
+            "path": "Snd/Campaign/AO_picture1.mp3",
+            "sha256": "df832370205345a6f108a964098334f51af146209796da00d16082f768cfdb21",
+            "size": 663123,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/df832370205345a6f108a964098334f51af146209796da00d16082f768cfdb21"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture2.mp3",
+            "sha256": "43167a400c224ae88811573da7e0bd36519ea47b19fbf4d7f8fd059dd26bbcfe",
+            "size": 723668,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/43167a400c224ae88811573da7e0bd36519ea47b19fbf4d7f8fd059dd26bbcfe"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture3.mp3",
+            "sha256": "1b6959125dab18f82c7b7b16338efeb9797b881f2f8b0c9872027da8f235194f",
+            "size": 1030474,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/1b6959125dab18f82c7b7b16338efeb9797b881f2f8b0c9872027da8f235194f"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture4.mp3",
+            "sha256": "e2e3de4ae035bdfeff293db0579f69dcc9feedf8a54b58b72c99755fb65fc527",
+            "size": 500497,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e2e3de4ae035bdfeff293db0579f69dcc9feedf8a54b58b72c99755fb65fc527"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture4V.mp3",
+            "sha256": "47c0052ba773ad630450ca66f0d7f4f882fea86b669dbf82bbc833eb51c3e65b",
+            "size": 410861,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/47c0052ba773ad630450ca66f0d7f4f882fea86b669dbf82bbc833eb51c3e65b"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture5.mp3",
+            "sha256": "95dace5a2564d3e18d961a1a3e837b85abb262a9a830c56af1d09cb4d2c14092",
+            "size": 397750,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/95dace5a2564d3e18d961a1a3e837b85abb262a9a830c56af1d09cb4d2c14092"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya1.mp3",
+            "sha256": "44c0da6d9c377bb1243a54e98642c156efaf11d9c214bbc7f60708d32458b0da",
+            "size": 446763,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/44c0da6d9c377bb1243a54e98642c156efaf11d9c214bbc7f60708d32458b0da"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya2.mp3",
+            "sha256": "2d0317c9f4924aae70b75e6fee7f3274fe840326acf8430ce27402ebbcefbb29",
+            "size": 543088,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/2d0317c9f4924aae70b75e6fee7f3274fe840326acf8430ce27402ebbcefbb29"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya3.mp3",
+            "sha256": "762e1dfc726f7110e1541ec9bc9f0451bafde02f02eeb96a369011d793f4b473",
+            "size": 1100257,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/762e1dfc726f7110e1541ec9bc9f0451bafde02f02eeb96a369011d793f4b473"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya4.mp3",
+            "sha256": "34690d1909fdd7de7c9acb9a1eb0f230db983bfb2436428718d9f84471670309",
+            "size": 617734,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/34690d1909fdd7de7c9acb9a1eb0f230db983bfb2436428718d9f84471670309"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman1.mp3",
+            "sha256": "e3ab29b94d3465a05ea79e397d483c5f9166e76cefb456aa558a6556cc5f13f3",
+            "size": 514943,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e3ab29b94d3465a05ea79e397d483c5f9166e76cefb456aa558a6556cc5f13f3"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman2.mp3",
+            "sha256": "441985dc5b55c76a5df248886f56bc33530065ba355dfe52d2c563c8aa085337",
+            "size": 850363,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/441985dc5b55c76a5df248886f56bc33530065ba355dfe52d2c563c8aa085337"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman3.mp3",
+            "sha256": "1ef1c4eac6911d46bad19129f3e5577b759da6d0e83650f8de8fe22fa6cb1013",
+            "size": 865364,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/1ef1c4eac6911d46bad19129f3e5577b759da6d0e83650f8de8fe22fa6cb1013"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman4.mp3",
+            "sha256": "fc339c0080fe5a75deca753474a20f530ea6e340b2639e80d0f2cdb52e7c81e4",
+            "size": 561487,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/fc339c0080fe5a75deca753474a20f530ea6e340b2639e80d0f2cdb52e7c81e4"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle1.mp3",
+            "sha256": "cd600c7c6d113558b9007b833e639105793e287293711d14e6fa1580206fa159",
+            "size": 422503,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/cd600c7c6d113558b9007b833e639105793e287293711d14e6fa1580206fa159"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle2.mp3",
+            "sha256": "634189d2d8153c7b1a50131c519449731e10719317b15879d98cf748584139de",
+            "size": 451805,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/634189d2d8153c7b1a50131c519449731e10719317b15879d98cf748584139de"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle3.mp3",
+            "sha256": "4cb5de8c04484e47702038216c2c45db6f53db7649485ed2bb430a911576aa13",
+            "size": 487463,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/4cb5de8c04484e47702038216c2c45db6f53db7649485ed2bb430a911576aa13"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle4.mp3",
+            "sha256": "85f4dc2c89e07eee6f5e599c8fa2ed9377132b3b8fe85875d17da54e0f52c6c3",
+            "size": 459302,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/85f4dc2c89e07eee6f5e599c8fa2ed9377132b3b8fe85875d17da54e0f52c6c3"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan01.mp3",
+            "sha256": "a7409a71201fa05bf530c286460cb554ab2e3001b5bcf9d2dced1aa3062c2ff4",
+            "size": 714117,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a7409a71201fa05bf530c286460cb554ab2e3001b5bcf9d2dced1aa3062c2ff4"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan02.mp3",
+            "sha256": "99322cc78f283eb20bbed17c9564455fc0f54e262187e29155c1820e323d815c",
+            "size": 750361,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/99322cc78f283eb20bbed17c9564455fc0f54e262187e29155c1820e323d815c"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan03.mp3",
+            "sha256": "788f7b3a162bc6f5595cdf18659f02a289c6b76a63d4970948182746e121da3a",
+            "size": 860340,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/788f7b3a162bc6f5595cdf18659f02a289c6b76a63d4970948182746e121da3a"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan04.mp3",
+            "sha256": "ac42910d39e37d73029611781309b192259ae85c6a76d8d0baa288ed9b817bce",
+            "size": 768919,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/ac42910d39e37d73029611781309b192259ae85c6a76d8d0baa288ed9b817bce"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan05.mp3",
+            "sha256": "e9d30bdb6dad0d351647080245a29901af9ff99460c2716982d50413eb7fb6c5",
+            "size": 599355,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e9d30bdb6dad0d351647080245a29901af9ff99460c2716982d50413eb7fb6c5"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan06.mp3",
+            "sha256": "a54740c1aea2bdfcfc7ded4a82567a14efba6e1ae5e61704e29312b0ab3eb90d",
+            "size": 602349,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a54740c1aea2bdfcfc7ded4a82567a14efba6e1ae5e61704e29312b0ab3eb90d"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan07.mp3",
+            "sha256": "e82bf4b75ef924e54d02070834a798b2274e6713c8c8f514a82316d858c86efd",
+            "size": 982616,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e82bf4b75ef924e54d02070834a798b2274e6713c8c8f514a82316d858c86efd"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan08.mp3",
+            "sha256": "d3ddc204dd192d4bf001a204f5396e21ba077c0fcb9f200159df49b5bc7ec732",
+            "size": 589425,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d3ddc204dd192d4bf001a204f5396e21ba077c0fcb9f200159df49b5bc7ec732"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan09.mp3",
+            "sha256": "206c5bdef97e9b18c7b4748ed0eecf032c1fd64b6cf319588728f484ac4293d9",
+            "size": 710396,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/206c5bdef97e9b18c7b4748ed0eecf032c1fd64b6cf319588728f484ac4293d9"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan10.mp3",
+            "sha256": "c5dd5b71bc35d69051a8124d5c17e031502dbf3fb8ed3ed8d1f5ebd640911a84",
+            "size": 857293,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c5dd5b71bc35d69051a8124d5c17e031502dbf3fb8ed3ed8d1f5ebd640911a84"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan11.mp3",
+            "sha256": "5aae16af67fba3b7a9ed1bf43e2f0b5d3b3a92018b18b88d1f7352a3e4d7af82",
+            "size": 735703,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/5aae16af67fba3b7a9ed1bf43e2f0b5d3b3a92018b18b88d1f7352a3e4d7af82"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan12.mp3",
+            "sha256": "e7d425692392c84be4e07e320e30e15065bb3f279b78c4fbc3e095eda1df1d5d",
+            "size": 1045554,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e7d425692392c84be4e07e320e30e15065bb3f279b78c4fbc3e095eda1df1d5d"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking1.mp3",
+            "sha256": "2d468ed09dc845306ad3b60dc8b2e21e4c5d4da41677752aba4dfe05ca1327d8",
+            "size": 700690,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/2d468ed09dc845306ad3b60dc8b2e21e4c5d4da41677752aba4dfe05ca1327d8"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking2.mp3",
+            "sha256": "24f94a87e5dbd5cb1d4bc6bd3d0b5910af408197735f1688ef743db7b0fbe9ec",
+            "size": 645494,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/24f94a87e5dbd5cb1d4bc6bd3d0b5910af408197735f1688ef743db7b0fbe9ec"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking3.mp3",
+            "sha256": "0890815d9811c746f2aaf3ab5f11a1da710877fe6c381dabd11581542dd13a7e",
+            "size": 1094343,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0890815d9811c746f2aaf3ab5f11a1da710877fe6c381dabd11581542dd13a7e"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking4.mp3",
+            "sha256": "d9aaf4cf52dbb9b689cdbfe3fa6e92d8900b92a5ddc16ca5cf27c20e385c9cc1",
+            "size": 626051,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d9aaf4cf52dbb9b689cdbfe3fa6e92d8900b92a5ddc16ca5cf27c20e385c9cc1"
+          },
+          {
+            "path": "Snd/CampaignEN/dark01.MP3",
+            "sha256": "d39de3e70a4eacf1753bcb2dd3bf8c1469b67b0dcc84d5c595a4517138404f6b",
+            "size": 889835,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d39de3e70a4eacf1753bcb2dd3bf8c1469b67b0dcc84d5c595a4517138404f6b"
+          },
+          {
+            "path": "Snd/CampaignEN/dark02.MP3",
+            "sha256": "e3fa0db39d71077fb4e80578713440ad43ffc0cb97c87bd6fd5367f77f4acc98",
+            "size": 799556,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e3fa0db39d71077fb4e80578713440ad43ffc0cb97c87bd6fd5367f77f4acc98"
+          },
+          {
+            "path": "Snd/CampaignEN/dark03.MP3",
+            "sha256": "b505a815d49e3d3101f9773a5d2aac0e4880de63b06f7e3f8a6390d1b66b8590",
+            "size": 583889,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b505a815d49e3d3101f9773a5d2aac0e4880de63b06f7e3f8a6390d1b66b8590"
+          },
+          {
+            "path": "Snd/CampaignEN/dark04.MP3",
+            "sha256": "21fe8eda4c6438c6f94776e75afccdcc2acdafcabcaba017d2c56501d5319caa",
+            "size": 852637,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/21fe8eda4c6438c6f94776e75afccdcc2acdafcabcaba017d2c56501d5319caa"
+          },
+          {
+            "path": "Snd/CampaignEN/dark05.MP3",
+            "sha256": "3bf6b6577baf448e54dbf587885fba92f1a3601d9f028ec29e7ebf41ecc61ee7",
+            "size": 814602,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/3bf6b6577baf448e54dbf587885fba92f1a3601d9f028ec29e7ebf41ecc61ee7"
+          },
+          {
+            "path": "Snd/CampaignEN/dark06.MP3",
+            "sha256": "06490cbf440a0d0320141be033b4f88463bf11b04fc5d693456eb4a93835cf61",
+            "size": 511582,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/06490cbf440a0d0320141be033b4f88463bf11b04fc5d693456eb4a93835cf61"
+          },
+          {
+            "path": "Snd/CampaignEN/dark07.MP3",
+            "sha256": "d723e39ab5b2e979b76d053c307208d8b8149f08434a61b1de629af58380a7f8",
+            "size": 901538,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d723e39ab5b2e979b76d053c307208d8b8149f08434a61b1de629af58380a7f8"
+          },
+          {
+            "path": "Snd/CampaignEN/dark08.MP3",
+            "sha256": "7cfede570863a37ddcf030e2fab7916b9065ebb0daf67f08d8f6cf3da1f27e7f",
+            "size": 944588,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7cfede570863a37ddcf030e2fab7916b9065ebb0daf67f08d8f6cf3da1f27e7f"
+          },
+          {
+            "path": "Snd/CampaignEN/dark09.MP3",
+            "sha256": "bee78a6e4e338a6283b0b9212b57221e661b1599bd574f5576ab36376a62f0b2",
+            "size": 900702,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/bee78a6e4e338a6283b0b9212b57221e661b1599bd574f5576ab36376a62f0b2"
+          },
+          {
+            "path": "Snd/CampaignEN/dark10.MP3",
+            "sha256": "7c76de5a313576ee6d4b321b8fc378b703b63754a62f1460836292607744c8c8",
+            "size": 840934,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7c76de5a313576ee6d4b321b8fc378b703b63754a62f1460836292607744c8c8"
+          },
+          {
+            "path": "Snd/CampaignEN/dark11.MP3",
+            "sha256": "75dbdbf1be1537b7e4517fa160ad92294cf8f1b004c321feeee6763513d276d5",
+            "size": 560901,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/75dbdbf1be1537b7e4517fa160ad92294cf8f1b004c321feeee6763513d276d5"
+          },
+          {
+            "path": "Snd/CampaignEN/dark12.MP3",
+            "sha256": "c458999462facf552e3f998af7b4849ae85ae22ca24bd83d3deb3422dd741456",
+            "size": 901120,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c458999462facf552e3f998af7b4849ae85ae22ca24bd83d3deb3422dd741456"
+          },
+          {
+            "path": "Snd/CampaignEN/maya01.MP3",
+            "sha256": "a19ac58333877401f6cae81cc0233c1148bff47b75ed3563976a8f6f4ce06534",
+            "size": 853473,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a19ac58333877401f6cae81cc0233c1148bff47b75ed3563976a8f6f4ce06534"
+          },
+          {
+            "path": "Snd/CampaignEN/maya02.MP3",
+            "sha256": "53e565e3e3b5e54d231ab3a8c1923560a1444bab14b45a806db47f6cbe638cee",
+            "size": 737698,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/53e565e3e3b5e54d231ab3a8c1923560a1444bab14b45a806db47f6cbe638cee"
+          },
+          {
+            "path": "Snd/CampaignEN/maya03.MP3",
+            "sha256": "d7c7c0e91e36a842a7522b7016c510b976924083d33c982f192ea7734d183f5d",
+            "size": 775732,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d7c7c0e91e36a842a7522b7016c510b976924083d33c982f192ea7734d183f5d"
+          },
+          {
+            "path": "Snd/CampaignEN/roman01.MP3",
+            "sha256": "6c52ef1c49bfbd164508527124856bb7ed745a43bf10230aa912055fb3d8a27b",
+            "size": 728085,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/6c52ef1c49bfbd164508527124856bb7ed745a43bf10230aa912055fb3d8a27b"
+          },
+          {
+            "path": "Snd/CampaignEN/roman02.MP3",
+            "sha256": "df2f5796d5a05122d7b1ba22bf8bdc36deca810cee4c1f7b56d88122480e5037",
+            "size": 703007,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/df2f5796d5a05122d7b1ba22bf8bdc36deca810cee4c1f7b56d88122480e5037"
+          },
+          {
+            "path": "Snd/CampaignEN/roman03.MP3",
+            "sha256": "972979a1539d8eb6ff87804a4597f85a7ab6dc9841410dfb2c024df2becc5776",
+            "size": 689633,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/972979a1539d8eb6ff87804a4597f85a7ab6dc9841410dfb2c024df2becc5776"
+          },
+          {
+            "path": "Snd/CampaignEN/viking01.MP3",
+            "sha256": "87104da4b0e39dbfe9cd6eddb7a61d2003e1c6a1b54bd91b4d5cb22da81eca27",
+            "size": 765283,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/87104da4b0e39dbfe9cd6eddb7a61d2003e1c6a1b54bd91b4d5cb22da81eca27"
+          },
+          {
+            "path": "Snd/CampaignEN/viking02.MP3",
+            "sha256": "a9db9d64b436974b25bd645f7e1beda0a43b7e03fdacc1d8d2ae6fc9a44084b7",
+            "size": 914495,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a9db9d64b436974b25bd645f7e1beda0a43b7e03fdacc1d8d2ae6fc9a44084b7"
+          },
+          {
+            "path": "Snd/CampaignEN/viking03.MP3",
+            "sha256": "1aa2095eddda19530a0f3c3c7bb23de035b643f5d15701c6fdda6a4d9f3a0b58",
+            "size": 831321,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/1aa2095eddda19530a0f3c3c7bb23de035b643f5d15701c6fdda6a4d9f3a0b58"
+          }
+        ],
+        "video": [
+          {
+            "path": "VideoEN/Cut03.bik",
+            "sha256": "33355f48afd4684bf46254ec11d6ead0a169eba6fe746febc23e5f9217617003",
+            "size": 11721788,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/33355f48afd4684bf46254ec11d6ead0a169eba6fe746febc23e5f9217617003"
+          },
+          {
+            "path": "VideoEN/extro_US.bik",
+            "sha256": "130b2e5c4533845ebc100e0788306deda698e984ae4530a3e588c38db6d724f4",
+            "size": 11159072,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/130b2e5c4533845ebc100e0788306deda698e984ae4530a3e588c38db6d724f4"
+          },
+          {
+            "path": "VideoEN/Intro_US.bik",
+            "sha256": "123c17f413df0d5a3f0656c579d9766c50aaa8500f7a1ef5a343ac71717b3627",
+            "size": 15184368,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/123c17f413df0d5a3f0656c579d9766c50aaa8500f7a1ef5a343ac71717b3627"
+          },
+          {
+            "path": "VideoEN/TroExtro.bik",
+            "sha256": "491f2b5f8531ac2e9b561ba7b59dfe73e78180572bfe306f82d0233d2fa2ccb7",
+            "size": 21782516,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/491f2b5f8531ac2e9b561ba7b59dfe73e78180572bfe306f82d0233d2fa2ccb7"
+          },
+          {
+            "path": "VideoEN/TroIntro.bik",
+            "sha256": "b13d9d78859e3884ec91319669e72bc6ddaea667793d93a179eeaca0b8a6804d",
+            "size": 14284856,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b13d9d78859e3884ec91319669e72bc6ddaea667793d93a179eeaca0b8a6804d"
+          },
+          {
+            "path": "VideoEN/TroScen5.bik",
+            "sha256": "757564105b889b0a2d528363e5ab2459f864dc5c130a2833ea9ddd19ebeea53b",
+            "size": 6800884,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/757564105b889b0a2d528363e5ab2459f864dc5c130a2833ea9ddd19ebeea53b"
+          },
+          {
+            "path": "VideoEN/Vorintro_US.bik",
+            "sha256": "a99f6f3da300a80e75ac85dfdf42d19ab2b12e07857064ea29fd969b06521fed",
+            "size": 15088784,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a99f6f3da300a80e75ac85dfdf42d19ab2b12e07857064ea29fd969b06521fed"
+          }
+        ]
+      }
+    },
+    "ko": {
+      "name": "한국어",
+      "gameLanguage": 6,
+      "parts": {}
+    },
+    "sv": {
+      "name": "Svenska",
+      "gameLanguage": 8,
+      "parts": {}
+    },
+    "da": {
+      "name": "Dansk",
+      "gameLanguage": 9,
+      "parts": {}
+    },
+    "no": {
+      "name": "Norsk",
+      "gameLanguage": 10,
+      "parts": {}
+    },
+    "hu": {
+      "name": "Magyar",
+      "gameLanguage": 11,
+      "parts": {
+        "voice": [
+          {
+            "path": "Snd/Campaign/AO_picture1.mp3",
+            "sha256": "19c595a226c6083fca5611764563a56ef1640db4ffa292d0b9fc55d50e405fe5",
+            "size": 1129453,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/19c595a226c6083fca5611764563a56ef1640db4ffa292d0b9fc55d50e405fe5"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture2.mp3",
+            "sha256": "f56ab433df5feaf781f9eb2bcd72e9e6075c462eceaa39977957b44cf1d6b6b7",
+            "size": 1661097,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/f56ab433df5feaf781f9eb2bcd72e9e6075c462eceaa39977957b44cf1d6b6b7"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture3.mp3",
+            "sha256": "d23f9ea70494b1b81d09e7ac9bb2432aefcf8e302a2094ef6fd22f8f7e918b0d",
+            "size": 1944474,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d23f9ea70494b1b81d09e7ac9bb2432aefcf8e302a2094ef6fd22f8f7e918b0d"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture4.mp3",
+            "sha256": "445b197e1e26f66ab5ad2fbaec7ab4e93bc7a559b42ebe1f5dbee8ae2a5d9fcb",
+            "size": 1152023,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/445b197e1e26f66ab5ad2fbaec7ab4e93bc7a559b42ebe1f5dbee8ae2a5d9fcb"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture4V.mp3",
+            "sha256": "03b8ae4d5046c75788689a997d34e6a722ba63a7400091c78ef354ea83be6642",
+            "size": 989019,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/03b8ae4d5046c75788689a997d34e6a722ba63a7400091c78ef354ea83be6642"
+          },
+          {
+            "path": "Snd/Campaign/AO_picture5.mp3",
+            "sha256": "4a87a0872752b216e972d78fe246a10f3275a65228e6c0a07502fa056ff1a033",
+            "size": 783383,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/4a87a0872752b216e972d78fe246a10f3275a65228e6c0a07502fa056ff1a033"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya1.mp3",
+            "sha256": "1c076c87fb57956e432a69f1378592464b319d2e74cbdc301de6388facaf0a0a",
+            "size": 1006573,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/1c076c87fb57956e432a69f1378592464b319d2e74cbdc301de6388facaf0a0a"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya2.mp3",
+            "sha256": "16705c3b295d344526a7d52c7dac72c9d14eea7ecfeb2f025d480f721049936f",
+            "size": 687252,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/16705c3b295d344526a7d52c7dac72c9d14eea7ecfeb2f025d480f721049936f"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya3.mp3",
+            "sha256": "e49ab0b9b81ae8d5a97f4c220515f9baf58afd396b32ed9c40c6b4e28019ae46",
+            "size": 1893483,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e49ab0b9b81ae8d5a97f4c220515f9baf58afd396b32ed9c40c6b4e28019ae46"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_maya4.mp3",
+            "sha256": "64db1297623d844f7849fffe706db9932328a4139f831b2a4cafd5f78f261a63",
+            "size": 1334253,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/64db1297623d844f7849fffe706db9932328a4139f831b2a4cafd5f78f261a63"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman1.mp3",
+            "sha256": "a6ab8d4b920704013263bf98e8f9449c80a3308a652f67f8d70f5b78a141b7cf",
+            "size": 1047533,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a6ab8d4b920704013263bf98e8f9449c80a3308a652f67f8d70f5b78a141b7cf"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman2.mp3",
+            "sha256": "fa37d314d9d3746983794e6d0212ca278b7aa6405bdd9dfe7c03fa9a6e62afc0",
+            "size": 1719612,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/fa37d314d9d3746983794e6d0212ca278b7aa6405bdd9dfe7c03fa9a6e62afc0"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman3.mp3",
+            "sha256": "8de61118aa0184bbc5869a64120fdcb031c8a001bceb0ee6995d0686ce38b866",
+            "size": 1747197,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/8de61118aa0184bbc5869a64120fdcb031c8a001bceb0ee6995d0686ce38b866"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_roman4.mp3",
+            "sha256": "78ab667e4e218c44a16678e9020497a86ce70c06deb0ed7e4e552dd39c21eb84",
+            "size": 1345956,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/78ab667e4e218c44a16678e9020497a86ce70c06deb0ed7e4e552dd39c21eb84"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle1.mp3",
+            "sha256": "a5824275fc40f26a49bc7fcf74eaca391bd4528e6de52931116a02f0a90a1a90",
+            "size": 972301,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a5824275fc40f26a49bc7fcf74eaca391bd4528e6de52931116a02f0a90a1a90"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle2.mp3",
+            "sha256": "0223d574ff67604df733d55763913d41702870cc3b163b5b2f67d99edf8b6725",
+            "size": 977316,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0223d574ff67604df733d55763913d41702870cc3b163b5b2f67d99edf8b6725"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle3.mp3",
+            "sha256": "854eddc311684088f5d3a954462b46b0cf1a5a89421d070e867d37023efb6e9a",
+            "size": 957254,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/854eddc311684088f5d3a954462b46b0cf1a5a89421d070e867d37023efb6e9a"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_settle4.mp3",
+            "sha256": "e3414cb4b020335ab076414ac75dc6e60492d936a212a7009376a5d8be81504c",
+            "size": 1000722,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e3414cb4b020335ab076414ac75dc6e60492d936a212a7009376a5d8be81504c"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan01.mp3",
+            "sha256": "f1fec9592f71def4f9bf44abf52545cff19273665737b8d5711dfbb22e29b1dd",
+            "size": 1625153,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/f1fec9592f71def4f9bf44abf52545cff19273665737b8d5711dfbb22e29b1dd"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan02.mp3",
+            "sha256": "80133a7f46c1fbf1fe2958b5ff9d857713e09c3e27cfbf290d5006180e3b1235",
+            "size": 1762243,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/80133a7f46c1fbf1fe2958b5ff9d857713e09c3e27cfbf290d5006180e3b1235"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan03.mp3",
+            "sha256": "5ef300bd0712bdff1b4704ed6080ab90c701553da9f1e5e89e417d3baa887758",
+            "size": 1814070,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/5ef300bd0712bdff1b4704ed6080ab90c701553da9f1e5e89e417d3baa887758"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan04.mp3",
+            "sha256": "7b36515fecfdb5d84e738a13233915868f0cadc6da08e2da9a6de6755d49d56d",
+            "size": 1778126,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7b36515fecfdb5d84e738a13233915868f0cadc6da08e2da9a6de6755d49d56d"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan05.mp3",
+            "sha256": "34ce933e294101bcaaf28c632a467793f3767b39fe94e3086e3d675dc87fe19b",
+            "size": 1366018,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/34ce933e294101bcaaf28c632a467793f3767b39fe94e3086e3d675dc87fe19b"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan06.mp3",
+            "sha256": "6f2f0a8eabb6bbe98cd4ba6001829ead9ca607e03fdd196d1b89307a1d879dd4",
+            "size": 1188803,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/6f2f0a8eabb6bbe98cd4ba6001829ead9ca607e03fdd196d1b89307a1d879dd4"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan07.mp3",
+            "sha256": "7e3c32d12b2c104de7d61e155af753cfb9e410baf31dc27f5194ebd94a37f357",
+            "size": 2026394,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7e3c32d12b2c104de7d61e155af753cfb9e410baf31dc27f5194ebd94a37f357"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan08.mp3",
+            "sha256": "5417781d3be059e7d163957d09cba3a38a8a9ceb9abc30605f8584b3e35f7c53",
+            "size": 1114407,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/5417781d3be059e7d163957d09cba3a38a8a9ceb9abc30605f8584b3e35f7c53"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan09.mp3",
+            "sha256": "c9c167a1b656f253930bc07821abe185fda7b631922fc3e59d435f3fc6f5cbe7",
+            "size": 1164562,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/c9c167a1b656f253930bc07821abe185fda7b631922fc3e59d435f3fc6f5cbe7"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan10.mp3",
+            "sha256": "9fceed50be02f3ef260f54d13defb229de9faa413cfb60373434cfa50596f1f1",
+            "size": 1511468,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/9fceed50be02f3ef260f54d13defb229de9faa413cfb60373434cfa50596f1f1"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan11.mp3",
+            "sha256": "1d6e4e995bfbbb3bab998f568a59a92db24a8efd5b1a17500aaded864c071f07",
+            "size": 1473016,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/1d6e4e995bfbbb3bab998f568a59a92db24a8efd5b1a17500aaded864c071f07"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_trojan12.mp3",
+            "sha256": "e952cc034a508d93994015176dfcd8fb17d2e88df3a90432609476ebafcdc89e",
+            "size": 1990449,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e952cc034a508d93994015176dfcd8fb17d2e88df3a90432609476ebafcdc89e"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking1.mp3",
+            "sha256": "91fa06c2276d3321b014429133fb4ba021b59c71e89dda406c2f0e9e67fefe3e",
+            "size": 1585029,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/91fa06c2276d3321b014429133fb4ba021b59c71e89dda406c2f0e9e67fefe3e"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking2.mp3",
+            "sha256": "de48b15ed66be3ee2c54ed0704f8d5bcfeb0c22b6dbf6c697d4a87e164e09fa9",
+            "size": 1348464,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/de48b15ed66be3ee2c54ed0704f8d5bcfeb0c22b6dbf6c697d4a87e164e09fa9"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking3.mp3",
+            "sha256": "59afa03319507c1b1401ccd6b0b31e6152d06b140064fa411910c9154ee00509",
+            "size": 2380823,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/59afa03319507c1b1401ccd6b0b31e6152d06b140064fa411910c9154ee00509"
+          },
+          {
+            "path": "Snd/CampaignEN/AO_viking4.mp3",
+            "sha256": "19e461d80a5d47e59c79a0d581ad4bff3f4455cd5816e8c6b8a07dd763748d52",
+            "size": 1368526,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/19e461d80a5d47e59c79a0d581ad4bff3f4455cd5816e8c6b8a07dd763748d52"
+          },
+          {
+            "path": "Snd/CampaignEN/dark01.MP3",
+            "sha256": "d206851c198a477166bb88e57f4c509fd3b9dd83eb9dfb7ac7c4d94c24b63839",
+            "size": 503712,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d206851c198a477166bb88e57f4c509fd3b9dd83eb9dfb7ac7c4d94c24b63839"
+          },
+          {
+            "path": "Snd/CampaignEN/dark02.MP3",
+            "sha256": "847e1be59a0157011cd3de86dd07885628d52a4480c2170412d3bc47ee8fbdac",
+            "size": 481608,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/847e1be59a0157011cd3de86dd07885628d52a4480c2170412d3bc47ee8fbdac"
+          },
+          {
+            "path": "Snd/CampaignEN/dark03.MP3",
+            "sha256": "82d4e6709e924750b2512348879e6ba876a70a4be054cb554300799d6d48ea7e",
+            "size": 373464,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/82d4e6709e924750b2512348879e6ba876a70a4be054cb554300799d6d48ea7e"
+          },
+          {
+            "path": "Snd/CampaignEN/dark04.MP3",
+            "sha256": "23b39e018d2625f02ffa4d1204fba34c0c22982b1a62ba781be6c018de071e2a",
+            "size": 500400,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/23b39e018d2625f02ffa4d1204fba34c0c22982b1a62ba781be6c018de071e2a"
+          },
+          {
+            "path": "Snd/CampaignEN/dark05.MP3",
+            "sha256": "55bd579b251171e974e44f884c24a81c733e3b9f9922d8cc97cf3e7366994c97",
+            "size": 483804,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/55bd579b251171e974e44f884c24a81c733e3b9f9922d8cc97cf3e7366994c97"
+          },
+          {
+            "path": "Snd/CampaignEN/dark06.MP3",
+            "sha256": "b3e278936057fa8d35b12cef8b425dbda29d94a2cae8619729cf6802ecb7c7b8",
+            "size": 350424,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/b3e278936057fa8d35b12cef8b425dbda29d94a2cae8619729cf6802ecb7c7b8"
+          },
+          {
+            "path": "Snd/CampaignEN/dark07.MP3",
+            "sha256": "f3786e1c93512767ae3bcb8f19b8198827bd825314d547bbd8868122186e55f3",
+            "size": 579528,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/f3786e1c93512767ae3bcb8f19b8198827bd825314d547bbd8868122186e55f3"
+          },
+          {
+            "path": "Snd/CampaignEN/dark08.MP3",
+            "sha256": "7e3c8572a38f51920209413b0c91e7e2fe199a92f3791f2efb22c08fdb0e9893",
+            "size": 690768,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7e3c8572a38f51920209413b0c91e7e2fe199a92f3791f2efb22c08fdb0e9893"
+          },
+          {
+            "path": "Snd/CampaignEN/dark09.MP3",
+            "sha256": "fb614666693e9dd3d1a3b35421167cf24b1ecabda2f420451f822a775310ad0d",
+            "size": 631584,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/fb614666693e9dd3d1a3b35421167cf24b1ecabda2f420451f822a775310ad0d"
+          },
+          {
+            "path": "Snd/CampaignEN/dark10.MP3",
+            "sha256": "0f0a3657f0c8f6823c452ee11198477709ffc17f2b7a67540283770b732b7542",
+            "size": 639828,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/0f0a3657f0c8f6823c452ee11198477709ffc17f2b7a67540283770b732b7542"
+          },
+          {
+            "path": "Snd/CampaignEN/dark11.MP3",
+            "sha256": "34d4d2d76656ec30676b17a53452eb1bacf9a69ba6a758b1e508b20bec68fb88",
+            "size": 388656,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/34d4d2d76656ec30676b17a53452eb1bacf9a69ba6a758b1e508b20bec68fb88"
+          },
+          {
+            "path": "Snd/CampaignEN/dark12.MP3",
+            "sha256": "d5b8d69eb40ddb673ffb83d8562c2464d972fe996c07e18a31cef2daaff8a02f",
+            "size": 714276,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/d5b8d69eb40ddb673ffb83d8562c2464d972fe996c07e18a31cef2daaff8a02f"
+          },
+          {
+            "path": "Snd/CampaignEN/maya01.MP3",
+            "sha256": "a5ed8c22caacb4aa1e1f777c564957f9c57ddef927389b07693ba16678c5d53c",
+            "size": 552420,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/a5ed8c22caacb4aa1e1f777c564957f9c57ddef927389b07693ba16678c5d53c"
+          },
+          {
+            "path": "Snd/CampaignEN/maya02.MP3",
+            "sha256": "e26e43caef0951df8b625481299ffb55565ce6bdac523b90bdcc9038f9b42f2d",
+            "size": 555300,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e26e43caef0951df8b625481299ffb55565ce6bdac523b90bdcc9038f9b42f2d"
+          },
+          {
+            "path": "Snd/CampaignEN/maya03.MP3",
+            "sha256": "53ff1e8c8a397887c86330fdc4fcd27f9502a6f3ac1cf2dbc487fc985d9ba08c",
+            "size": 475020,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/53ff1e8c8a397887c86330fdc4fcd27f9502a6f3ac1cf2dbc487fc985d9ba08c"
+          },
+          {
+            "path": "Snd/CampaignEN/roman01.MP3",
+            "sha256": "ab4cd6929c7623f89ebde5c1f8c917a11c9cc08f5affc51ecbc08ae374a4a092",
+            "size": 485028,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/ab4cd6929c7623f89ebde5c1f8c917a11c9cc08f5affc51ecbc08ae374a4a092"
+          },
+          {
+            "path": "Snd/CampaignEN/roman02.MP3",
+            "sha256": "04007a90ddaeee1f9f98a1deaaef6739bd1c348311c07af2f0ca840c6087e773",
+            "size": 454284,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/04007a90ddaeee1f9f98a1deaaef6739bd1c348311c07af2f0ca840c6087e773"
+          },
+          {
+            "path": "Snd/CampaignEN/roman03.MP3",
+            "sha256": "7fbf2510754e4dd3f2ac1accc65c3826ea89ce55cc47e86ac16deca7c2e7932c",
+            "size": 432972,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/7fbf2510754e4dd3f2ac1accc65c3826ea89ce55cc47e86ac16deca7c2e7932c"
+          },
+          {
+            "path": "Snd/CampaignEN/viking01.MP3",
+            "sha256": "8cfd74dbbda8d79d4be8b1c2730d44fd509fad9cbbfa1040ccafc9d62f1b24a9",
+            "size": 479664,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/8cfd74dbbda8d79d4be8b1c2730d44fd509fad9cbbfa1040ccafc9d62f1b24a9"
+          },
+          {
+            "path": "Snd/CampaignEN/viking02.MP3",
+            "sha256": "93bde7478a1ebf94e91f992f9178e132c969cb5a13b7a0ef4ad4fa9b5433861e",
+            "size": 527976,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/93bde7478a1ebf94e91f992f9178e132c969cb5a13b7a0ef4ad4fa9b5433861e"
+          },
+          {
+            "path": "Snd/CampaignEN/viking03.MP3",
+            "sha256": "e9e91be905977e41ae289a3853cc9869ebd9342cb09e68c19bf6a7e77dbf2a8b",
+            "size": 494460,
+            "url": "https://github.com/fbreuss/s4-content/releases/download/languages/e9e91be905977e41ae289a3853cc9869ebd9342cb09e68c19bf6a7e77dbf2a8b"
+          }
+        ]
+      }
+    },
+    "he": {
+      "name": "עברית",
+      "gameLanguage": 12,
+      "parts": {}
+    },
+    "cs": {
+      "name": "Čeština",
+      "gameLanguage": 13,
+      "parts": {}
+    },
+    "ja": {
+      "name": "日本語",
+      "gameLanguage": 18,
+      "parts": {}
+    }
+  },
+  "former": []
+}
