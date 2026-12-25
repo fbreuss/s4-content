@@ -1,0 +1,16 @@
+{
+  "languages": {
+    "fr": { "name": "Français", "gameLanguage": 2 },
+    "es": { "name": "Español", "gameLanguage": 3 },
+    "it": { "name": "Italiano", "gameLanguage": 4 },
+    "pl": { "name": "Polski", "gameLanguage": 5 },
+    "ko": { "name": "한국어", "gameLanguage": 6 },
+    "sv": { "name": "Svenska", "gameLanguage": 8 },
+    "da": { "name": "Dansk", "gameLanguage": 9 },
+    "no": { "name": "Norsk", "gameLanguage": 10 },
+    "hu": { "name": "Magyar", "gameLanguage": 11 },
+    "he": { "name": "עברית", "gameLanguage": 12 },
+    "cs": { "name": "Čeština", "gameLanguage": 13 },
+    "ja": { "name": "日本語", "gameLanguage": 18 }
+  }
+}

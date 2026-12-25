@@ -1,2 +1,4 @@
 # Files in bin/ are published byte-for-byte; never touch line endings.
 bin/** -text
+# The same for the files of the language packs.
+languages/** -text

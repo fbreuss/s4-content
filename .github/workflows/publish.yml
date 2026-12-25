@@ -86,3 +86,16 @@ jobs:
             git commit -m "${BRANCH}: ${GITHUB_SHA::7}"
             git push origin gh-pages
           fi
+
+      # languages/: only the current state, the same for all releases, see languages/README.md. After the mod files, so an error here never
+      # blocks them.
+      - name: Publish languages
+        if: github.event_name == 'push' && hashFiles('src/languages/config.json') != ''
+        run: |
+          node "$SRC_DIR/tools/languages.mjs" publish
+          cd "$PAGES_DIR"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "languages: ${GITHUB_SHA::7}"
+            git push origin gh-pages
+          fi

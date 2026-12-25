@@ -1,0 +1,342 @@
+{
+  "Snd/CampaignEN/dark01.MP3": {
+    "sha256": "369375323360f5e881c0764fc7b9805b2cac0e85582922cfa30f80faac2922df",
+    "size": 913748
+  },
+  "Snd/CampaignEN/dark02.MP3": {
+    "sha256": "2a4cab828e9f77defcbac3c88e4c4a41c1ef30fe57c8f67a0cd1f7f025a7beb4",
+    "size": 848122
+  },
+  "Snd/CampaignEN/dark03.MP3": {
+    "sha256": "9086d8252096f44d82981f5b486387d58ac3a678498a5d1d795164641cd86c8e",
+    "size": 649154
+  },
+  "Snd/CampaignEN/dark04.MP3": {
+    "sha256": "899026bfbf1afef0c75213dfc09412e55fdc3e27028a5b0b88238a202eef7d7c",
+    "size": 912494
+  },
+  "Snd/CampaignEN/dark05.MP3": {
+    "sha256": "c0a231cb2b18a7caef40b3ad540c25bd8458988da70ca1a3a0903b9dcc236d7f",
+    "size": 858572
+  },
+  "Snd/CampaignEN/dark06.MP3": {
+    "sha256": "573f41360f07cb946592974c095caf8cd7b0420163c2195d4e1f1d2716e4b33f",
+    "size": 656678
+  },
+  "Snd/CampaignEN/dark07.MP3": {
+    "sha256": "31101779c95b2d02e9585a5b67c9f233f87efe8fb1f2a203befc951318bd4b49",
+    "size": 1082202
+  },
+  "Snd/CampaignEN/dark08.MP3": {
+    "sha256": "c4e8c8b0a9018bf6ec2a577ae4227db817d0fca78b3f7dcccd65c9d9bffb6c18",
+    "size": 1267794
+  },
+  "Snd/CampaignEN/dark09.MP3": {
+    "sha256": "ca0609d561e7a2b1a34a984c6fb1d1cb1e8abbe5235f2abbf2d4b7b92eb78171",
+    "size": 1166638
+  },
+  "Snd/CampaignEN/dark10.MP3": {
+    "sha256": "ee41666c55f1f2bb0d7e1eccfc9d613e92b6f335e6b907e2a979a34b7f2a6380",
+    "size": 1177088
+  },
+  "Snd/CampaignEN/dark11.MP3": {
+    "sha256": "f67c4f51c1cf0eb86e49979ea34c3db07f7e33920202c69d04ffd8871311a604",
+    "size": 705166
+  },
+  "Snd/CampaignEN/dark12.MP3": {
+    "sha256": "d5b3772dd3eb5469e713aac033926b8622344c7a016780ba7761dd516fcebf1a",
+    "size": 1326314
+  },
+  "Snd/CampaignEN/maya01.MP3": {
+    "sha256": "c5126a48e2f67ad6e222009d726265807dbc886d3d9df8148fb76428296830f3",
+    "size": 1039566
+  },
+  "Snd/CampaignEN/maya02.MP3": {
+    "sha256": "7777924ac884c180a87ae61dd8605f271099d2c7871a6d462ec0926581bdecec",
+    "size": 1030370
+  },
+  "Snd/CampaignEN/maya03.MP3": {
+    "sha256": "0c66057704cc7d72c3826c427658db3b37b150b5133482ff7a38a870cb4fd3db",
+    "size": 858990
+  },
+  "Snd/CampaignEN/roman01.MP3": {
+    "sha256": "0c36e216eda32edfc46f513efae834a1079f83bc8bff63567ac17457654c4a1b",
+    "size": 1018666
+  },
+  "Snd/CampaignEN/roman02.MP3": {
+    "sha256": "ea1f3aca8ed5fdb73b9560c9140c31a879ba9afce64559e1e2c709a9ef32deb3",
+    "size": 802560
+  },
+  "Snd/CampaignEN/roman03.MP3": {
+    "sha256": "fe183a0c4847ec326ec26ea47ae9160795027226f387388455e8aa2444df82c3",
+    "size": 779570
+  },
+  "Snd/CampaignEN/viking01.MP3": {
+    "sha256": "0da89466af714b55220e77182d1674818f558869cdc09aaa6c50ec9ff3f9c90c",
+    "size": 886578
+  },
+  "Snd/CampaignEN/viking02.MP3": {
+    "sha256": "45af32b56f8939e0f729e63b8935d1f1bd616c4ae55c7e11d4d400dd10fe9c18",
+    "size": 945516
+  },
+  "Snd/CampaignEN/viking03.MP3": {
+    "sha256": "c6df87fdf0469b1b5f053cfb72fb7937c738c102015a688454701c7f65e3bc89",
+    "size": 861498
+  },
+  "Snd/Campaign/AO_maya1.mp3": {
+    "sha256": "be8b5e8f383757124be7104fbe94ad738f20f903dda76e4db9177659fb2ce733",
+    "size": 433263
+  },
+  "Snd/Campaign/AO_maya2.mp3": {
+    "sha256": "086bde1ca84a5dbc6de9195bd549ee69d22e4298ce31611b30565eb5fcf76a3a",
+    "size": 501651
+  },
+  "Snd/Campaign/AO_maya3.mp3": {
+    "sha256": "9d341527d87520beb4296f2025165e29d23a01b274b48d9dbacc846688159021",
+    "size": 1032075
+  },
+  "Snd/Campaign/AO_maya4.mp3": {
+    "sha256": "6715a17baa5898a39c840e8bbdaad86e290aa8242fe6e8dd7c81fec9c048a146",
+    "size": 660945
+  },
+  "Snd/Campaign/AO_picture1.mp3": {
+    "sha256": "adc95f15d64ff76837cf799fe97fdc4e5f21659b49b6e32f1bf73aecbfd8810b",
+    "size": 536679
+  },
+  "Snd/Campaign/AO_picture2.mp3": {
+    "sha256": "b32271afccc5bbef272dc158e94bac848d9380930b4b0323bce3f2c985673849",
+    "size": 720159
+  },
+  "Snd/Campaign/AO_picture3.mp3": {
+    "sha256": "12157ec786c04f96a781caa4b7e14c4190d6d1d769c7b3f00e40e1209840a195",
+    "size": 1034160
+  },
+  "Snd/Campaign/AO_picture4.mp3": {
+    "sha256": "baa3659b895b3172d01849736b3c83b08c6dd3e0d39790e9656538d3a9142f13",
+    "size": 507870
+  },
+  "Snd/Campaign/AO_picture4V.mp3": {
+    "sha256": "dc1814549f07fecb1476d4d1abd68ac234162129a456f6fee519eb5299a390b0",
+    "size": 432212
+  },
+  "Snd/Campaign/AO_picture5.mp3": {
+    "sha256": "f900ac595f8287e1977787e6ad8741e08461315ef36984455b84aff698ed9961",
+    "size": 376968
+  },
+  "Snd/Campaign/AO_roman1.mp3": {
+    "sha256": "6590738eed60245d4964035031a51ba186376b5dc0b4582f52be74a0f8e39df5",
+    "size": 481218
+  },
+  "Snd/Campaign/AO_roman2.mp3": {
+    "sha256": "a6fe7b1629ca6c24f3c6a84f33cda7fa2fc1b42930f2c83318c73ec53b291271",
+    "size": 788130
+  },
+  "Snd/Campaign/AO_roman3.mp3": {
+    "sha256": "6abd71628e70aff6122706a4a0903d6caafa5a4533b88e377282154fc10caa8b",
+    "size": 874866
+  },
+  "Snd/Campaign/AO_roman4.mp3": {
+    "sha256": "70b5f27599d95eb7cf69305d8fa11bf4c88d7c241bdcef03d5d5c9090bfb61b2",
+    "size": 590889
+  },
+  "Snd/Campaign/AO_settle1.mp3": {
+    "sha256": "390c1c82e7d4a26cdabb5c05e4ddfe0c08ca309fcb7574986f61f53ba966c5bd",
+    "size": 379887
+  },
+  "Snd/Campaign/AO_settle2.mp3": {
+    "sha256": "2ab870ea1157704469096c9a408b28bb2da9a96c649dc8137f097f8391d2a2c3",
+    "size": 553776
+  },
+  "Snd/Campaign/AO_settle3.mp3": {
+    "sha256": "8726fe8e0b6c8468546699381ed3ae8aa0aad99e319879b61469c4eaa489848d",
+    "size": 455364
+  },
+  "Snd/Campaign/AO_settle4.mp3": {
+    "sha256": "f06d3ab9090323cf05b9d84acf5b86b95c7371aad8de43ef66a7a1f652f81546",
+    "size": 413664
+  },
+  "Snd/Campaign/AO_trojan01.mp3": {
+    "sha256": "b3026b0e86f65be85bfc800199c40c58d262c6a4af2bb30b504191cfdc773caf",
+    "size": 728082
+  },
+  "Snd/Campaign/AO_trojan02.mp3": {
+    "sha256": "d3701156b37571d72b08c4c67c7f5b7a105a65b7df53b743854a3215a8361662",
+    "size": 732252
+  },
+  "Snd/Campaign/AO_trojan03.mp3": {
+    "sha256": "c331179fbc657dc41c9450291580626bc7f20f4d50d3ab352f5dd31aea982e8e",
+    "size": 856935
+  },
+  "Snd/Campaign/AO_trojan04.mp3": {
+    "sha256": "b85cf1199f96066ed1ec1977224834b5667c70e6e794acdc54ca06cef355ed42",
+    "size": 851097
+  },
+  "Snd/Campaign/AO_trojan05.mp3": {
+    "sha256": "777a7de4f4b5060b95797e053fa7c920fb776a397334089c205795c48b9dc04f",
+    "size": 737673
+  },
+  "Snd/Campaign/AO_trojan06.mp3": {
+    "sha256": "0d7c6c95e81fe17ed53d9893326eae151034c88f79d2663ddef13aa8c1055d2c",
+    "size": 582132
+  },
+  "Snd/Campaign/AO_trojan07.mp3": {
+    "sha256": "ef22c6392cf2b1cb5d65c67fc79d655c65bdb3fe00107bfee284fd89f916078d",
+    "size": 1123815
+  },
+  "Snd/Campaign/AO_trojan08.mp3": {
+    "sha256": "3a401b415fdc6ddd136fe807b25fe8a5e6828bb5e9f711877d13bab28dfffa31",
+    "size": 600480
+  },
+  "Snd/Campaign/AO_trojan09.mp3": {
+    "sha256": "56842a07596520759e8618d122001a056463daba05c0741c34ba394b352982e1",
+    "size": 683880
+  },
+  "Snd/Campaign/AO_trojan10.mp3": {
+    "sha256": "a701715ea793dfcdb4a70f8bea27f7baaf5486557d2bc70dfb9656b4d85b0025",
+    "size": 791466
+  },
+  "Snd/Campaign/AO_trojan11.mp3": {
+    "sha256": "6e82f4a2bd247e9087bf4170c57ab7b717c4a49d01d158f3b75970595bcc689d",
+    "size": 715572
+  },
+  "Snd/Campaign/AO_trojan12.mp3": {
+    "sha256": "d9b955dae36922e6b1e151e1447f2acd95a87ead04c6b57edbfed818b8b4aa0f",
+    "size": 1094625
+  },
+  "Snd/Campaign/AO_viking1.mp3": {
+    "sha256": "2978e1691177f61790e0f23b22097ce069bdb556c4b74c38cab1faf328a4c33e",
+    "size": 630921
+  },
+  "Snd/Campaign/AO_viking2.mp3": {
+    "sha256": "622ff2788bd5456f3b91b8be1ac79be57efb6428ae4c67a6e4edbd883427e2fb",
+    "size": 628419
+  },
+  "Snd/Campaign/AO_viking3.mp3": {
+    "sha256": "638e0704d8441e9fe7f6d3433264932482b98fb7e86f878518539734eb6eeebb",
+    "size": 1083366
+  },
+  "Snd/Campaign/AO_viking4.mp3": {
+    "sha256": "b7924748e33fe83de6e3c06e8c31746a32579f3e93f0fd07800f587fc6a9ab29",
+    "size": 646767
+  },
+  "Snd/Campaign/dark01.MP3": {
+    "sha256": "f8dc3d11f0275f0b0f69df21d1abecff2c8d7018585cdf2c09be41f7a4965e79",
+    "size": 927542
+  },
+  "Snd/Campaign/dark02.MP3": {
+    "sha256": "5db38c76822584a1554781e4e7d6eaadfe63538ead50b426c718c8ed71bc375b",
+    "size": 1275318
+  },
+  "Snd/Campaign/dark03.MP3": {
+    "sha256": "c5e896399c0b7046737e252a9a5fe7543d211bc7dd934b2275a76f780a04f4f1",
+    "size": 695134
+  },
+  "Snd/Campaign/dark04.MP3": {
+    "sha256": "7dbec8b946a07936f1290cc741f06f39e1387063ec52999d4174c099367edadd",
+    "size": 1061302
+  },
+  "Snd/Campaign/dark05.MP3": {
+    "sha256": "7bd1345fe0879dc80d7374b428d80f649b7e9fa4e207701204b5f5abbfd41570",
+    "size": 1037476
+  },
+  "Snd/Campaign/dark06.MP3": {
+    "sha256": "77cc1fa08b014268bdc0a5fbf1cbb733aade8b77204fc4cbb8dd2cce0828323f",
+    "size": 741532
+  },
+  "Snd/Campaign/dark07.MP3": {
+    "sha256": "a05e8cdff01f9c93a0c55676d0d72e69e6f78cc2392e4fdeadaccdfe65facca4",
+    "size": 1237698
+  },
+  "Snd/Campaign/dark08.MP3": {
+    "sha256": "8bf64ae1da8f42a8333cc51a7d3378016f9b9bf3ef8de592bee1b01c5cfb3e27",
+    "size": 1501456
+  },
+  "Snd/Campaign/dark09.MP3": {
+    "sha256": "4b03e615154bacaa1e323c5fd3b4c66b8351be59d47f378d8fddff3502db99fa",
+    "size": 1304160
+  },
+  "Snd/Campaign/dark10.MP3": {
+    "sha256": "bf051a074166f87cc74ed71a1aa951e1aac28fd969f145b5fe83017cabbc93ac",
+    "size": 1150754
+  },
+  "Snd/Campaign/dark11.MP3": {
+    "sha256": "c3e17ce93b87a82a912bdf14a3641e4add003bc5f0e62dcebb9db757aab733b6",
+    "size": 750310
+  },
+  "Snd/Campaign/dark12.MP3": {
+    "sha256": "3816adcf088f330e05da65b98f3844803a5571b4ddb6b3c1d32f25f8cc75e6c0",
+    "size": 1339690
+  },
+  "Snd/Campaign/maya01.MP3": {
+    "sha256": "91252c9aac5eef74664b0cf7d338f87bb16f859cb98f220ec905bf055bafc084",
+    "size": 1376474
+  },
+  "Snd/Campaign/maya02.MP3": {
+    "sha256": "0c10c1e61d9e2afc35a8dce202aba6a96249ec277bd759567ecf2a47cc49cf5f",
+    "size": 1111044
+  },
+  "Snd/Campaign/maya03.MP3": {
+    "sha256": "b2ad6a73b3d51ba4c9e7e0ea17a273798979859478b3536d377c05001c97e0a6",
+    "size": 943426
+  },
+  "Snd/Campaign/roman01.MP3": {
+    "sha256": "b3a4158ee2cef1891e41c3b00fcd9415f7aaffbd7175bc6e31e1200cb8a7123e",
+    "size": 1021174
+  },
+  "Snd/Campaign/roman02.MP3": {
+    "sha256": "f956ad9f99bf2fa48e388388c6956c6b6c4c7d6cb30bbd40e5b5fdffd3ed8701",
+    "size": 1000274
+  },
+  "Snd/Campaign/roman03.MP3": {
+    "sha256": "ebaed8b59a5871ba0c3cffede09d9cb0c4d3585c9e75845cc656c9720cc33c64",
+    "size": 786258
+  },
+  "Snd/Campaign/viking01.MP3": {
+    "sha256": "03cb6ce37f58a94f480afe30c1774ac537aaedd7a93da7ddb827af6b84a4bee6",
+    "size": 1116896
+  },
+  "Snd/Campaign/viking02.MP3": {
+    "sha256": "2422560597f31d40526736d127224aabf6290ad9a48dac984cf5c1528f7bc236",
+    "size": 1065482
+  },
+  "Snd/Campaign/viking03.MP3": {
+    "sha256": "e2d0e017a13e5c98adf9c7cf5397232b78b7fc8339e9649c2b3082c63c84c7fc",
+    "size": 1136542
+  },
+  "VideoEN/Cut01.bik": {
+    "sha256": "376f948242fa636b7c6947e8d5aa87bce5c48051ccc22f87cd01afa960f7e134",
+    "size": 6948720
+  },
+  "VideoEN/Cut02.bik": {
+    "sha256": "341aa29661ed67fe787802e9d4a8db2f7584755f445ec7f64d21206902dc8234",
+    "size": 13343780
+  },
+  "VideoEN/Cut03.bik": {
+    "sha256": "a08741fbf14449d8ebdac3095a9be3f9040e04b1c84645ab487548f1a4bb692b",
+    "size": 12507596
+  },
+  "VideoEN/Intro_US.bik": {
+    "sha256": "231d4ade5d341dc506835657e162a29fe8f4c9b4926fc6f83125abe25aeece19",
+    "size": 15949288
+  },
+  "VideoEN/TroExtro.bik": {
+    "sha256": "768ca720fb2c6ff96c75fc0de4c61ab028b4ff051ff87aeb6d57d27322dd1de6",
+    "size": 21734604
+  },
+  "VideoEN/TroIntro.bik": {
+    "sha256": "b56146877319f384350d4fc64223b4b14bbc55c82e3fde8da8041b6a03da6f65",
+    "size": 14264200
+  },
+  "VideoEN/TroScen5.bik": {
+    "sha256": "fb04e8b72b0ac2dd923c6b513e9aa6132ba8b55f666b9d939527950393de4598",
+    "size": 6751820
+  },
+  "VideoEN/Vorintro_US.bik": {
+    "sha256": "b9895cc7837eeb0267276ef21852935a6f9fc8a3838da6d9cea02d70dfd341eb",
+    "size": 15766248
+  },
+  "VideoEN/extro_US.bik": {
+    "sha256": "052e5a53c56d6b5512e22c267d64d7ee34f048ba727f6cdcd59fe2357b3df9d6",
+    "size": 11585388
+  }
+}
