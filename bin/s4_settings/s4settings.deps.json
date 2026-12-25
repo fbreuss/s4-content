@@ -7,7 +7,7 @@
   "targets": {
     ".NETCoreApp,Version=v8.0": {},
     ".NETCoreApp,Version=v8.0/win-x86": {
-      "s4settings/1.0.8.0": {
+      "s4settings/1.0.9.0": {
         "dependencies": {
           "DotNetZip": "1.16.0",
           "Downloader": "2.4.1",
@@ -1009,7 +1009,7 @@
     }
   },
   "libraries": {
-    "s4settings/1.0.8.0": {
+    "s4settings/1.0.9.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

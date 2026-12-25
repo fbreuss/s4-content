@@ -7,7 +7,7 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {},
     ".NETCoreApp,Version=v10.0/win-x64": {
-      "Settlers4HotKeysConfig/1.0.0": {
+      "Settlers4HotKeysConfig/0.1.0": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "10.0.16",
@@ -977,7 +977,7 @@
     }
   },
   "libraries": {
-    "Settlers4HotKeysConfig/1.0.0": {
+    "Settlers4HotKeysConfig/0.1.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

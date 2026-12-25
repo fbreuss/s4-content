@@ -1,74 +1,67 @@
 **This Release-mode is meant for feature-testing and -development only, do not expect stable games yet, features might even break in multiplayer!**
 The features listed here are still under development and are subject to change.
+**Changes** made here are mostly **UBO-Test-only** for now.
 Some are still very much in the early stages of development, just to determine whether such a feature is even wanted in the first place, and if so, how it would be received in real-world use cases or how it could be made easier to use.
 Please provide **feedback on Discord**.
 
 
 # Fixed
-- Fixes **freezes when zooming out**.
-- Games no longer split after a second player drops out.
-- **Leaving via the menu** works now instantly without "waiting for player" anymore, and you can also **leave the game while the game waits for another player** (they used to wait up to 20 s each time).
-- Fixes **Desyncs** connected to animations and effects on screen, e.g. teardown of a harbor.
-- Fixes skipped AutoSaves at 1 minute interval.
-- A leaving host properly gives all host-rights to the new one.
-- Same random races per team never gives the dark tribe anymore (a map with a fixed dark tribe player gave the other teams a dark tribe too).
-- Repeat placement (Ctrl): buildingpoints disappear in the moment the building is placed, not on the network event, making it easier to use.
-- Carriers won't drop the pre-requested goods of buildings anymore once the worker enters the building.
+- Fixed status icon overlay issues, sometimes not being shown properly (e.g. missing numbers on large buildings).
+- Fixed issues with non-latin characters (e.g. Polish, Czech, Hungarian, etc.) with the HD-Patch, also on a Windows set to another language.
+- Fixed sound issues (two music tracks playing at the same time; too loud sounds after tabbing out and in).
+- Fixed **no sound at all** for some players: the game dropped its sound when the sound output did not open at the start, or after the microphone test of the voice chat.
+- Fixed bugs with the new Hotkey system:
+	- Priority keys select the next construction site if such a hotkey is issued on a finished building - **as it was before**. Works for hovered keys too.
+	- Keys that select a finished building of a type (e.g. the tool smith) select its construction site as long as none is finished yet - **as before**.
+	- S4's own keys (F1..F7, Print, Alt+Enter) were missing in some hotkey files: they are added once.
+	- "?" opens the handbook again, as in the original game.
+	- Fixes issues by simulated left-clicks selecting other entities too.
+- Fixed a crash when leaving a game due to memory issues.
+- Fixes freezes when the camera jumps far (minimap click, jump to a message) with the HD-Patch.
+- Placing a **dark tribe building** could hang the game forever.
+- **Random maps with mirroring** are **exact** mirror images now (there were several differences in the original game).
+- **PT wall**:
+	- Ships no longer cross the wall too early, war machines and warships no longer attack over it.
+	- Spells can not be cast over the wall anymore and their effects stop at it. The range display of spells and units is cut at the wall.
+- **Escape with hidden GUI parts** (UI panels): instead of showing everything again (miniview included), Escape opens a small menu: leave the game or show the hidden parts again. Escape also closes the settings menu (F8).
+- Wrong directions and numbers in a few English mission texts of the original game (e.g. Vikings 2, Conflict mission 2, Settle mission 3).
+
 
 
 # Added
-- **Bug report**: **Ctrl+F1 everywhere** (menus, lobby, game) or the **bug button** at the top left in a game to report a bug that is not automatically uploaded (FEs and Desyncs are).
+**Please note: This is a very early test version intended solely to test FUNCTIONALITY rather than usability at this stage. The UI and actual features will be adjusted accordingly once they work.**
 
-- **Settings-Menu**: adds one *central* settings menu with all previous popups so far with the same look, filter and search for settings. Works *without* HD-Patch so everyone can use it. Open it with **F8** (menus, lobby and game, with the new hotkeys), in the HD-Patch settings ("Settings Menus" > "All Settings (**F8**)") or in a game in S4's options (Options > Game Settings, check box "Settlers United").
+- **New multiplayer menu**: one list for all games (Ubisoft, SU server, LAN) with search, sorting, passwords and spectating. Choose at the bottom right over which server your new game runs. The normal Ubisoft games work as before.
 
-- **New look for all SU windows** in the style of S4 (Classic or Stone, following the GUI style of the HD-Patch).
+- **SU server (FIRST TEST)**: play with rejoining after a lost connection, spectators and replays of all players. Start a server: Multiplayer > "Server ..." > "Start". It keeps running when you close the game.
+> **WARNING - THIS IS ONLY A TEST. There is no central SU server yet: the PC of one player is the server.**
+> - **Everybody has to be in the same network or in the same VPN** (e.g. **Radmin VPN**, free). Then the games appear in the list by themselves, **no port forwarding needed**.
+> - **Without a VPN, over the internet: the host has to forward TCP port 8096** in the router to his PC, and the others enter his public IP address under "Server ...".
+> - The host has to **allow the server in the Windows firewall**. If his PC is switched off, the game is over for everybody.
+> - **Everybody needs this Testing version.** Only connect to servers of people you trust: a server sees the IP addresses and names of its players.
+> - Do not want to test it? **Games over Ubisoft work as before**, just choose "Ubisoft" at the bottom right.
 
-- **Status icons on buildings**:
-	- Adds overlays for priority, paused, missing tool / carrier / soldier / raw material / settlers and priests remaining in a building.
-	- Tap Alt = on / off, hold Alt = all own buildings, Shift+F6 = settings (see Hotkeys below).
+- **Ping wheel**: hold the **middle mouse button still** (or **Shift + middle mouse button**) and pull towards a kind of ping: **attack, help, gather, defend**. Your allies see its symbol at that spot. Released in the middle = the normal ping, right click or Esc = no ping. Change the keys in the Hotkey-GUI ('pingWheel').
 
-- Pings are now shown in the player-color.
+- **Zoom to the mouse**: the mouse wheel zooms towards the mouse pointer instead of the screen center. On by default, can be switched off in the zoom settings.
 
-- **Drawing**: you can now draw directly on the map for your **allies** to see: hold the **middle mouse button** (a short click stays the ping). Lines are sent once you let go and drawn in the player-color. Ctrl + middle click removes all drawings, Ctrl+Shift + middle click blocks the drawings of your allies for this game. Change the keys in the new Hotkey-GUI ('drawOnMap') and the appearance in the new settings-menu.
+- **Statistics for spectators and replays**: numbers and graphs of all players above the game while watching a replay or a live game (nothing shows in your own game).
+	- Tables with several pages, graphs (total or per minute, players or teams) and shares per team.
+	- Freely movable, resizable and lockable, in the look of the SU windows. Ready layouts (Standard, Small, Commentator) or your own.
+	- Click a player to watch from his view, click a value to sort, right click a value to show it as a graph. **Numpad 0** shows / hides everything.
 
-- **UI panels**:
-	- Create your very own panels, freely arranged (free and idle settlers, builders, diggers, goods, weapons, food, fighting strength, mana, buildings, game time, peacetime, ...).
-	- Rightclick on a value jumps to it.
-	- Leftclick an icon to build or request that entity, works for everything (buildings, tools, settlers, vehicles).
-	- Parts of S4's GUI can be hidden (**Escape always brings them back**).
+- **Hotkey-GUI**:
+	- **Two presets**: "Normal" (the keys as before and what the game needs) and "Extended" (pipette, templates, selection keys, brush, drawing on the map, ping wheel and more). "Load preset" offers both.
+	- **Hints** with moving examples from the game, to click through and search (top right). New hints pop up after an update.
+	- A **version number** with the list of changes (top right).
+	- Pause, priority and garrison also work by **pointing** at a building, switched on with one click.
 
-- **Chat recipients at the game start**: all / allies / enemies. Every new or loaded game starts with it, while typing an icon shows who gets the message, **Tab / Shift+Tab** switches the recipients while typing.
-
-- **New hotkey system**:
-	- It's a complete overhaul of the old system, but you can just use it as before, no action needed. **Your old/current hotkeys are copied over**.
-	- **One key, different actions** depending on the **context**: what is selected, what is under / next to the mouse (own / allied / enemy, water, tree, stone, grain, ...), the open menu, lobby or menus. Modifiers count exactly (Ctrl+Shift+X is not Shift+X); press, release, tap, double tap or hold.
-	- It adds a lot of new functionality and keys, e.g. destroy and rebuild a building at once. For more details checkout the new Hotkeys GUI.
-	- A few examples of possible configurations now:
-		- **Hotkeys on hover** too, no need to select buildings anymore.
-		- **Box, lasso, rotated box and brush** (Alt+N / L / K / B, ^ held = lasso): keys pressed while dragging work on **all own buildings in the area** (tear down, paste, pause, priority, templates).
-		- **Filter the selection**: Shift+1..9 keeps only swordsmen / bowmen / special units / level 1..3 / without order / wounded / on patrol, Ctrl+Shift+1..9 removes them. Spells with 1..8 while priests are selected.
-		- **Find what is missing**: Alt+F tool, Alt+U worker, Alt+J soldier, Alt+H raw material, Alt+M any of them.
-		- **Templates**: storage areas (1..4), barracks, tool and weapon smiths, marketplaces and harbors (set them up in the editor). Pressing again takes them off.
-		- **Pipette**:  Q as pipette over an own building or **by what is under the mouse** (water -> fisher, tree -> woodcutter, stone -> stonecutter, signs -> mine, grain -> farm, ...). Del tears down without asking (Ctrl+Z builds it again), Ctrl+Shift+W tears down and rebuilds it on the same spot.
-		- **Undo / redo** (Ctrl+Z / Ctrl+Shift+Z): settings, placing, tearing down (the building comes back as construction site with its settings) and selection. The camera jumps there.
-		- **Copy / paste building settings** like Factorio: Shift+right click copies, Shift+left click pastes (hold and drag over several buildings). Ctrl+C / Ctrl+V places a copy **with all settings**, Ctrl+wheel goes through older copies. Ctrl+C / Ctrl+V with **units copies their orders (waypoints, patrol, pioneer path)**.
-		- **GUI broadcasting**: Ctrl + click applies to all buildings of the type in the same state, Ctrl+Shift + click to all of the type (tearing down too; towers and castles only if S4 allows it). Right click on the working area button resets it.
-		- **Help**: hold Alt, Shift or Ctrl for 1 s to see what can be pressed now, Ctrl+# lists all active keys. Messages next to the mouse, sounds and markers show what a key did.
-		- Keys in **menus and the lobby**: 1..8 slot, Space ready, Enter start (host), arrow left / right = back / forward. S4's own keys (F1..F7, Print, Alt+Enter) can be moved or removed.
-		- Settings window **Shift+F5**, editor **Ctrl+F5**: saving in the editor reloads the keys in the game at once.
-		- **Amounts in production menus**: Shift+right click on an entry copies its amount, Shift+left click pastes it (e.g. "infinite" from swordsmen 3 to bowmen 3). Barracks, smiths, vehicle hall and shipyard.
-
-- **Hidden random map and anonymous lobby**:
-	- Random map menu "show map" off: the lobby shows S4's "?" picture instead of the map, the key is masked.
-	- Shuffle button of the host (above the race column): start positions (per team or teams drawn), colours, races, star names instead of the real ones, AIs included or not.
-	- The end statistics show the real names with "Reveal names".
-- Pioneer menu options: enable "Pioneers take land of allies" (per *player*) and assign pioneers to already existing paths.
-- **Ubisoft Connect** goes back into the tray after S4 ends instead of popping up.
-- **Zoom for SU windows**: one size for all SU windows in the lobby and the end statistics (magnifiers and percent in the title bar). The "Change Settings" window can be moved.
-- **Replays** (still a debugging feature) as standalone files. Adds **screens of players as frames on the map and minimap**.
-- Translations: adds german texts for everything that was english only so far, menus, notifications, errors, etc. It's an automatic AI-translation though, so if you find any errors or room for improvement, please report them. This allows other languages too, which will come at a later point.
+- **Sound check** in the settings menu (F8, page "Sound"): shows what is wrong with the sound, two test tones, links to the Windows volume mixer and sound settings.
 
 
 # Changed
-- Frame limit to the refresh rate of the monitor (HD-Patch) is *off* by default now, as some features are tied to the frame rate and slowed down that way, even if you monitor can not show more frames.
-- **Tooltips** updated to use the current values of UBO and UBO-Test.
+- S4's search functionality (settler menu) now selects more than just the original limit of 100 units.
+- No status icons for enemies anymore (only in replays or as spectator).
+- **New hotkey files** (new players) get the "Normal" preset. Existing files keep all their keys. The spells on the number keys (priests selected) are not part of a preset anymore: existing files keep them.
+- **UI panels** keep their size when the numbers grow. Weapons also show what is ordered at the weapon smith.
+- The helper that sends **Ubisoft Connect** back into the tray after the game is rebuilt: fewer false virus warnings.
