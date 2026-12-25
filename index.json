@@ -1,6 +1,6 @@
 {
-  "latestVersion": 19,
-  "seq": 22,
+  "latestVersion": 20,
+  "seq": 23,
   "objects": {
     "ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a",
@@ -1349,6 +1349,54 @@
     "9319d2cf1cb1d28f050b870d4889ee79f25c12c45a734b87ea26bab7c5d83ab0": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v19/9319d2cf1cb1d28f050b870d4889ee79f25c12c45a734b87ea26bab7c5d83ab0",
       "size": 6464512
+    },
+    "d77daa6a7c9d04341ad343284b54d8cfee5e6c436c47840b9df59a2be5405c65": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/d77daa6a7c9d04341ad343284b54d8cfee5e6c436c47840b9df59a2be5405c65",
+      "size": 1019904
+    },
+    "277cfc70f825d8775ef694e9dbe52eab034564bc8083e3861865bc9c58a77ad7": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/277cfc70f825d8775ef694e9dbe52eab034564bc8083e3861865bc9c58a77ad7",
+      "size": 3947568
+    },
+    "d1a0424606045b92a8122cfe99dd8a3b7efc1ba746ed5c3b74f2c1894d6f0fae": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/d1a0424606045b92a8122cfe99dd8a3b7efc1ba746ed5c3b74f2c1894d6f0fae",
+      "size": 12571548
+    },
+    "50fb5277f969955febbb2f9a0f6ebf0a9dc3145bb97da907000adc6a6b6b3801": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/50fb5277f969955febbb2f9a0f6ebf0a9dc3145bb97da907000adc6a6b6b3801",
+      "size": 36736
+    },
+    "aabc2b8b8eed2bc6b474d51827f3890e688d627c5a9c1866ad8dc875369f140e": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/aabc2b8b8eed2bc6b474d51827f3890e688d627c5a9c1866ad8dc875369f140e",
+      "size": 3094016
+    },
+    "cfaa36f39fce754129b54e20b10bc431f435738fec22365bc22431f68b6cb3f5": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/cfaa36f39fce754129b54e20b10bc431f435738fec22365bc22431f68b6cb3f5",
+      "size": 162816
+    },
+    "61660ac3efc67d366c52fbbf9647042c4abbe8ad8c0437f735f8b3ecf14fc561": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/61660ac3efc67d366c52fbbf9647042c4abbe8ad8c0437f735f8b3ecf14fc561",
+      "size": 278264
+    },
+    "d5aec62086b390c249157f58171e8ffb033791fbc23e696e78fbdf02c26cd293": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/d5aec62086b390c249157f58171e8ffb033791fbc23e696e78fbdf02c26cd293",
+      "size": 13312
+    },
+    "f8fb8e0ca8d7ff1047677eb7d7071c4f3f5940e2048711ab0c36498e7890fba5": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/f8fb8e0ca8d7ff1047677eb7d7071c4f3f5940e2048711ab0c36498e7890fba5",
+      "size": 38029
+    },
+    "f918694412e384fd69bab68fa835ba2981f523d25406a39ce132f27845df11df": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/f918694412e384fd69bab68fa835ba2981f523d25406a39ce132f27845df11df",
+      "size": 7712768
+    },
+    "a4fb62146ef021001d62d3a852bf9d1faa19b7109ce2508366215240c62f52e1": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/a4fb62146ef021001d62d3a852bf9d1faa19b7109ce2508366215240c62f52e1",
+      "size": 293376
+    },
+    "92d11edb7189da4173626d7601084a08ec09063ebb2665f99c947f63c5ebfe23": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v20/92d11edb7189da4173626d7601084a08ec09063ebb2665f99c947f63c5ebfe23",
+      "size": 63188621
     }
   },
   "contentVersions": {
@@ -1370,7 +1418,8 @@
     "ee1072e6315798bade9b70c329e48fe469bfb6090b6641e003f434f3592491d1": 16,
     "3ef9a833b2caacc4183cabafb6ca4c7cd1491112fefa80e24333ca8af6b0d1da": 17,
     "91944c59d7c85e8b573d03fefe21c4f7d552009822b64fb2ca50c09219abeb18": 18,
-    "d587e25cf486b0fb3fc472630c093cbe828688ef2afd09050407db95578158e3": 19
+    "d587e25cf486b0fb3fc472630c093cbe828688ef2afd09050407db95578158e3": 19,
+    "07bf5f3786daa3f02c6543e2a019af93686df595b3dc3501e8de182824487be1": 20
   },
   "releaseHistory": {
     "main": [
@@ -1459,9 +1508,19 @@
       {
         "version": 19,
         "at": "2026-12-18T21:29:23.987Z"
+      },
+      {
+        "version": 20,
+        "at": "2026-12-25T11:55:24.610Z"
       }
     ]
   },
-  "changelogSeq": 26,
-  "changelogHash": "3e924a43fa1779084ccc5648c64f4aad60c0264dfbfbc6d7822ba4e29093bda1"
+  "changelogSeq": 27,
+  "changelogHash": "4ba1c1680a649bb7c5ca819de4388a2e94b31aba261cd6e2828bea9ee6047074",
+  "packs": {
+    "e3974eafdd16635ad845d5a4bb8d927df9c362659fa19ac9727baa08e1c1b977": {
+      "sha256": "92d11edb7189da4173626d7601084a08ec09063ebb2665f99c947f63c5ebfe23",
+      "size": 63188621
+    }
+  }
 }
