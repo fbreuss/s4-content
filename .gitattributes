@@ -2,3 +2,4 @@
 bin/** -text
 # The same for the files of the language packs.
 languages/** -text
+editor/** -text

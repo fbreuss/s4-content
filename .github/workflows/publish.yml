@@ -99,3 +99,18 @@ jobs:
             git commit -m "languages: ${GITHUB_SHA::7}"
             git push origin gh-pages
           fi
+
+      # The map editor (editor/): versions of its own, below editor/ on gh-pages. Comes from "npm run release" there.
+      - name: Publish editor
+        if: github.event_name == 'push'
+        run: |
+          export COMMIT_MESSAGE="$(git -C "$SRC_DIR" log -1 --format=%B)"
+          node "$SRC_DIR/tools/publish-editor.mjs" publish
+          cd "$PAGES_DIR"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+          else
+            git commit -m "editor: ${GITHUB_SHA::7}"
+            git push origin gh-pages
+          fi
