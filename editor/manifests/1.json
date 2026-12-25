@@ -1,0 +1,1037 @@
+{
+ "kind": "s4-editor",
+ "format": 1,
+ "version": 1,
+ "name": "0.1.1",
+ "build": "2026-12-25T12:03:44.684Z",
+ "test": true,
+ "created": "2026-12-25T12:08:26.668Z",
+ "commit": "bb2b5649fb29910337da9c74505c7f966d411e05",
+ "message": "add editor",
+ "files": [
+  {
+   "path": "LICENSE.electron.txt",
+   "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+   "size": 1096,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d.gz",
+   "encoding": "gzip",
+   "packed": 666
+  },
+  {
+   "path": "LICENSES.chromium.html",
+   "sha256": "18dafa1588a758ede0cd0026f2878c8d613a88b99f05930816307b4ec340228e",
+   "size": 5705935,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/18dafa1588a758ede0cd0026f2878c8d613a88b99f05930816307b4ec340228e.gz",
+   "encoding": "gzip",
+   "packed": 688375
+  },
+  {
+   "path": "Settlers IV Map Editor.exe",
+   "sha256": "c88e768d28eab1132e5a72693cce776fd2c2c455b0e8a576edab647d5a012dc8",
+   "size": 250861056,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/c88e768d28eab1132e5a72693cce776fd2c2c455b0e8a576edab647d5a012dc8.gz",
+   "encoding": "gzip",
+   "packed": 111217341
+  },
+  {
+   "path": "chrome_100_percent.pak",
+   "sha256": "d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5",
+   "size": 568479,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5"
+  },
+  {
+   "path": "chrome_200_percent.pak",
+   "sha256": "0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f",
+   "size": 927818,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f"
+  },
+  {
+   "path": "d3dcompiler_47.dll",
+   "sha256": "f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56",
+   "size": 4753864,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56.gz",
+   "encoding": "gzip",
+   "packed": 2199136
+  },
+  {
+   "path": "dxcompiler.dll",
+   "sha256": "c1b8c03905d2921d91baf7ee84c44195b84b9fc09ee7d1391934dd19d34c1d5c",
+   "size": 25784320,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/c1b8c03905d2921d91baf7ee84c44195b84b9fc09ee7d1391934dd19d34c1d5c.gz",
+   "encoding": "gzip",
+   "packed": 10465951
+  },
+  {
+   "path": "electron_wer.dll",
+   "sha256": "0d3c5c17829ae216d0646c66baf236b21502a4b96525405f1bf23b042b660baa",
+   "size": 425472,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/0d3c5c17829ae216d0646c66baf236b21502a4b96525405f1bf23b042b660baa.gz",
+   "encoding": "gzip",
+   "packed": 198987
+  },
+  {
+   "path": "ffmpeg.dll",
+   "sha256": "cd214d64bfe65edeee5c6ea292779724f700ae278f21c6d327c117af87202385",
+   "size": 3097600,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/cd214d64bfe65edeee5c6ea292779724f700ae278f21c6d327c117af87202385.gz",
+   "encoding": "gzip",
+   "packed": 1290405
+  },
+  {
+   "path": "icudtl.dat",
+   "sha256": "e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2",
+   "size": 10824576,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2.gz",
+   "encoding": "gzip",
+   "packed": 4793249
+  },
+  {
+   "path": "locales/de.pak",
+   "sha256": "f2f8c9fdd2e4f964d639b9e1e981d0a2757cec382176f93b4fca451c4265cf93",
+   "size": 728061,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/f2f8c9fdd2e4f964d639b9e1e981d0a2757cec382176f93b4fca451c4265cf93.gz",
+   "encoding": "gzip",
+   "packed": 234388
+  },
+  {
+   "path": "locales/en-US.pak",
+   "sha256": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
+   "size": 592299,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7.gz",
+   "encoding": "gzip",
+   "packed": 206371
+  },
+  {
+   "path": "locales/pl.pak",
+   "sha256": "364ac77a3f7f3aed3f42016b12a4c140dc7e89b0ff197cddfa968269a414cb62",
+   "size": 751664,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/364ac77a3f7f3aed3f42016b12a4c140dc7e89b0ff197cddfa968269a414cb62.gz",
+   "encoding": "gzip",
+   "packed": 243818
+  },
+  {
+   "path": "resources.pak",
+   "sha256": "30e6e20c3d491aadf5500ccc42c95869c7fbe5ff8de790ce95ff7b8dcdbb2dab",
+   "size": 13372232,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/30e6e20c3d491aadf5500ccc42c95869c7fbe5ff8de790ce95ff7b8dcdbb2dab"
+  },
+  {
+   "path": "resources/app/build.json",
+   "sha256": "98811e413fdb61f32f906136eba72252d20bf43f49fa815238519f281a497b84",
+   "size": 66,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/98811e413fdb61f32f906136eba72252d20bf43f49fa815238519f281a497b84"
+  },
+  {
+   "path": "resources/app/out/main/applyUpdate.js",
+   "sha256": "46629d87549b8200d85f41d4728665db977421ad3310c1fe5860c383af0af8ac",
+   "size": 3963,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/46629d87549b8200d85f41d4728665db977421ad3310c1fe5860c383af0af8ac.gz",
+   "encoding": "gzip",
+   "packed": 1397
+  },
+  {
+   "path": "resources/app/out/main/chunks/source-BQBYJE4E.js",
+   "sha256": "b2c10dd71bcd8cf2c7d9ce53465d2f490a60702de4ab0738f84cc16f1b822159",
+   "size": 4109,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/b2c10dd71bcd8cf2c7d9ce53465d2f490a60702de4ab0738f84cc16f1b822159.gz",
+   "encoding": "gzip",
+   "packed": 1630
+  },
+  {
+   "path": "resources/app/out/main/index.js",
+   "sha256": "75e05078573e4f187937c3a2667aa9e1ec02447ebda13722673a56c12f8aa981",
+   "size": 37007,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/75e05078573e4f187937c3a2667aa9e1ec02447ebda13722673a56c12f8aa981.gz",
+   "encoding": "gzip",
+   "packed": 10460
+  },
+  {
+   "path": "resources/app/out/preload/index.cjs",
+   "sha256": "b1cdafa3819de6f43076638965192cfb181abf1bb8e2708680b15e466157e598",
+   "size": 3404,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/b1cdafa3819de6f43076638965192cfb181abf1bb8e2708680b15e466157e598.gz",
+   "encoding": "gzip",
+   "packed": 871
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ScriptWorkspace-BP4rz_Ag.css",
+   "sha256": "3d7dcba6b9221fce96a79a08431d88cf8e7fffca510b8d2dc2d0d264660a40cb",
+   "size": 255161,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3d7dcba6b9221fce96a79a08431d88cf8e7fffca510b8d2dc2d0d264660a40cb.gz",
+   "encoding": "gzip",
+   "packed": 38081
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ScriptWorkspace-IFYP6r5L.js",
+   "sha256": "37523cc39f6c3ccfffbbc2f74abde4f2920ab4980f0c9d7ff7a72873145c2724",
+   "size": 9231104,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/37523cc39f6c3ccfffbbc2f74abde4f2920ab4980f0c9d7ff7a72873145c2724.gz",
+   "encoding": "gzip",
+   "packed": 1669850
+  },
+  {
+   "path": "resources/app/out/renderer/assets/abap-D5KwWAsZ.js",
+   "sha256": "9a0702f7bbbfed5f5b7956f570bc75e16d14989c1c8e44129cf2aa853ab099b7",
+   "size": 22974,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/9a0702f7bbbfed5f5b7956f570bc75e16d14989c1c8e44129cf2aa853ab099b7.gz",
+   "encoding": "gzip",
+   "packed": 6070
+  },
+  {
+   "path": "resources/app/out/renderer/assets/apex-DVGUZ64i.js",
+   "sha256": "538edd0491653f45a9b6c117c0a0fc3440b6e14cfdd8d641ea1dcd8df1ec499d",
+   "size": 6390,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/538edd0491653f45a9b6c117c0a0fc3440b6e14cfdd8d641ea1dcd8df1ec499d.gz",
+   "encoding": "gzip",
+   "packed": 2207
+  },
+  {
+   "path": "resources/app/out/renderer/assets/azcli-BEAhqcuE.js",
+   "sha256": "ecd11f534e43af6c8e031893d7a334f90e9e974423eef3290f641f1b1549c265",
+   "size": 1304,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ecd11f534e43af6c8e031893d7a334f90e9e974423eef3290f641f1b1549c265.gz",
+   "encoding": "gzip",
+   "packed": 337
+  },
+  {
+   "path": "resources/app/out/renderer/assets/bat-Bqkp9Cfu.js",
+   "sha256": "3fd52043375275296bdb6c1fbe7c31ff6c92f7ec434ea5959c8ddaa04bc41692",
+   "size": 2655,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3fd52043375275296bdb6c1fbe7c31ff6c92f7ec434ea5959c8ddaa04bc41692.gz",
+   "encoding": "gzip",
+   "packed": 1036
+  },
+  {
+   "path": "resources/app/out/renderer/assets/bicep-DIlfshcM.js",
+   "sha256": "7f4fca038a435afc52ad3eccae734b9baba4530976b1e1b852948926f0dd19b8",
+   "size": 3442,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7f4fca038a435afc52ad3eccae734b9baba4530976b1e1b852948926f0dd19b8.gz",
+   "encoding": "gzip",
+   "packed": 1073
+  },
+  {
+   "path": "resources/app/out/renderer/assets/cameligo-CLaaYNMV.js",
+   "sha256": "96ba53248c85a88929f57e8d5226b8107a82632f466c42405bade1ab8b500f9e",
+   "size": 3511,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/96ba53248c85a88929f57e8d5226b8107a82632f466c42405bade1ab8b500f9e.gz",
+   "encoding": "gzip",
+   "packed": 1181
+  },
+  {
+   "path": "resources/app/out/renderer/assets/clojure-fcgFaMHx.js",
+   "sha256": "c99b6f24163380c1151f7624cb1d9eee131da9670c1d013ffd6c1fdbe3285f8e",
+   "size": 13944,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/c99b6f24163380c1151f7624cb1d9eee131da9670c1d013ffd6c1fdbe3285f8e.gz",
+   "encoding": "gzip",
+   "packed": 3933
+  },
+  {
+   "path": "resources/app/out/renderer/assets/codicon-MIjLT6Vj.ttf",
+   "sha256": "64027d2f24db48f81abe77f68c82e6aa70ee50e4827e1b6c3dd2b99170100a14",
+   "size": 154520,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/64027d2f24db48f81abe77f68c82e6aa70ee50e4827e1b6c3dd2b99170100a14.gz",
+   "encoding": "gzip",
+   "packed": 76112
+  },
+  {
+   "path": "resources/app/out/renderer/assets/coffee-CzJ5oEdj.js",
+   "sha256": "145992ac56cc603f11b7a7ae234b40a92e3655a753e74ae3867e4b24317758ee",
+   "size": 5512,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/145992ac56cc603f11b7a7ae234b40a92e3655a753e74ae3867e4b24317758ee.gz",
+   "encoding": "gzip",
+   "packed": 1549
+  },
+  {
+   "path": "resources/app/out/renderer/assets/cpp-CcN6f0ik.js",
+   "sha256": "73f96424fd9137735331550679f215d9e0bed8e38ff738b27a07773c6929739a",
+   "size": 8216,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/73f96424fd9137735331550679f215d9e0bed8e38ff738b27a07773c6929739a.gz",
+   "encoding": "gzip",
+   "packed": 2540
+  },
+  {
+   "path": "resources/app/out/renderer/assets/csharp-BJeIuvde.js",
+   "sha256": "eecfd273316271b620c04842d7b0e503642eb6cac7fc88fe5bd23fff9d6da0d6",
+   "size": 6980,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/eecfd273316271b620c04842d7b0e503642eb6cac7fc88fe5bd23fff9d6da0d6.gz",
+   "encoding": "gzip",
+   "packed": 2012
+  },
+  {
+   "path": "resources/app/out/renderer/assets/csp-D_3BK2Wp.js",
+   "sha256": "d72daddd22b9876b7f43e454adc0c862aa355a2b6621cb67ae9004b799a6b222",
+   "size": 1704,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d72daddd22b9876b7f43e454adc0c862aa355a2b6621cb67ae9004b799a6b222.gz",
+   "encoding": "gzip",
+   "packed": 567
+  },
+  {
+   "path": "resources/app/out/renderer/assets/css-i3rI3_64.js",
+   "sha256": "b6c08b9befa78e247161c65df931715c7ce576dd52b0d45e2e565caadfea7ca4",
+   "size": 6103,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/b6c08b9befa78e247161c65df931715c7ce576dd52b0d45e2e565caadfea7ca4.gz",
+   "encoding": "gzip",
+   "packed": 1600
+  },
+  {
+   "path": "resources/app/out/renderer/assets/css.worker-BcN0bb-H.js",
+   "sha256": "a95a1fc298676243ba5b4033cb233ef168f9044a3802945818edf3cb2981e098",
+   "size": 1890766,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a95a1fc298676243ba5b4033cb233ef168f9044a3802945818edf3cb2981e098.gz",
+   "encoding": "gzip",
+   "packed": 314043
+  },
+  {
+   "path": "resources/app/out/renderer/assets/cssMode-Cx15xaRd.js",
+   "sha256": "628284afc55df96bd4089953cdf9da90dc3033a52dad9646da9f7206bdf4c700",
+   "size": 6226,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/628284afc55df96bd4089953cdf9da90dc3033a52dad9646da9f7206bdf4c700.gz",
+   "encoding": "gzip",
+   "packed": 1554
+  },
+  {
+   "path": "resources/app/out/renderer/assets/cypher-D0--_GAN.js",
+   "sha256": "2feea4008eb35be27559e52b375e64a9dcd04ffdd05f6d5d1017f29b0b7e60da",
+   "size": 5154,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/2feea4008eb35be27559e52b375e64a9dcd04ffdd05f6d5d1017f29b0b7e60da.gz",
+   "encoding": "gzip",
+   "packed": 1635
+  },
+  {
+   "path": "resources/app/out/renderer/assets/dart-vLMHv35g.js",
+   "sha256": "a3177ce042f793f7d643cf20b88955f3d469751beb93a3ab817d6074a7633028",
+   "size": 6483,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a3177ce042f793f7d643cf20b88955f3d469751beb93a3ab817d6074a7633028.gz",
+   "encoding": "gzip",
+   "packed": 2000
+  },
+  {
+   "path": "resources/app/out/renderer/assets/dockerfile--oxj0cAH.js",
+   "sha256": "31ed5c0216d0e570f8121af0ad2f80cd214c2ca7f0e75f3f8703b3821d4ad032",
+   "size": 3019,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/31ed5c0216d0e570f8121af0ad2f80cd214c2ca7f0e75f3f8703b3821d4ad032.gz",
+   "encoding": "gzip",
+   "packed": 816
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ecl-CeuUgzaZ.js",
+   "sha256": "139043ade61e1f81decf8df23d5e9c6980d9eb6f18ffa46d44aecb5bc9d9eaac",
+   "size": 7940,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/139043ade61e1f81decf8df23d5e9c6980d9eb6f18ffa46d44aecb5bc9d9eaac.gz",
+   "encoding": "gzip",
+   "packed": 2465
+  },
+  {
+   "path": "resources/app/out/renderer/assets/editor.worker-Yki47ow3.js",
+   "sha256": "3b23e8280b8bab21a013f2253a67d23f1eeb19634aa218498b5cfb64432e7dd5",
+   "size": 645533,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3b23e8280b8bab21a013f2253a67d23f1eeb19634aa218498b5cfb64432e7dd5.gz",
+   "encoding": "gzip",
+   "packed": 130497
+  },
+  {
+   "path": "resources/app/out/renderer/assets/elixir-CnhEsUbc.js",
+   "sha256": "998d23ec925b5213fea7485f7ed94da4569abea32398f230c1522e8441af8476",
+   "size": 19176,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/998d23ec925b5213fea7485f7ed94da4569abea32398f230c1522e8441af8476.gz",
+   "encoding": "gzip",
+   "packed": 4768
+  },
+  {
+   "path": "resources/app/out/renderer/assets/flow9-ZSTChSMd.js",
+   "sha256": "ed9bd8aa49f1c6d1942d7a6690735b3d0de7d2f9800dd51068c0085329aca398",
+   "size": 2760,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ed9bd8aa49f1c6d1942d7a6690735b3d0de7d2f9800dd51068c0085329aca398.gz",
+   "encoding": "gzip",
+   "packed": 974
+  },
+  {
+   "path": "resources/app/out/renderer/assets/freemarker2-CM3Dh0xy.js",
+   "sha256": "7cbdeef48ebc2afdd0e507ce09adfa1b54b8526ce2142f2a5d9c6fd03ae75a5b",
+   "size": 42136,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7cbdeef48ebc2afdd0e507ce09adfa1b54b8526ce2142f2a5d9c6fd03ae75a5b.gz",
+   "encoding": "gzip",
+   "packed": 8892
+  },
+  {
+   "path": "resources/app/out/renderer/assets/fsharp-D2uoxuLH.js",
+   "sha256": "53eef949608b983c4c249295ed84d9901a93ab44cc9e6a35caea84eac980f4ec",
+   "size": 4511,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/53eef949608b983c4c249295ed84d9901a93ab44cc9e6a35caea84eac980f4ec.gz",
+   "encoding": "gzip",
+   "packed": 1550
+  },
+  {
+   "path": "resources/app/out/renderer/assets/go-brnMpFrj.js",
+   "sha256": "51ec81e3fe4ed722ea25bfa1785dda19bdf69b0b2e642d270a91ccec410cf40f",
+   "size": 4492,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/51ec81e3fe4ed722ea25bfa1785dda19bdf69b0b2e642d270a91ccec410cf40f.gz",
+   "encoding": "gzip",
+   "packed": 1489
+  },
+  {
+   "path": "resources/app/out/renderer/assets/graphql-BeiGgjIU.js",
+   "sha256": "ab9be553cf7ad12822291b133cfe92bb1e1506a42808bcb71b9ca565c0c787bb",
+   "size": 3769,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ab9be553cf7ad12822291b133cfe92bb1e1506a42808bcb71b9ca565c0c787bb.gz",
+   "encoding": "gzip",
+   "packed": 1419
+  },
+  {
+   "path": "resources/app/out/renderer/assets/handlebars-bq_ptKK9.js",
+   "sha256": "3d4383deed083371b9266831329ede204acabb3417a83219d0d871d76b0788c1",
+   "size": 10378,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3d4383deed083371b9266831329ede204acabb3417a83219d0d871d76b0788c1.gz",
+   "encoding": "gzip",
+   "packed": 1786
+  },
+  {
+   "path": "resources/app/out/renderer/assets/hcl-CrX1Es2W.js",
+   "sha256": "83328b85960a88e4c66c330578ab59b0e0fb1a016967ff6ccb9868af181b82f6",
+   "size": 5206,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/83328b85960a88e4c66c330578ab59b0e0fb1a016967ff6ccb9868af181b82f6.gz",
+   "encoding": "gzip",
+   "packed": 1771
+  },
+  {
+   "path": "resources/app/out/renderer/assets/html-H2BJSeMD.js",
+   "sha256": "eb1ca37d3cb12db3e7cc40d89d483b2315ab0fb581ff2925e8475c2084d7919f",
+   "size": 7596,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/eb1ca37d3cb12db3e7cc40d89d483b2315ab0fb581ff2925e8475c2084d7919f.gz",
+   "encoding": "gzip",
+   "packed": 1516
+  },
+  {
+   "path": "resources/app/out/renderer/assets/html.worker-DTWKFJLn.js",
+   "sha256": "bbf8d55061e4cd62301e7b45cae3627b44c98ce6846b66a50430f7f4e08bdc6d",
+   "size": 1313801,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/bbf8d55061e4cd62301e7b45cae3627b44c98ce6846b66a50430f7f4e08bdc6d.gz",
+   "encoding": "gzip",
+   "packed": 254134
+  },
+  {
+   "path": "resources/app/out/renderer/assets/htmlMode-Bcrqdy0c.js",
+   "sha256": "9edc87f8565d1818a078c5059096989ead723f0acde6449e8992ca8d234e7dfb",
+   "size": 6968,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/9edc87f8565d1818a078c5059096989ead723f0acde6449e8992ca8d234e7dfb.gz",
+   "encoding": "gzip",
+   "packed": 1666
+  },
+  {
+   "path": "resources/app/out/renderer/assets/index-B2IHajU9.js",
+   "sha256": "abfb10702f26e49030f623e7bfbe549192adb9c977f47b3be3d03ee16b5d92b5",
+   "size": 2974711,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/abfb10702f26e49030f623e7bfbe549192adb9c977f47b3be3d03ee16b5d92b5.gz",
+   "encoding": "gzip",
+   "packed": 731274
+  },
+  {
+   "path": "resources/app/out/renderer/assets/index-CrdOLqzx.css",
+   "sha256": "e9a707255c636ff21223221b7841466c6db7d8db7873a57cd65463e072e45b7d",
+   "size": 123929,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/e9a707255c636ff21223221b7841466c6db7d8db7873a57cd65463e072e45b7d.gz",
+   "encoding": "gzip",
+   "packed": 22453
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ini-0Fr7RrWL.js",
+   "sha256": "8488bd2a81e411c31ffaee8188f3e31b9662ee51848d4794c2ed0adb33627733",
+   "size": 1668,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/8488bd2a81e411c31ffaee8188f3e31b9662ee51848d4794c2ed0adb33627733.gz",
+   "encoding": "gzip",
+   "packed": 664
+  },
+  {
+   "path": "resources/app/out/renderer/assets/java-Dt3iMn2o.js",
+   "sha256": "b57d1d340b5587b2cf2c680b95290c00ccced50795d2a3a481d67ebbac1613b1",
+   "size": 5159,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/b57d1d340b5587b2cf2c680b95290c00ccced50795d2a3a481d67ebbac1613b1.gz",
+   "encoding": "gzip",
+   "packed": 1772
+  },
+  {
+   "path": "resources/app/out/renderer/assets/javascript-DEsA6nuA.js",
+   "sha256": "db9320fd9fc126a78ea993a15ba2ce639284ccafda0196ab6f62fc1dae3981d2",
+   "size": 1344,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/db9320fd9fc126a78ea993a15ba2ce639284ccafda0196ab6f62fc1dae3981d2.gz",
+   "encoding": "gzip",
+   "packed": 547
+  },
+  {
+   "path": "resources/app/out/renderer/assets/json.worker-CgeQ18r9.js",
+   "sha256": "234921d3fbd91339c9083bae54845027281a39eaf15049d976a48bda623f6a1c",
+   "size": 929054,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/234921d3fbd91339c9083bae54845027281a39eaf15049d976a48bda623f6a1c.gz",
+   "encoding": "gzip",
+   "packed": 182932
+  },
+  {
+   "path": "resources/app/out/renderer/assets/jsonMode-BcTNnKC6.js",
+   "sha256": "42fc4ef5b8bd62670cebf9b44f75a8ba4272a443be8469cfb3e6fed8c0b22308",
+   "size": 29198,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/42fc4ef5b8bd62670cebf9b44f75a8ba4272a443be8469cfb3e6fed8c0b22308.gz",
+   "encoding": "gzip",
+   "packed": 6335
+  },
+  {
+   "path": "resources/app/out/renderer/assets/julia-Cm3ItYL_.js",
+   "sha256": "a22d72944935fd6039a40dcea5a818fcd70d016c7e35e321c3cf31d0d9543174",
+   "size": 10543,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a22d72944935fd6039a40dcea5a818fcd70d016c7e35e321c3cf31d0d9543174.gz",
+   "encoding": "gzip",
+   "packed": 2957
+  },
+  {
+   "path": "resources/app/out/renderer/assets/kotlin-Ddo1SjA5.js",
+   "sha256": "a440f155088f75ffcf627b6aef7d962b941960e0df80913e5746365a2fb1a1fe",
+   "size": 5197,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a440f155088f75ffcf627b6aef7d962b941960e0df80913e5746365a2fb1a1fe.gz",
+   "encoding": "gzip",
+   "packed": 1757
+  },
+  {
+   "path": "resources/app/out/renderer/assets/less-B7Qaxw-O.js",
+   "sha256": "1766c3efc5a1471c644a68c3cc890f122cfd4aeb32b794b6ff60801d44cb0ed9",
+   "size": 5001,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/1766c3efc5a1471c644a68c3cc890f122cfd4aeb32b794b6ff60801d44cb0ed9.gz",
+   "encoding": "gzip",
+   "packed": 1488
+  },
+  {
+   "path": "resources/app/out/renderer/assets/lexon-C1U0m2n9.js",
+   "sha256": "3a9a538868ecc7c698bcefced31ce8593d20d0170cab196bd68d9060a018be08",
+   "size": 3810,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3a9a538868ecc7c698bcefced31ce8593d20d0170cab196bd68d9060a018be08.gz",
+   "encoding": "gzip",
+   "packed": 1199
+  },
+  {
+   "path": "resources/app/out/renderer/assets/liquid-pYSd5Pkv.js",
+   "sha256": "0cdae08f21fbcbbfe0d4e35a6efc80fa32ff13cab88a1ecd6827468fe3a91872",
+   "size": 5119,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/0cdae08f21fbcbbfe0d4e35a6efc80fa32ff13cab88a1ecd6827468fe3a91872.gz",
+   "encoding": "gzip",
+   "packed": 1639
+  },
+  {
+   "path": "resources/app/out/renderer/assets/logo-256-DcqoT6jo.png",
+   "sha256": "aaac28cade017dbcb94ac08ce02ee02163b32fd8f9ab9f7e956d9d7fa3cee683",
+   "size": 53438,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/aaac28cade017dbcb94ac08ce02ee02163b32fd8f9ab9f7e956d9d7fa3cee683"
+  },
+  {
+   "path": "resources/app/out/renderer/assets/logo-64-D4Tbg3jV.png",
+   "sha256": "017a36b6cebd29b8614052ee5fdcc55810254941cabc033cfd5bebd8fe89c9bb",
+   "size": 7369,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/017a36b6cebd29b8614052ee5fdcc55810254941cabc033cfd5bebd8fe89c9bb"
+  },
+  {
+   "path": "resources/app/out/renderer/assets/lspLanguageFeatures-D3cILf4o.js",
+   "sha256": "b7629c76b16114a49fa4d140599b4eedb95e4f59ce5fe73bbc22e449d15c2e13",
+   "size": 61701,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/b7629c76b16114a49fa4d140599b4eedb95e4f59ce5fe73bbc22e449d15c2e13.gz",
+   "encoding": "gzip",
+   "packed": 10936
+  },
+  {
+   "path": "resources/app/out/renderer/assets/lua-hNsuGJkO.js",
+   "sha256": "220b07c43bd9c0f89af29ec10523a128cfcb03ebaf48b68c06ad8e4402624fe4",
+   "size": 3431,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/220b07c43bd9c0f89af29ec10523a128cfcb03ebaf48b68c06ad8e4402624fe4.gz",
+   "encoding": "gzip",
+   "packed": 1118
+  },
+  {
+   "path": "resources/app/out/renderer/assets/luaDebug.worker-BFnsiK-n.js",
+   "sha256": "1944fdb977eabc2de0c03bfb8309a4acca573ddb3784c144ffb14c1ea55700d6",
+   "size": 1067552,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/1944fdb977eabc2de0c03bfb8309a4acca573ddb3784c144ffb14c1ea55700d6.gz",
+   "encoding": "gzip",
+   "packed": 140387
+  },
+  {
+   "path": "resources/app/out/renderer/assets/luaRun.worker-6HC3FCMh.js",
+   "sha256": "e68c558dbc0c715fd26bbf6a1f6d740f2f2d1832e9feaffd6a41f52766b1472d",
+   "size": 1056580,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/e68c558dbc0c715fd26bbf6a1f6d740f2f2d1832e9feaffd6a41f52766b1472d.gz",
+   "encoding": "gzip",
+   "packed": 137409
+  },
+  {
+   "path": "resources/app/out/renderer/assets/m3-6ko6q9-_.js",
+   "sha256": "89425a42eafffc4cc12f607d8a44de0d8277e1bb8b1963ee455cc267cb001abe",
+   "size": 4152,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/89425a42eafffc4cc12f607d8a44de0d8277e1bb8b1963ee455cc267cb001abe.gz",
+   "encoding": "gzip",
+   "packed": 1444
+  },
+  {
+   "path": "resources/app/out/renderer/assets/markdown-B0YTnTxW.js",
+   "sha256": "37bcba78f0ca8fd6e723379d9956777e2a31756b3d0339d67322d7e5f8fcaf07",
+   "size": 6649,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/37bcba78f0ca8fd6e723379d9956777e2a31756b3d0339d67322d7e5f8fcaf07.gz",
+   "encoding": "gzip",
+   "packed": 2047
+  },
+  {
+   "path": "resources/app/out/renderer/assets/mdx-BWzWAvFi.js",
+   "sha256": "a972576f71343d462655792aa9c34393037e65be7afd948b122e09281a46e6e6",
+   "size": 5800,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a972576f71343d462655792aa9c34393037e65be7afd948b122e09281a46e6e6.gz",
+   "encoding": "gzip",
+   "packed": 1385
+  },
+  {
+   "path": "resources/app/out/renderer/assets/mips-CJm71dS3.js",
+   "sha256": "223ceb0f1c8ff92e8b65e82ebf798bdf9fb56b9b03a08857541315ee27ad40d2",
+   "size": 4137,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/223ceb0f1c8ff92e8b65e82ebf798bdf9fb56b9b03a08857541315ee27ad40d2.gz",
+   "encoding": "gzip",
+   "packed": 1301
+  },
+  {
+   "path": "resources/app/out/renderer/assets/msdax-BBeIktCY.js",
+   "sha256": "117cbfff7cf0cb9719437332daec4e89844c4b91009f6d486db01efee61b9499",
+   "size": 6947,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/117cbfff7cf0cb9719437332daec4e89844c4b91009f6d486db01efee61b9499.gz",
+   "encoding": "gzip",
+   "packed": 2072
+  },
+  {
+   "path": "resources/app/out/renderer/assets/mysql-BWiizXSn.js",
+   "sha256": "7894618f34bb6acf2d537751d4bbebb7f3cdee442c1f8c06e43c7a1c6ed9f5cc",
+   "size": 16156,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7894618f34bb6acf2d537751d4bbebb7f3cdee442c1f8c06e43c7a1c6ed9f5cc.gz",
+   "encoding": "gzip",
+   "packed": 4437
+  },
+  {
+   "path": "resources/app/out/renderer/assets/objective-c-B1L1C5EC.js",
+   "sha256": "821604add0e4a82faf7b7e909d06258756e60335f6e4e618f6ca140892b0e222",
+   "size": 3481,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/821604add0e4a82faf7b7e909d06258756e60335f6e4e618f6ca140892b0e222.gz",
+   "encoding": "gzip",
+   "packed": 1156
+  },
+  {
+   "path": "resources/app/out/renderer/assets/pascal-DMQyD4Xk.js",
+   "sha256": "07f83a1a8671962befa33c312461a4bc31e16fed80b1c5f262a922c3eadea312",
+   "size": 4712,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/07f83a1a8671962befa33c312461a4bc31e16fed80b1c5f262a922c3eadea312.gz",
+   "encoding": "gzip",
+   "packed": 1656
+  },
+  {
+   "path": "resources/app/out/renderer/assets/pascaligo-VA_LQ1oU.js",
+   "sha256": "5bee66fe65331c0608b764c8f2715b08272ae9669d603713cf27c40707edc8b9",
+   "size": 3249,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/5bee66fe65331c0608b764c8f2715b08272ae9669d603713cf27c40707edc8b9.gz",
+   "encoding": "gzip",
+   "packed": 1125
+  },
+  {
+   "path": "resources/app/out/renderer/assets/perl-DC0Z0tlO.js",
+   "sha256": "7cb374e77ba8ddc64f5c46d669f94b86f94abcd511b6f4db8feeb7805cf8d8ad",
+   "size": 12818,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7cb374e77ba8ddc64f5c46d669f94b86f94abcd511b6f4db8feeb7805cf8d8ad.gz",
+   "encoding": "gzip",
+   "packed": 3631
+  },
+  {
+   "path": "resources/app/out/renderer/assets/pgsql-DaSGFTLp.js",
+   "sha256": "ea7c358b1ec73d96467c6d5115597f0e9783ed32bbf17ef4d698a8d4d890fff9",
+   "size": 18246,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ea7c358b1ec73d96467c6d5115597f0e9783ed32bbf17ef4d698a8d4d890fff9.gz",
+   "encoding": "gzip",
+   "packed": 4852
+  },
+  {
+   "path": "resources/app/out/renderer/assets/php-Bkx1qpkQ.js",
+   "sha256": "a4121441f69b5d73a2eb0cb2ff16db2dd4524f4b4ca6fb1dc07c923a9d52045a",
+   "size": 12482,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a4121441f69b5d73a2eb0cb2ff16db2dd4524f4b4ca6fb1dc07c923a9d52045a.gz",
+   "encoding": "gzip",
+   "packed": 2448
+  },
+  {
+   "path": "resources/app/out/renderer/assets/pla-DEV89yYj.js",
+   "sha256": "d58a468512e8db8e229654aa18ead7b0c7ab6e1992ee9c3460f87dad7a1bdbbb",
+   "size": 2874,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d58a468512e8db8e229654aa18ead7b0c7ab6e1992ee9c3460f87dad7a1bdbbb.gz",
+   "encoding": "gzip",
+   "packed": 779
+  },
+  {
+   "path": "resources/app/out/renderer/assets/postiats-CVVurEnu.js",
+   "sha256": "ce448383d3eca5ad965f363428ec1e886df16d30601be3a40b6f598247fd9fc0",
+   "size": 19303,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ce448383d3eca5ad965f363428ec1e886df16d30601be3a40b6f598247fd9fc0.gz",
+   "encoding": "gzip",
+   "packed": 5029
+  },
+  {
+   "path": "resources/app/out/renderer/assets/powerquery-BQ_t1ZiQ.js",
+   "sha256": "c8345f3efce17fbe95b3d858fc7a7b4dd7b8a752039ef36ded1326ff88ba2483",
+   "size": 21645,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/c8345f3efce17fbe95b3d858fc7a7b4dd7b8a752039ef36ded1326ff88ba2483.gz",
+   "encoding": "gzip",
+   "packed": 5085
+  },
+  {
+   "path": "resources/app/out/renderer/assets/powershell-BXiKvz7Z.js",
+   "sha256": "7b17e4299214b17cbece7ffca271239a90226674f1404c59864c5969099a3620",
+   "size": 5388,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7b17e4299214b17cbece7ffca271239a90226674f1404c59864c5969099a3620.gz",
+   "encoding": "gzip",
+   "packed": 1639
+  },
+  {
+   "path": "resources/app/out/renderer/assets/protobuf-CndvAUGu.js",
+   "sha256": "4112401558cb1f367fbe6a7deb57ce33ac480eba77294e17a686bd8dd9e4145c",
+   "size": 12681,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/4112401558cb1f367fbe6a7deb57ce33ac480eba77294e17a686bd8dd9e4145c.gz",
+   "encoding": "gzip",
+   "packed": 2287
+  },
+  {
+   "path": "resources/app/out/renderer/assets/pug-BxCXwerb.js",
+   "sha256": "771237a4b27cb262eac010b528a58b3fa0bafc4c302a34274ab55404dc29c721",
+   "size": 8263,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/771237a4b27cb262eac010b528a58b3fa0bafc4c302a34274ab55404dc29c721.gz",
+   "encoding": "gzip",
+   "packed": 1968
+  },
+  {
+   "path": "resources/app/out/renderer/assets/python-BJSY2yiv.js",
+   "sha256": "f3951e8e19f947b05642059a598b90a10bfec3a403385da7edc4c1e2a6f77e4b",
+   "size": 6474,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/f3951e8e19f947b05642059a598b90a10bfec3a403385da7edc4c1e2a6f77e4b.gz",
+   "encoding": "gzip",
+   "packed": 2003
+  },
+  {
+   "path": "resources/app/out/renderer/assets/qsharp-BWK6YLKm.js",
+   "sha256": "f4c2d0c49068ec849a632ab9e623f90faa352978561c9df98692de6dbfef3873",
+   "size": 5142,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/f4c2d0c49068ec849a632ab9e623f90faa352978561c9df98692de6dbfef3873.gz",
+   "encoding": "gzip",
+   "packed": 1668
+  },
+  {
+   "path": "resources/app/out/renderer/assets/r-CtqYUQ6l.js",
+   "sha256": "40a071c68ac506b7dc02730d1ba1729045dc49c35b97a03000c7ebc9a1bc445a",
+   "size": 4801,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/40a071c68ac506b7dc02730d1ba1729045dc49c35b97a03000c7ebc9a1bc445a.gz",
+   "encoding": "gzip",
+   "packed": 1430
+  },
+  {
+   "path": "resources/app/out/renderer/assets/razor-0cm6RGnb.js",
+   "sha256": "7448d727283aea6e0f10dbcf6cbfd7286fee2db331e7574e2bd87e1be8691631",
+   "size": 13306,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7448d727283aea6e0f10dbcf6cbfd7286fee2db331e7574e2bd87e1be8691631.gz",
+   "encoding": "gzip",
+   "packed": 2578
+  },
+  {
+   "path": "resources/app/out/renderer/assets/redis-O7gSt3oh.js",
+   "sha256": "42397eb4e0f5dfc0a962388c3f45b78eed9f6e67fd2285d409dbe2402037ec95",
+   "size": 5250,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/42397eb4e0f5dfc0a962388c3f45b78eed9f6e67fd2285d409dbe2402037ec95.gz",
+   "encoding": "gzip",
+   "packed": 1562
+  },
+  {
+   "path": "resources/app/out/renderer/assets/redshift-CvYMMYZY.js",
+   "sha256": "4e6847e48c0e499c0d2dcd4e6bcc97cd16dc04d2de82b16821e186888b12a5d6",
+   "size": 16327,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/4e6847e48c0e499c0d2dcd4e6bcc97cd16dc04d2de82b16821e186888b12a5d6.gz",
+   "encoding": "gzip",
+   "packed": 4662
+  },
+  {
+   "path": "resources/app/out/renderer/assets/restructuredtext-B-KQCVu_.js",
+   "sha256": "22840fbdf575d8fc1072580de88ed5ab7a0c50aacc599380b80bc7863f7fa1a3",
+   "size": 5326,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/22840fbdf575d8fc1072580de88ed5ab7a0c50aacc599380b80bc7863f7fa1a3.gz",
+   "encoding": "gzip",
+   "packed": 1609
+  },
+  {
+   "path": "resources/app/out/renderer/assets/rmg.worker-T-Q7FJdr.js",
+   "sha256": "2a4c11c9d79825673191bce39d0224978856fdddda9ec31a093156b060252c9b",
+   "size": 109108,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/2a4c11c9d79825673191bce39d0224978856fdddda9ec31a093156b060252c9b.gz",
+   "encoding": "gzip",
+   "packed": 31494
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ruby-DCd4DmAr.js",
+   "sha256": "8e86381844accf9bdadd1437494022f149c809480f39d4f73b27c4a285be6e92",
+   "size": 15314,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/8e86381844accf9bdadd1437494022f149c809480f39d4f73b27c4a285be6e92.gz",
+   "encoding": "gzip",
+   "packed": 3975
+  },
+  {
+   "path": "resources/app/out/renderer/assets/rust-B1c0VCeq.js",
+   "sha256": "74ddf1037db1c7da8aadda3450880055bf713b901113e238212593a72fe1328f",
+   "size": 6272,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/74ddf1037db1c7da8aadda3450880055bf713b901113e238212593a72fe1328f.gz",
+   "encoding": "gzip",
+   "packed": 2024
+  },
+  {
+   "path": "resources/app/out/renderer/assets/sb-Chfc_wZF.js",
+   "sha256": "286ab4fdda66c6be304030289d4741cab495bde64d0b7d5fc3896a3c2562356b",
+   "size": 2812,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/286ab4fdda66c6be304030289d4741cab495bde64d0b7d5fc3896a3c2562356b.gz",
+   "encoding": "gzip",
+   "packed": 1026
+  },
+  {
+   "path": "resources/app/out/renderer/assets/scala-DbVzH-3O.js",
+   "sha256": "3ac928a84b2125e5502c2d0c26b4c9198cc1dfa7114373df41c33130c7a682e2",
+   "size": 10700,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3ac928a84b2125e5502c2d0c26b4c9198cc1dfa7114373df41c33130c7a682e2.gz",
+   "encoding": "gzip",
+   "packed": 2537
+  },
+  {
+   "path": "resources/app/out/renderer/assets/scheme-D7PxodDG.js",
+   "sha256": "4c8e17df03b509320e0669175ed1da25273d29317234d5bc6e619f050f4d6186",
+   "size": 2355,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/4c8e17df03b509320e0669175ed1da25273d29317234d5bc6e619f050f4d6186.gz",
+   "encoding": "gzip",
+   "packed": 863
+  },
+  {
+   "path": "resources/app/out/renderer/assets/scss-B42qMyAu.js",
+   "sha256": "0cf4c39e29be8c17c2e40ec266866a72828b184a4d9b996982293bc674723431",
+   "size": 9068,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/0cf4c39e29be8c17c2e40ec266866a72828b184a4d9b996982293bc674723431.gz",
+   "encoding": "gzip",
+   "packed": 2104
+  },
+  {
+   "path": "resources/app/out/renderer/assets/shell-vZEubQ82.js",
+   "sha256": "3e8e7f1afc74bab95f19ff67aefe10051cac9fa91354258b8e2db31e9d2c4dd5",
+   "size": 4482,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3e8e7f1afc74bab95f19ff67aefe10051cac9fa91354258b8e2db31e9d2c4dd5.gz",
+   "encoding": "gzip",
+   "packed": 1343
+  },
+  {
+   "path": "resources/app/out/renderer/assets/solidity-yHOxYChb.js",
+   "sha256": "ffc5cb7adb15fc311b95a105aeec9e0ca9f651bb5a8caa219eb522c409f4d70a",
+   "size": 26025,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/ffc5cb7adb15fc311b95a105aeec9e0ca9f651bb5a8caa219eb522c409f4d70a.gz",
+   "encoding": "gzip",
+   "packed": 5006
+  },
+  {
+   "path": "resources/app/out/renderer/assets/sophia-D7pU0Y1d.js",
+   "sha256": "e6ee0236a442d21372c9e6aa0888d4cc95c751b8f4d115859fe13fed3fb4cbca",
+   "size": 4271,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/e6ee0236a442d21372c9e6aa0888d4cc95c751b8f4d115859fe13fed3fb4cbca.gz",
+   "encoding": "gzip",
+   "packed": 1483
+  },
+  {
+   "path": "resources/app/out/renderer/assets/sparql-DxuVdnRl.js",
+   "sha256": "9a7213c547f075773e06454de65740a1401ba7883f04268532c6059fb9920ef2",
+   "size": 3935,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/9a7213c547f075773e06454de65740a1401ba7883f04268532c6059fb9920ef2.gz",
+   "encoding": "gzip",
+   "packed": 1339
+  },
+  {
+   "path": "resources/app/out/renderer/assets/sql-BAGepFCR.js",
+   "sha256": "3d8142b5345fb48e8a4bcc26887d334261f6671dc9af96670ccba5268c6acd45",
+   "size": 15558,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/3d8142b5345fb48e8a4bcc26887d334261f6671dc9af96670ccba5268c6acd45.gz",
+   "encoding": "gzip",
+   "packed": 4522
+  },
+  {
+   "path": "resources/app/out/renderer/assets/st-C-b0Dh53.js",
+   "sha256": "d0f547cf3a6edf880013ddfe4362e66582b65bcfec253b532fc079ebbe6c64d8",
+   "size": 10148,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d0f547cf3a6edf880013ddfe4362e66582b65bcfec253b532fc079ebbe6c64d8.gz",
+   "encoding": "gzip",
+   "packed": 2483
+  },
+  {
+   "path": "resources/app/out/renderer/assets/swift-BmOZGynf.js",
+   "sha256": "7eed587235bc644df380544cc2e6f0ab007a2494688a84283a0b8ec9e5dcd309",
+   "size": 7177,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7eed587235bc644df380544cc2e6f0ab007a2494688a84283a0b8ec9e5dcd309.gz",
+   "encoding": "gzip",
+   "packed": 2310
+  },
+  {
+   "path": "resources/app/out/renderer/assets/systemverilog-BOC0OOdC.js",
+   "sha256": "d71d7dd152324c2c571796d01b7ead2155ab0cc277137e255defa86e57e49921",
+   "size": 11628,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d71d7dd152324c2c571796d01b7ead2155ab0cc277137e255defa86e57e49921.gz",
+   "encoding": "gzip",
+   "packed": 3191
+  },
+  {
+   "path": "resources/app/out/renderer/assets/tcl-Bb4GCwBr.js",
+   "sha256": "dd61ba6dade27e7b7e72dfd6b74b7c2b22acde0d3922c62d68fed6c9024b9ba0",
+   "size": 5048,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/dd61ba6dade27e7b7e72dfd6b74b7c2b22acde0d3922c62d68fed6c9024b9ba0.gz",
+   "encoding": "gzip",
+   "packed": 1476
+  },
+  {
+   "path": "resources/app/out/renderer/assets/ts.worker-DBRAzDxc.js",
+   "sha256": "6e626bc18655d274df10fac62e856b9211e4451ff96049a1bf3f195145d309fe",
+   "size": 12948829,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/6e626bc18655d274df10fac62e856b9211e4451ff96049a1bf3f195145d309fe.gz",
+   "encoding": "gzip",
+   "packed": 2140333
+  },
+  {
+   "path": "resources/app/out/renderer/assets/tsMode-DDKvwDYN.js",
+   "sha256": "1641374076a261dc6570d9d6638b29460987827d7e2210dfbc26547e77515b65",
+   "size": 40399,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/1641374076a261dc6570d9d6638b29460987827d7e2210dfbc26547e77515b65.gz",
+   "encoding": "gzip",
+   "packed": 7928
+  },
+  {
+   "path": "resources/app/out/renderer/assets/twig-DvgEGWAV.js",
+   "sha256": "e8d39bfe95a99cacd368a1048357d3b08621398f995898f8c73b70ca24b65c96",
+   "size": 10257,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/e8d39bfe95a99cacd368a1048357d3b08621398f995898f8c73b70ca24b65c96.gz",
+   "encoding": "gzip",
+   "packed": 2176
+  },
+  {
+   "path": "resources/app/out/renderer/assets/typescript-CWwdwMqt.js",
+   "sha256": "06c433ad892fedc7fb9554321cb8f4b04e50dd6bd0f7854f22ccde8aa8164be1",
+   "size": 7880,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/06c433ad892fedc7fb9554321cb8f4b04e50dd6bd0f7854f22ccde8aa8164be1.gz",
+   "encoding": "gzip",
+   "packed": 2512
+  },
+  {
+   "path": "resources/app/out/renderer/assets/typespec-R77Ln7Jb.js",
+   "sha256": "24ff2d88de64a611219d16fb78fc8b6f911968b1806caf6db9e8c75df0d6fa3d",
+   "size": 3900,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/24ff2d88de64a611219d16fb78fc8b6f911968b1806caf6db9e8c75df0d6fa3d.gz",
+   "encoding": "gzip",
+   "packed": 1238
+  },
+  {
+   "path": "resources/app/out/renderer/assets/vb-Bm6ESA0Q.js",
+   "sha256": "dea7c9ad23f5644ebdc84739626fa4ea98fc8af08ba2c5c529fde7b422a126c5",
+   "size": 8328,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/dea7c9ad23f5644ebdc84739626fa4ea98fc8af08ba2c5c529fde7b422a126c5.gz",
+   "encoding": "gzip",
+   "packed": 2388
+  },
+  {
+   "path": "resources/app/out/renderer/assets/wgsl-_KPae5vw.js",
+   "sha256": "6448968b84cc21319a998e3b356ac1e26104f384526efd21e31d344edb9f1338",
+   "size": 9780,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/6448968b84cc21319a998e3b356ac1e26104f384526efd21e31d344edb9f1338.gz",
+   "encoding": "gzip",
+   "packed": 3292
+  },
+  {
+   "path": "resources/app/out/renderer/assets/workers-BzTeN6tp.js",
+   "sha256": "9e334f2dba43b69894a9c59a3e846ff49f24d0608b6408657d6106e09d3ae3e5",
+   "size": 2121,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/9e334f2dba43b69894a9c59a3e846ff49f24d0608b6408657d6106e09d3ae3e5.gz",
+   "encoding": "gzip",
+   "packed": 738
+  },
+  {
+   "path": "resources/app/out/renderer/assets/xml-yjXzgcMy.js",
+   "sha256": "80cb9b6f12fe0ed2ac25b81be4e77c7ab1cef31557c38527c1ebab2709c94466",
+   "size": 2790,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/80cb9b6f12fe0ed2ac25b81be4e77c7ab1cef31557c38527c1ebab2709c94466.gz",
+   "encoding": "gzip",
+   "packed": 948
+  },
+  {
+   "path": "resources/app/out/renderer/assets/yaml-DO1TQeuU.js",
+   "sha256": "48619ffa38ab983eb5daca11c17e34d6640f71ba0214d9672746d89a90b8314f",
+   "size": 5852,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/48619ffa38ab983eb5daca11c17e34d6640f71ba0214d9672746d89a90b8314f.gz",
+   "encoding": "gzip",
+   "packed": 1709
+  },
+  {
+   "path": "resources/app/out/renderer/index.html",
+   "sha256": "7907a2fe3d0925a558a57e85572166144ddf2f697b7dad5aa2d8d868dc5b3693",
+   "size": 552,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/7907a2fe3d0925a558a57e85572166144ddf2f697b7dad5aa2d8d868dc5b3693.gz",
+   "encoding": "gzip",
+   "packed": 336
+  },
+  {
+   "path": "resources/app/package.json",
+   "sha256": "d0ba1f5c0e59289369b781a5dc2489edd216b0abbdeb2c58cd313281a2bf1898",
+   "size": 710,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/d0ba1f5c0e59289369b781a5dc2489edd216b0abbdeb2c58cd313281a2bf1898.gz",
+   "encoding": "gzip",
+   "packed": 452
+  },
+  {
+   "path": "resources/bin/s4mapgen.exe",
+   "sha256": "5222728288b28e1325e9ad22caf4d9d96d022b2c5f9b3476d4d05b29e5654cdb",
+   "size": 17920,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/5222728288b28e1325e9ad22caf4d9d96d022b2c5f9b3476d4d05b29e5654cdb.gz",
+   "encoding": "gzip",
+   "packed": 7786
+  },
+  {
+   "path": "resources/icon.png",
+   "sha256": "a3e1a83bde486f44cca3bf499c93914a8c1237881876162d569f95e9bf610a3e",
+   "size": 103839,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/a3e1a83bde486f44cca3bf499c93914a8c1237881876162d569f95e9bf610a3e"
+  },
+  {
+   "path": "snapshot_blob.bin",
+   "sha256": "41234e66b70c89201c40f041bd6776f89d55a9a322a7c3078c07b6f886197591",
+   "size": 374568,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/41234e66b70c89201c40f041bd6776f89d55a9a322a7c3078c07b6f886197591.gz",
+   "encoding": "gzip",
+   "packed": 83988
+  },
+  {
+   "path": "v8_context_snapshot.bin",
+   "sha256": "c25b3719f11bf02de70e3c4709c96c5f6ce0f8a7a9cee26af99109e798eab656",
+   "size": 753600,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/c25b3719f11bf02de70e3c4709c96c5f6ce0f8a7a9cee26af99109e798eab656.gz",
+   "encoding": "gzip",
+   "packed": 215462
+  },
+  {
+   "path": "vk_swiftshader.dll",
+   "sha256": "416d8adba8d6b0eb7478c4e91ed92fa34d77e9e3ca380dddc515e61f615cc32a",
+   "size": 5453312,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/416d8adba8d6b0eb7478c4e91ed92fa34d77e9e3ca380dddc515e61f615cc32a.gz",
+   "encoding": "gzip",
+   "packed": 2198651
+  },
+  {
+   "path": "vk_swiftshader_icd.json",
+   "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9",
+   "size": 106,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9"
+  },
+  {
+   "path": "vulkan-1.dll",
+   "sha256": "1d5c55c6870e7b293cefcd0105d0aff0b1bbe4a2e64cdc378340c54aa0f310ba",
+   "size": 957440,
+   "url": "https://github.com/fbreuss/s4-content/releases/download/editor-v1/1d5c55c6870e7b293cefcd0105d0aff0b1bbe4a2e64cdc378340c54aa0f310ba.gz",
+   "encoding": "gzip",
+   "packed": 383851
+  }
+ ]
+}

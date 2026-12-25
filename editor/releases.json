@@ -1,0 +1,13 @@
+{
+ "kind": "s4-editor",
+ "format": 1,
+ "seq": 1,
+ "updated": "2026-12-25T12:08:26.669Z",
+ "releases": {
+  "test": {
+   "version": 1,
+   "name": "0.1.1",
+   "build": "2026-12-25T12:03:44.684Z"
+  }
+ }
+}
