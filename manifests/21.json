@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "version": 21,
+  "created": "2026-12-26T10:38:30.010Z",
+  "branch": "main",
+  "commit": "3588c3e7554ad56e05b35a4b460e109a9471430a",
+  "message": "update stable",
+  "contentHash": "928e5e794b195d3ec27aa6bc8d1f39ec3286d7386e4e6a1d5376a1b931ddbd0b",
+  "criticalHash": "a7772a408f9b1cf532e5a514b4119cfb238e6f69c2e441c74de9cb2d12813c88",
+  "preserve": [],
+  "notes": {
+    "default": "**Stable now has everything of the recent Preview version 18**. As in Preview, most gameplay changes and fixes are only active in **UBO-Test and Tournament** lobbies; **(all balancings)** marks the ones for every game. All details: changelog, tab Preview.\n\n# Fixed\n- **Many FEs fixed**, e.g. when clicking too fast through menus and lobbies, in games with AIs, with trade, donkeys and soldiers, in the network layer, with the History Edition's graphics (PC locked, standby, monitor change), when zoomed out far, when a lot of land changes its owner at once and the \"settlers not working anymore\" bug (**Many thanks to pikechu!**).\n- **Desyncs fixed**: a player leaves and becomes an AI, too many commands at once, pausing a multiplayer game for more than 20 seconds, good distribution, settings left over from the previous game, settlers and effects that only one PC had on screen, different CPU architectures (Windows on ARM / Mac).\n- **No more freezes when zooming out** the first time after starting Settlers 4 (HD-Patch; in multiplayer everybody had to wait).\n- Loading a savegame: thieves, pioneers, geologists, gardeners and soldiers continue their job (thieves keep their goods, **no more stuck pioneers on paths**), old saves keep the lobby settings they were started with.\n- Workers of **small Viking temples** start working again.\n- War ships and war machines stop shooting once their target building is destroyed.\n- Builders no longer walk to a construction site just to hammer once or to wait next to it.\n- Construction sites keep their priority when paused and resumed; a storage area slot is free again after pausing.\n- Lobby (all balancings): game names (no \"(Troja) (Troja)\" any more, which broke joining), more responsive, the invite list also shows \"offline\" friends, the script settings button stays in place on small screens, clearer messages why a join fails (e.g. router / NAT).\n- Fog of war artifacts, sound spam in some menus, scrolling at the screen edge, the pause cursor after moving the screen, minimap pings independent of the FPS, white artifacts on the minimap, lags from the sound manager, long waiting at the map exit.\n- SULib commands and Lua overflows.\n\n# Added\n- **ExtraZoom** (all balancings): min / max zoom and zoom speed (HD-Patch settings, \"Other\", \"Zoom\"). Zoomed out you see much more, so it needs much more computing power and memory: fewer FPS. With the HD-Patch the far zoom ends before the HD-Patch would crash; without it **too far can crash** depending on your system.\n- **Building selection by footprint** (all balancings, optional, default on): a click anywhere on a building selects it, not only on its hotspot.\n- **Construction sites**:\n\t- get boards, stone and gold before everybody else (also before barracks), sites with priority get all 3 goods first, and they request every tick instead of every 15th\n\t- are never paused and prioritized at once: pausing removes the priority, priority resumes the site\n\t- storages, smiths, barracks, vehicle halls, shipyards, ports and marketplaces can be set up during construction\n- **Leveling bug fixed**: buildings always leave a flat area where they can be rebuilt without levelers.\n- **Marketplaces and harbors**: priority over production buildings (except infinite orders), the piles depend on the number of goods (one good = all 8 piles), no more stuck trade piles, goods without an order are put down next to it, \"request donkeys back\", a waiting time for donkeys / ships (with a bar) or send them at once.\n- **Vehicles**: war machines, carts and donkeys get through crowds much faster, settlers walk around vehicles, carts load faster.\n- **Range displays** of priests, spell areas, tower land, towers, ranged units, war machines and war ships: S4 markers or areas, colours per display, settings window (HD-Patch settings \"Other\" or hotkey), hold / toggle keys (Shift by default).\n- **Buildings**: all finished buildings heal 1 HP every 45 ticks, all damaged ones smoke and show an HP bar in their menu.\n- **Thieves**: keep stolen goods or drop them at once (new GUI), keep them at a distance < 4, and can steal from piles while the worker is working.\n- **Toolsmith order list** (off by default = original behaviour, switch on with the preset in the HD-Patch settings, \"UI Patches\"): tools in the order you ordered them, fixed amounts in addition to infinite, change or remove entries in the list.\n- **Pause**: move the view with the right mouse button, zoom with the wheel, click on the minimap. In multiplayer the host pauses with the pause key if the game speed is changeable in the lobby.\n- **Fog of war updates much quicker** (12 instead of 40 ticks), **pings** are visible in the fog and drawn on top of everything.\n- Priests get waypoints like soldiers; the Viking spells \"Freeze enemies\" and \"Fear\" also hit enemy priests.\n- The settler overview shows donkeys, the settler search finds donkeys, carts, war machines and ships, X opens the raw material priorities directly.\n- Chat messages when a hunter finds no animals (once per building) and when Settlers 4 runs out of memory (save and restart in time).\n- New **hotkeys** for pause / priority (next building with the same state, pause / resume all) and the range displays: see the Hotkeys GUI.\n- \"!skip 5m\" fast-forwards 5 minutes, \"!skip stop\" cancels; Ctrl+C / Ctrl+V copies / pastes the random map key.\n- Modding: priestCount, smokePositions and several piles of the same good (BuildingInfo.xml), minRange, range and searchRange per unit.\n\n# Changed\n- **PT script** (all balancings): entities at the axis are **blocked instead of killed** (geologists, pioneers, soldiers, vehicles stop and don't attack over it), fixes for towering and for work close to the wall.\n- **Performance**: path search of blocked units up to 14 times faster (same behaviour), quicker saves, instant building points (at once, they stay when placing repeatedly), lobby and background tasks.\n- Statistics are saved in the savegame, a few values fixed.\n- Better Chat Symbols: Trojan ballista added."
+  },
+  "files": [
+    {
+      "path": "packages.json",
+      "sha256": "7078cff590e4800f7f5e751d575fa22c10acf352dff73fa6e2ab4b74683be092",
+      "size": 784,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v11/7078cff590e4800f7f5e751d575fa22c10acf352dff73fa6e2ab4b74683be092"
+    },
+    {
+      "path": "s4.dll",
+      "sha256": "92edb1b8026a9251493fb348fb6c68eb18e03e2f47ebe16843e90bc6cf5dd710",
+      "size": 1021952,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/92edb1b8026a9251493fb348fb6c68eb18e03e2f47ebe16843e90bc6cf5dd710"
+    },
+    {
+      "path": "s4_artifacts/BalanceConfigs.zip",
+      "sha256": "8c1f749c789abf3f9f71a09997f6bbfc0521cacb65318d11eb245e9f2d5df950",
+      "size": 1444852,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/8c1f749c789abf3f9f71a09997f6bbfc0521cacb65318d11eb245e9f2d5df950"
+    },
+    {
+      "path": "s4_artifacts/Edition_HE.zip",
+      "sha256": "81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c",
+      "size": 31315606,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v13/81bfa34cde970f7b9562f1f82be95e6847caa0fab1841a0be4611c74245a972c"
+    },
+    {
+      "path": "s4_artifacts/Editor_Plus.zip",
+      "sha256": "ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689",
+      "size": 181340,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad0e7f92c04fb50292b150c5d0ae6e3e4dd6d3cf2ab7423349a0345dea7e6689"
+    },
+    {
+      "path": "s4_artifacts/Editor_withFix.zip",
+      "sha256": "ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c",
+      "size": 593639,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ad5cac2f52f420f0db3855bd6495f7566d095b7f2f91f041a5b697e53d703e6c"
+    },
+    {
+      "path": "s4_artifacts/Editor_withoutFix.zip",
+      "sha256": "83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3",
+      "size": 607809,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/83b60043f3fb28876f16356e830ab19959f21cc779fbe3ba812918f2deba07e3"
+    },
+    {
+      "path": "s4_artifacts/Maps_MissionOverhaul.zip",
+      "sha256": "54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58",
+      "size": 1520144,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/54e2c260be1222cbd1f8c7b91801f75f6c55e7e00968d39e8c551e163284ce58"
+    },
+    {
+      "path": "s4_artifacts/Maps_Originals.zip",
+      "sha256": "493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1",
+      "size": 1529179,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/493caa7639c7ae85a46286d3db8cc4abc4e1a769e3989e94bbfcd8b3827663b1"
+    },
+    {
+      "path": "s4_artifacts/Music_NoBing.zip",
+      "sha256": "0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc",
+      "size": 9034378,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/0a72e00a3e1c58368b54d435f571ea97fee6135df9884cd5dcdf8397b07572dc"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_false.zip",
+      "sha256": "9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8",
+      "size": 1082,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/9c21bb4a46703825f7df24855ef8d55f36f1f614f50b225e605c8c5279b40dc8"
+    },
+    {
+      "path": "s4_artifacts/Music_S3_true.zip",
+      "sha256": "f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff",
+      "size": 1234,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/f970562749f01ed6f4a9a3043d9ecad1d04b6060997a3fb30806fd24e47cbbff"
+    },
+    {
+      "path": "s4_artifacts/Plugin_HDPatch_Remove.zip",
+      "sha256": "5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6",
+      "size": 187,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/5c75c79f89591b95b9226c3785d4e251ed21172e10f637d211f5b595ad11a2e6"
+    },
+    {
+      "path": "s4_artifacts/Plugin_SU.zip",
+      "sha256": "82970fd1606ae782850d1db38e0666c7e11fb7ccb8acd53b047a4e087a41c257",
+      "size": 2880103,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v21/82970fd1606ae782850d1db38e0666c7e11fb7ccb8acd53b047a4e087a41c257"
+    },
+    {
+      "path": "s4_artifacts/Plugin_Zoom.zip",
+      "sha256": "83f4b5a25a179d1b18cd8508d20415f8c9b8b07a4e990f4485521081a3bc2716",
+      "size": 150,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v18/83f4b5a25a179d1b18cd8508d20415f8c9b8b07a4e990f4485521081a3bc2716"
+    },
+    {
+      "path": "s4_artifacts/Textures_NewWorld.zip",
+      "sha256": "2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849",
+      "size": 17144954,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2a45e095a64e32c794a25da0f8f75314a5baa83afa34200e65db435c31091849"
+    },
+    {
+      "path": "s4_artifacts/Textures_OldWorld.zip",
+      "sha256": "2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997",
+      "size": 14954065,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v1/2fe6c88d22e2a8819afe73ea347f5350613ffba6119babdbb3f2d0588751d997"
+    },
+    {
+      "path": "s4_hotkeys/Newtonsoft.Json.dll",
+      "sha256": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07",
+      "size": 712464,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.deps.json",
+      "sha256": "a7f128ab7abb7a15eca948c21f7bc7acbc20b4d9916659e3ac893ba8de6be1f2",
+      "size": 1123,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/a7f128ab7abb7a15eca948c21f7bc7acbc20b4d9916659e3ac893ba8de6be1f2"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.dll",
+      "sha256": "7d49bbf15d95c77722d8dfdd6f692a1bbb8d314175f0f645917c2ebc410d3eaf",
+      "size": 417280,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/7d49bbf15d95c77722d8dfdd6f692a1bbb8d314175f0f645917c2ebc410d3eaf"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.exe",
+      "sha256": "a5ecd4fba13682c4fe0b4303f5e88c76ebc3797e6d1c7d4d395d8c2578d91c06",
+      "size": 121344,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/a5ecd4fba13682c4fe0b4303f5e88c76ebc3797e6d1c7d4d395d8c2578d91c06"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.pdb",
+      "sha256": "5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68",
+      "size": 43728,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v15/5fd30b083fb6ac7e4328cd4457a48ce77316feaf1c41e86c60fc106619048d68"
+    },
+    {
+      "path": "s4_hotkeys/Settlers4HotKeysConfig.runtimeconfig.json",
+      "sha256": "89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd",
+      "size": 515,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v8/89ad1ea5c9c20b6b266547ef27c0ae3840cab5642d3c2aedf06b7026245671dd"
+    },
+    {
+      "path": "s4u.exe",
+      "sha256": "ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10",
+      "size": 446976,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/ba6502db3e7bb2081d795a9653ec3e73da15c7e753a32af0bfd59853ac47bb10"
+    },
+    {
+      "path": "settlers-united.dll",
+      "sha256": "d930447611562a3bf21d04feae2709650100e8dcb26bc015099b335b07bb2322",
+      "size": 7222784,
+      "critical": true,
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v16/d930447611562a3bf21d04feae2709650100e8dcb26bc015099b335b07bb2322"
+    }
+  ]
+}
