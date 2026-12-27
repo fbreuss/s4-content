@@ -1,6 +1,6 @@
 {
-  "latestVersion": 21,
-  "seq": 24,
+  "latestVersion": 22,
+  "seq": 25,
   "objects": {
     "ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a",
@@ -1401,6 +1401,10 @@
     "82970fd1606ae782850d1db38e0666c7e11fb7ccb8acd53b047a4e087a41c257": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v21/82970fd1606ae782850d1db38e0666c7e11fb7ccb8acd53b047a4e087a41c257",
       "size": 2880103
+    },
+    "715406b191a34c56d790028a052bf3a04db78d4eefc3cda12ce6669cdad07dbe": {
+      "url": "https://github.com/fbreuss/s4-content/releases/download/v22/715406b191a34c56d790028a052bf3a04db78d4eefc3cda12ce6669cdad07dbe",
+      "size": 12560380
     }
   },
   "contentVersions": {
@@ -1424,7 +1428,8 @@
     "91944c59d7c85e8b573d03fefe21c4f7d552009822b64fb2ca50c09219abeb18": 18,
     "d587e25cf486b0fb3fc472630c093cbe828688ef2afd09050407db95578158e3": 19,
     "07bf5f3786daa3f02c6543e2a019af93686df595b3dc3501e8de182824487be1": 20,
-    "928e5e794b195d3ec27aa6bc8d1f39ec3286d7386e4e6a1d5376a1b931ddbd0b": 21
+    "928e5e794b195d3ec27aa6bc8d1f39ec3286d7386e4e6a1d5376a1b931ddbd0b": 21,
+    "9efd9b82b80ef9feaeda458119be5a2414f1e710bbbff78e09a2434af309e050": 22
   },
   "releaseHistory": {
     "main": [
@@ -1511,6 +1516,10 @@
       {
         "version": 18,
         "at": "2026-12-14T19:18:07.072Z"
+      },
+      {
+        "version": 22,
+        "at": "2026-12-27T11:12:06.335Z"
       }
     ],
     "Testing": [
@@ -1524,8 +1533,8 @@
       }
     ]
   },
-  "changelogSeq": 28,
-  "changelogHash": "5839976394b5131be2680272c42452bfbd8f43bd849ece379b337e1d4b25efc9",
+  "changelogSeq": 29,
+  "changelogHash": "33c390e08ad69d9b0d337bbfc230ae7f3e0e8a6517c1279b875612b9d4d55ac0",
   "packs": {
     "e3974eafdd16635ad845d5a4bb8d927df9c362659fa19ac9727baa08e1c1b977": {
       "sha256": "92d11edb7189da4173626d7601084a08ec09063ebb2665f99c947f63c5ebfe23",
