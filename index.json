@@ -1,6 +1,6 @@
 {
   "latestVersion": 22,
-  "seq": 25,
+  "seq": 26,
   "objects": {
     "ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a": {
       "url": "https://github.com/fbreuss/s4-content/releases/download/v1/ba3e46fed9a49c18e634885c18388892f7645912e443231ff79e64c57ae4079a",
@@ -1533,8 +1533,8 @@
       }
     ]
   },
-  "changelogSeq": 29,
-  "changelogHash": "33c390e08ad69d9b0d337bbfc230ae7f3e0e8a6517c1279b875612b9d4d55ac0",
+  "changelogSeq": 30,
+  "changelogHash": "7130a9d5377aa0038fd38231fbda25caa6768e3f9ff23b92277717633d008e73",
   "packs": {
     "e3974eafdd16635ad845d5a4bb8d927df9c362659fa19ac9727baa08e1c1b977": {
       "sha256": "92d11edb7189da4173626d7601084a08ec09063ebb2665f99c947f63c5ebfe23",
