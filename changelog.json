@@ -213,6 +213,15 @@
       "text": {
         "default": "# Fixed\n- Sometimes **the multiplayer screen stayed empty** and the bug button opened nothing, until S4 was clicked or activated again: the windows of Settlers United were behind the game."
       }
+    },
+    "25": {
+      "created": "2026-12-30T17:58:38.589Z",
+      "branch": "Preview",
+      "commit": "0a4759e",
+      "message": "S4 settings 1.0.9, S4ModApi 2.3.3 and the building point color changer as part of the content",
+      "text": {
+        "default": "# Fixed\n- **S4ModApi 2.3.3**:\n  - The error \"couldn't find pattern: ...\" followed by \"Fixes could not be applied\", which stayed until the PC was restarted.\n  - Slow maps with many scripts, and a crash when leaving a map.\n\n# Changed\n- **S4 Settings 1.0.9** comes with the mod files now:\n  - A failed step while installing the mod files, e.g. a damaged zip, no longer skips the other ones like the HD Patch. When the Settlers United plugin itself cannot be installed, a message says so.\n  - A failed download of the HD Patch keeps the one that is installed.\n  - Own music without the file `SoundTracksCustom.cfg` no longer stops the start of the game.\n  - **Automatic deletion of savegames**: the size limit (MB) for archives has an effect now. **With a limit set, old archives really are deleted.** Limits from 2048 MB on no longer delete everything.\n- The tool for **the colors of the building points** comes with the mod files too."
+      }
     }
   },
   "releases": {
@@ -242,8 +251,12 @@
       ]
     },
     "Preview": {
-      "current": 24,
+      "current": 25,
       "versions": [
+        {
+          "version": 25,
+          "at": "2026-12-30T17:58:38.599Z"
+        },
         {
           "version": 24,
           "at": "2026-12-30T14:36:59.175Z"
@@ -315,6 +328,6 @@
       ]
     }
   },
-  "seq": 32,
-  "updated": "2026-12-30T14:36:59.186Z"
+  "seq": 33,
+  "updated": "2026-12-30T17:58:38.613Z"
 }
