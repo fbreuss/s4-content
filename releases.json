@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "seq": 27,
+  "seq": 28,
   "releases": {
     "main": {
       "version": 21,
@@ -8,11 +8,11 @@
       "releasedAt": "2026-12-26T10:38:30.012Z"
     },
     "Preview": {
-      "version": 23,
-      "criticalHash": "cdb54650749f2716d177562c68885ce45a41bc99791130fa2e2ae3770a5ef993",
-      "releasedAt": "2026-12-30T12:33:29.514Z"
+      "version": 24,
+      "criticalHash": "7c958ae3c7d0507428f19b46947a69cafce5214540fe4bfb3ca6a389de9baca0",
+      "releasedAt": "2026-12-30T14:36:59.175Z"
     }
   },
   "mirrors": [],
-  "updated": "2026-12-30T12:33:29.514Z"
+  "updated": "2026-12-30T14:36:59.175Z"
 }
