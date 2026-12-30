@@ -6,7 +6,11 @@
     "s4u.exe",
     "s4_artifacts/BalanceConfigs.zip",
     "s4_artifacts/Edition_HE.zip",
-    "s4_artifacts/Plugin_SU.zip"
+    "s4_artifacts/Plugin_SU.zip",
+    "s4_settings/s4settings.dll",
+    "s4_settings/s4settings.exe",
+    "s4_settings/s4settings.deps.json",
+    "s4_settings/de-DE/s4settings.resources.dll"
   ],
   "preserve": [],
   "mirrors": []

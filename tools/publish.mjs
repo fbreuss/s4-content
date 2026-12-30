@@ -10,7 +10,10 @@
 // CHANGELOG_DIR (texts of the changelog, always read from the default branch).
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import zlib from 'node:zlib';
+import { pipeline } from 'node:stream/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -19,6 +22,8 @@ const MAX_ASSETS_PER_RELEASE = 1000;
 const MAX_FILE_SIZE = 2 * 1024 * 1024 * 1024 - 1;
 const UPLOAD_BATCH = 20;
 const PROTECTED_RELEASE = 'main';
+// A folder of bin/ with at least this many files is also published as one pack (see buildPack).
+const PACK_MIN_FILES = 20;
 
 const SRC_DIR = process.env.SRC_DIR || path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BIN_DIR = path.join(SRC_DIR, 'bin');
@@ -165,6 +170,73 @@ function contentHashOf(files, preserve) {
     files: files.map((f) => [f.path, f.sha256, !!f.critical]),
     preserve,
   }));
+}
+
+// ---------------------------------------------------------------------------------------------
+// Packs: a launcher downloads every file as its own GitHub asset, and each one costs ~0.6 s of requests however small
+// it is. A folder with many files (the hotkey editor with its .NET runtime: ~270 files) is therefore also published as
+// one pack: the gzip of its files' bytes one after another, in the order of the pack's list. A launcher that misses
+// many of them loads the pack instead (one request, less than half the bytes), splits it by the sizes and checks every
+// file's sha256 like a single download. A pack is only a shortcut: every file stays downloadable on its own.
+// ---------------------------------------------------------------------------------------------
+
+// The folders of bin/ (first path segment) with at least PACK_MIN_FILES different files, each file once.
+function packGroupsOf(files) {
+  const groups = new Map();
+  for (const f of files) {
+    const slash = f.path.indexOf('/');
+    if (slash < 0) continue;
+    const name = f.path.slice(0, slash);
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push(f);
+  }
+  const result = [];
+  for (const [name, group] of groups) {
+    const seen = new Set();
+    const objects = group.filter((f) => !seen.has(f.sha256) && seen.add(f.sha256));
+    if (objects.length >= PACK_MIN_FILES) result.push({ name, objects });
+  }
+  return result;
+}
+
+// The same files in the same order = the same pack: it is reused, not built and uploaded again.
+function packKeyOf(objects) {
+  return sha256(objects.map((o) => `${o.sha256}\n`).join(''));
+}
+
+async function buildPack(objects, target) {
+  await pipeline(
+    async function* concat() {
+      for (const o of objects) yield* fs.createReadStream(o.abs);
+    },
+    zlib.createGzip({ level: zlib.constants.Z_BEST_COMPRESSION }),
+    fs.createWriteStream(target)
+  );
+  return { sha256: await sha256File(target), size: fs.statSync(target).size };
+}
+
+const mb = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+const rawSizeOf = (objects) => objects.reduce((sum, o) => sum + o.size, 0);
+
+// Packs of a new version: known ones from index.packs, the others built into a temp folder (abs = still to upload).
+async function preparePacks(files, index) {
+  index.packs = index.packs || {};
+  const dir = fs.mkdtempSync(path.join(process.env.RUNNER_TEMP || os.tmpdir(), 'packs-'));
+  const packs = [];
+  for (const group of packGroupsOf(files)) {
+    const key = packKeyOf(group.objects);
+    const known = index.packs[key];
+    if (known && index.objects[known.sha256]) {
+      packs.push({ ...group, key, ...known });
+      console.log(`Pack ${group.name}: ${group.objects.length} files, unchanged (${mb(known.size)}).`);
+      continue;
+    }
+    const abs = path.join(dir, `${group.name}.gz`);
+    const built = await buildPack(group.objects, abs);
+    packs.push({ ...group, key, ...built, abs });
+    console.log(`Pack ${group.name}: ${group.objects.length} files, ${mb(rawSizeOf(group.objects))} -> ${mb(built.size)}.`);
+  }
+  return packs;
 }
 
 function gh(args) {
@@ -528,7 +600,10 @@ async function publish() {
     const seen = new Set();
     const newObjects = files.filter((f) => !index.objects[f.sha256] && !seen.has(f.sha256) && seen.add(f.sha256));
     console.log(`Creating version ${version}: ${files.length} files, ${newObjects.length} new.`);
-    uploadObjects(newObjects, version, index);
+    const packs = await preparePacks(files, index);
+    const newPacks = packs.filter((p) => p.abs && !index.objects[p.sha256]);
+    uploadObjects([...newObjects, ...newPacks], version, index);
+    for (const p of packs) index.packs[p.key] = { sha256: p.sha256, size: p.size };
 
     // A next.md that was already used by an earlier version is stale (it stayed in the branch): ignore it.
     let notes = readNextNotes();
@@ -548,6 +623,17 @@ async function publish() {
       preserve,
       ...(notes ? { notes } : {}),
       files: files.map(({ abs, ...f }) => ({ ...f, url: index.objects[f.sha256].url })),
+      ...(packs.length
+        ? {
+            packs: packs.map((p) => ({
+              name: p.name,
+              url: index.objects[p.sha256].url,
+              sha256: p.sha256,
+              size: p.size,
+              objects: p.objects.map((o) => ({ sha256: o.sha256, size: o.size })),
+            })),
+          }
+        : {}),
     };
     writeSigned(path.join(pagesDir, 'manifests', `${version}.json`), manifest, key);
     index.latestVersion = version;
@@ -614,6 +700,16 @@ async function check() {
   console.log(`\n${files.length} files OK (* = critical)`);
   console.log(`criticalHash: ${criticalHashOf(files)}`);
   console.log(`contentHash:  ${contentHashOf(files, config.preserve || [])}`);
+
+  const packDir = fs.mkdtempSync(path.join(os.tmpdir(), 'packs-'));
+  try {
+    for (const group of packGroupsOf(files)) {
+      const built = await buildPack(group.objects, path.join(packDir, `${group.name}.gz`));
+      console.log(`pack ${group.name}: ${group.objects.length} files, ${mb(rawSizeOf(group.objects))} -> ${mb(built.size)}`);
+    }
+  } finally {
+    fs.rmSync(packDir, { recursive: true, force: true });
+  }
 
   const { texts, problems } = readChangelogTexts();
   if (problems.length) throw new Error(`Changelog problems:\n  ${problems.join('\n  ')}`);
