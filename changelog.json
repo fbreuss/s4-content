@@ -231,12 +231,22 @@
       "text": {
         "default": "Still meant for feature-testing only: do not expect stable games yet. Please provide **feedback on Discord**.\n\n\n# Added\n- **A desync no longer ends the game.** All players load the state of the host in the running game and play on from the same moment, without the menu or a new lobby. It takes about 3 seconds.\n  - **After a desync it happens by itself**, at most 3 times in 10 minutes. A message in the chat says so, there is nothing to do. In games over Ubisoft only in UBO and UBO Test.\n  - The host can also start it at any time: **\"Manage the game\" > \"Synchronise the game\"** (SU server and LAN). The game does not have to be paused.\n  - **Spectators** get the same state and go on watching. On the SU server and in LAN games a spectator whose picture deviates from the game is synchronised by itself too: at most 3 times in 10 minutes when only AI players are in the game, once when others play, as they all wait for it.\n  - Recordings go on, too: replays contain the synchronisation.\n  - The logs of a desync are still uploaded after the game, now in UBO too, so that the causes can be found.\n\n\n# Fixed\n- **Desync warning at the start of a game**: the buildings of the host could have other values than those of the other players in the first game after the start of S4.\n- **S4ModApi 2.3.3**:\n  - The error \"couldn't find pattern: ...\" followed by \"Fixes could not be applied\", which stayed until the PC was restarted.\n  - Slow maps with many scripts, and a crash when leaving a map.\n\n# Changed\n- **Menus**: the tabs with the maps (\"Custom maps\" etc.) open much faster, in single player and multiplayer. Only new and changed maps are read. With the HD Patch the random map menu opens without the pause at the first time.\n- **SU server**: the connection is encrypted now.\n- **S4 Settings 1.0.9** comes with the mod files now:\n  - A failed step while installing the mod files, e.g. a damaged zip, no longer skips the other ones like the HD Patch. When the Settlers United plugin itself cannot be installed, a message says so.\n  - A failed download of the HD Patch keeps the one that is installed.\n  - Own music without the file `SoundTracksCustom.cfg` no longer stops the start of the game.\n  - **Automatic deletion of savegames**: the size limit (MB) for archives has an effect now. **With a limit set, old archives really are deleted.** Limits from 2048 MB on no longer delete everything.\n- The tool for **the colors of the building points** comes with the mod files too."
       }
+    },
+    "27": {
+      "created": "2027-01-02T06:34:01.861Z",
+      "branch": "main",
+      "commit": "93dc647",
+      "message": "S4 settings 1.0.9, S4ModApi 2.3.3 and the building point color changer as part of the content"
     }
   },
   "releases": {
     "main": {
-      "current": 21,
+      "current": 27,
       "versions": [
+        {
+          "version": 27,
+          "at": "2027-01-02T06:34:01.867Z"
+        },
         {
           "version": 21,
           "at": "2026-12-26T10:38:30.012Z"
@@ -341,6 +351,6 @@
       ]
     }
   },
-  "seq": 35,
-  "updated": "2027-01-02T06:25:46.579Z"
+  "seq": 36,
+  "updated": "2027-01-02T06:34:01.878Z"
 }
